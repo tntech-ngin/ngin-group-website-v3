@@ -1,5 +1,14 @@
 - year: 2026
   entries:
+  - key: usmani2026securing
+    title: Securing Video Streams Through Attribute-Based Encryption
+    authors:
+    - Mohammad Waquas Usmani
+    - Susmit Shannigrahi
+    - Michael Zink
+    venue: ACM Transactions on Multimedia Computing, Communications, and Applications
+    year: 2026
+    link: ''
   - key: moon2026multimodal
     title: 'Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery'
     authors:

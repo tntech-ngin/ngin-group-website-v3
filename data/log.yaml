@@ -12,6 +12,13 @@
 #   link:     optional URL (public site page or external)
 #   notes:    optional one-liner
 
+- date: '2026-11-17'
+  category: research
+  type: paper
+  title: Securing Video Streams Through Attribute-Based Encryption
+  role: accepted
+  notes: ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)
+  link: /publication/
 - date: '2026-12-17'
   category: research
   type: presentation
