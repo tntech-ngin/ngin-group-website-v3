@@ -1,5 +1,23 @@
 - year: 2026
   entries:
+  - key: timilsina2026beyond
+    title: 'Beyond Siloed Systems: Network State Embeddings for Autonomous Networking'
+    authors:
+    - Sankalpa Timilsina
+    - Manas J. Das
+    - Susmit Shannigrahi
+    venue: 2026 35th International Conference on Computer Communications and Networks (ICCCN)
+    year: 2026
+    link: https://doi.org/10.1109/ICCCN69946.2026.11662913
+  - key: usmani2026abevvs
+    title: 'ABE-VVS: Attribute-Based Encrypted Volumetric Video Streaming'
+    authors:
+    - Mohammad Waquas Usmani
+    - Susmit Shannigrahi
+    - Michael Zink
+    venue: arXiv preprint arXiv:2601.08987
+    year: 2026
+    link: https://arxiv.org/abs/2601.08987
   - key: jones2026entry
     title: 'From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions'
     authors:
@@ -61,6 +79,25 @@
     link: ''
 - year: 2025
   entries:
+  - key: usmani2025secureai
+    title: Secure AI-Driven Super-Resolution for Real-Time Mixed Reality Applications
+    authors:
+    - Mohammad Waquas Usmani
+    - Sankalpa Timilsina
+    - Michael Zink
+    - Susmit Shannigrahi
+    venue: 2025 IEEE International Symposium on Multimedia (ISM)
+    year: 2025
+    link: https://doi.org/10.1109/ISM66958.2025.00035
+  - key: yelamarthi2025brewing
+    title: 'Brewing Interest in Engineering and Computer Science: A Hands-On Coffee Roasting and Brewing Lab for High School Outreach'
+    authors:
+    - Kumar Yelamarthi
+    - Susmit Shannigrahi
+    - Sahaya Jestus Lazer
+    venue: 2025 ASEE Annual Conference & Exposition
+    year: 2025
+    link: https://doi.org/10.18260/1-2–55948
   - key: fitzgerald2025looking
     title: Looking for Errors TCP Misses
     authors:
@@ -222,6 +259,27 @@
     link: ''
 - year: 2023
   entries:
+  - key: threet2023thesis
+    title: NDN Bridges in Hierarchical In-Vehicle Networks
+    authors:
+    - Zachariah G. Threet
+    venue: MS Thesis, Tennessee Technological University
+    year: 2023
+    link: ''
+  - key: presley2023thesis
+    title: A Federated Data Repository Using Named Data Networking
+    authors:
+    - Justin C. Presley
+    venue: MS Thesis, Tennessee Technological University
+    year: 2023
+    link: ''
+  - key: timilsina2023thesis
+    title: A Framework for Location Independent Data and Compute for Data Intensive Science
+    authors:
+    - Sankalpa Timilsina
+    venue: MS Thesis, Tennessee Technological University
+    year: 2023
+    link: ''
   - key: threet2023argument
     title: An Argument for NDN Bridges in Hierarchical In-Vehicle Networks
     authors:
@@ -273,6 +331,39 @@
     link: ''
 - year: 2022
   entries:
+  - key: reddick2022case
+    title: Case Study of Attribute Based Access Control for Genomics Data Using Named Data Networking
+    authors:
+    - David Reddick
+    - F. Alex Feltus
+    - Susmit Shannigrahi
+    venue: 2022 IEEE 19th Annual Consumer Communications & Networking Conference (CCNC)
+    year: 2022
+    link: https://doi.org/10.1109/CCNC49033.2022.9700642
+  - key: threet2022demo
+    title: 'Demo: In-Vehicle Communication Using Named Data Networking'
+    authors:
+    - Zachariah Threet
+    - Christos Papadopoulos
+    - Proyash Podder
+    - Alex Afanasyev
+    - William Lambert
+    - Haley Burnell
+    - Sheikh Ghafoor
+    - Susmit Shannigrahi
+    venue: Fourth International Workshop on Automotive and Autonomous Vehicle Security (AutoSec), co-located with NDSS 2022
+    year: 2022
+    link: https://doi.org/10.14722/autosec.2022.23011
+  - key: timilsina2022ndntr70
+    title: 'NDN-TR70: Utilizing NDN-DPDK for Kubernetes Genomics Data Lake'
+    authors:
+    - Sankalpa Timilsina
+    - Justin Presley
+    - David Reddick
+    - Susmit Shannigrahi
+    venue: NDN Technical Report NDN-0070, arXiv:2210.10251
+    year: 2022
+    link: https://arxiv.org/abs/2210.10251
   - key: https://doi.org/10.48550/arxiv.2211.00919
     title: Hydra – A Federated Data Repository over NDN
     authors:
@@ -426,6 +517,33 @@
     link: https://doi.org/10.1109/ICCWorkshops53468.2022.9882164
 - year: 2021
   entries:
+  - key: pauly2021ndntr68
+    title: 'NDN-TR68: Utilizing NDN for Domain Science Applications, a Genomics Example'
+    authors:
+    - Rini Pauly
+    - Cameron Ogle
+    - Cole Mcknight
+    - David Reddick
+    - Justin Presley
+    - Susmit Shannigrahi
+    - Alex Feltus
+    venue: NDN Technical Report NDN-0068
+    year: 2021
+    link: ''
+  - key: reddick2021thesis
+    title: Design of an NDN-Based Data Distribution Infrastructure for Genomics Data Secured With a Novel Ledger Access System Founded on Attribute-Based Encryption
+    authors:
+    - David E. Reddick
+    venue: MS Thesis, Tennessee Technological University
+    year: 2021
+    link: ''
+  - key: thompson2021thesis
+    title: An Efficient Vehicle-to-Vehicle Charging Coordination Protocol Using Named Data Networking
+    authors:
+    - Robert J., II Thompson
+    venue: MS Thesis, Tennessee Technological University
+    year: 2021
+    link: ''
   - key: liu2021designing
     title: 'Designing Hydra with Centralized versus Decentralized Control: A Comparative Study'
     authors:
@@ -569,8 +687,37 @@
     venue: EPJ Web Conf.
     year: 2020
     link: https://doi.org/10.1051/epjconf/202024504018
+- year: 2019
+  entries:
+  - key: yeh2019sandie
+    title: 'SANDIE: SDN-Assisted NDN for Data Intensive Experiments'
+    authors:
+    - Edmund Yeh
+    - Ran Liu
+    - Yuanhao Wu
+    - Volkan Mutlu
+    - Yuezhou Liu
+    - Harvey Newman
+    - Catalin Iordache
+    - Raimondas Sirvinskas
+    - Justas Balcas
+    - Susmit Shannigrahi
+    - others
+    venue: SC19 Network Research Exhibition (demo)
+    year: 2019
+    link: ''
 - year: 2018
   entries:
+  - key: shannigrahi2018ndnsci
+    title: NDN-SCI for Managing Large Scale Genomics Data
+    authors:
+    - Susmit Shannigrahi
+    - Chengyu Fan
+    - Christos Papadopoulos
+    - Alex Feltus
+    venue: Proceedings of the 5th ACM Conference on Information-Centric Networking (ICN), poster
+    year: 2018
+    link: https://doi.org/10.1145/3267955.3269022
   - key: Shannigrahi:2018:BID:3229574.3229575
     title: 'Bridging the ICN Deployment Gap with IPoC: An IP-over-ICN Protocol for 5G Networks'
     authors:
@@ -621,6 +768,24 @@
     link: http://doi.acm.org/10.1145/3125719.3125722
 - year: 2017
   entries:
+  - key: shannigrahi2017traceroute
+    title: Traceroute for Named Data Networking
+    authors:
+    - Susmit Shannigrahi
+    - Dan Massey
+    - Christos Papadopoulos
+    venue: NDN Technical Report NDN-0055
+    year: 2017
+    link: ''
+  - key: white2017ipoc
+    title: Internet Protocol Tunneling over Content Centric Mobile Networks
+    authors:
+    - Greg White
+    - Susmit Shannigrahi
+    - Chengyu Fan
+    venue: IETF Internet-Draft draft-white-icnrg-ipoc-00
+    year: 2017
+    link: https://datatracker.ietf.org/doc/draft-white-icnrg-ipoc/
   - key: Shannigrahi:2017:RAC:3125719.3125722
     title: 'Request Aggregation, Caching, and Forwarding Strategies for Improving Large Climate Data Distribution with NDN: A Case Study'
     authors:
@@ -630,6 +795,20 @@
     venue: Proceedings of the 4th ACM Conference on Information-Centric Networking
     year: 2017
     link: http://DOI.acm.org/10.1145/3125719.3125722
+- year: 2016
+  entries:
+  - key: afanasyev2016ndncomm
+    title: The Second Named Data Networking Community Meeting (NDNcomm 2015)
+    authors:
+    - Alexander Afanasyev
+    - Yingdi Yu
+    - Lixia Zhang
+    - Jeff Burke
+    - kc claffy
+    - Joshua Polterock
+    venue: ACM SIGCOMM Computer Communication Review
+    year: 2016
+    link: https://doi.org/10.1145/2875951.2875961
 - year: 2015
   entries:
   - key: Fan:2015:MSD:2832099.2832100
@@ -663,6 +842,23 @@
     link: http://stacks.iop.org/1742-6596/664/i=5/a=052033
 - year: 2014
   entries:
+  - key: afanasyev2014nfd
+    title: NFD Developer's Guide
+    authors:
+    - Alexander Afanasyev
+    - Junxiao Shi
+    - Beichuan Zhang
+    - Lixia Zhang
+    - Ilya Moiseenko
+    - Yingdi Yu
+    - Wentao Shang
+    - Yanbiao Li
+    - Spyridon Mastorakis
+    - Yi Huang
+    - others
+    venue: NDN Technical Report NDN-0021
+    year: 2014
+    link: ''
   - key: '7028640'
     title: Supporting climate research using named data networking
     authors:
@@ -674,6 +870,14 @@
     link: ''
 - year: 2010
   entries:
+  - key: ray2010fast
+    title: Fast BGP Convergence Following Link/Router Failure
+    authors:
+    - Swapan Kumar Ray
+    - Susmit Shannigrahi
+    venue: International Conference on Distributed Computing and Networking (ICDCN), LNCS
+    year: 2010
+    link: https://doi.org/10.1007/978-3-642-11322-2_45
   - key: 10.1007/978-3-642-11322-2
     title: Fast BGP Convergence Following Link/Router Failure
     authors:

@@ -1,0 +1,34 @@
+{{ define "main" }}
+<div class="page-wrap">
+  <div class="page-inner" style="max-width:var(--max-width)">
+    <header class="page-header">
+      <div class="eyebrow">Funding</div>
+      <h1>{{ .Title }}</h1>
+    </header>
+
+    {{ if .Content }}<div class="page-content" style="margin-bottom:2rem">{{ .Content }}</div>{{ end }}
+
+    {{ range $status := slice "active" "completed" }}
+    {{ $items := where $.Site.Data.grants "status" $status }}
+    {{ if $items }}
+    <section class="pub-year-group">
+      <h2 class="pub-year">{{ if eq $status "active" }}Active{{ else }}Completed{{ end }}</h2>
+      <ul class="pub-list">
+        {{ range $items }}
+        <li class="pub-item">
+          <p class="pub-title">{{ .title }}</p>
+          <p class="pub-authors">{{ .funder }}{{ with .number }} #{{ . }}{{ end }}{{ with .role }} · <strong>{{ . }}</strong>{{ end }}</p>
+          <p class="pub-meta">
+            <span class="pub-venue">{{ .amount }}{{ with .share }} (TNTech share {{ . }}){{ end }}{{ with .years }} · {{ . }}{{ end }}</span>
+            {{ with .project }}<a href="{{ . }}" class="pub-link">Project →</a>{{ end }}
+            {{ with .award_url }}<a href="{{ . }}" target="_blank" rel="noopener" class="pub-link">Award →</a>{{ end }}
+          </p>
+        </li>
+        {{ end }}
+      </ul>
+    </section>
+    {{ end }}
+    {{ end }}
+  </div>
+</div>
+{{ end }}

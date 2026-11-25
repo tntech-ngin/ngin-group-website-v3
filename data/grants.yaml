@@ -1,0 +1,100 @@
+# External funding. Rendered at /grants/ (layout: grants).
+# status: active | completed. amount is the total award; share is the TNTech portion when different.
+
+- status: active
+  title: "Acquisition of a Multi-Accelerator Architecture for Advanced Scalable Computing Research"
+  funder: "NSF MRI Track 1"
+  number: "2511818"
+  role: "Co-PI"
+  amount: "$900,000"
+  years: "2026–2029"
+  project: /project/mri-multi-accelerator/
+  award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2511818"
+
+- status: active
+  title: "Innovative Solutions for Improving Water Quality and Strengthening Local Economies in the Gulf of America Watershed"
+  funder: "EPA"
+  number: "982000"
+  role: "Co-PI"
+  amount: "$993,953"
+  years: "2025–"
+  project: /project/epa-982000/
+
+- status: active
+  title: "TREN: Building a Tennessee Research and Education Network"
+  funder: "NSF CC*"
+  number: "2430341"
+  role: "Co-PI"
+  amount: "$200,000"
+  years: "2024–2026"
+  project: /project/tren/
+  award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2430341"
+
+- status: completed
+  title: "Prototyping a Secure Distributed Storage Infrastructure for Accelerating Big Science (Hydra)"
+  funder: "NSF CC* Integration-Large"
+  number: "2126148"
+  role: "PI"
+  amount: "$997,221"
+  years: "2021–2026"
+  project: /project/hydra/
+  award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2126148"
+
+- status: completed
+  title: "Development of a Low-Cost Camera-Based Turbidity Sensor"
+  funder: "USGS"
+  role: "Co-PI"
+  amount: "$34,954"
+  years: "2024–2025"
+  project: /project/turbidity-sensor/
+
+- status: completed
+  title: "Open Educational Resources for Computer Networks (CSC 4200/5200)"
+  funder: "Tennessee Board of Regents"
+  role: "Co-PI"
+  amount: "$17,381"
+  years: "2024"
+  project: /news/news-2024-oer-grant/
+
+- status: completed
+  title: "N-DISE: NDN for Data Intensive Science Experiments"
+  funder: "NSF CC* Integration-Large"
+  number: "2019012"
+  role: "Co-PI"
+  amount: "$1,025,000"
+  share: "$115,500"
+  years: "2020–2025"
+  project: /project/n-dise/
+  award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2019012"
+
+- status: completed
+  title: "Error Free File Transfer for Big Science (hipFT)"
+  funder: "NSF CC* Integration-Small"
+  number: "2019163"
+  role: "Co-PI"
+  amount: "$470,431"
+  share: "$162,416"
+  years: "2020–2025"
+  project: /project/hipft/
+  award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2019163"
+
+- status: completed
+  title: "Creation of a Science DMZ and 10Gbps Connection to Internet2 for Tennessee Tech University"
+  funder: "NSF CC* Networking Infrastructure"
+  number: "2018373"
+  role: "PI"
+  amount: "$292,322 (including REU supplement)"
+  years: "2020–2024"
+  project: /project/science-dmz/
+  award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2018373"
+
+- status: completed
+  title: "Low-Latency for Augmented Reality Interactive Systems (LLARIS)"
+  funder: "NSF CCRI Planning"
+  number: "2016714"
+  role: "Co-PI"
+  amount: "$132,200"
+  share: "$14,994"
+  years: "2020–2022"
+  project: /project/llris/
+  award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2016714"
