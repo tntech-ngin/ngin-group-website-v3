@@ -16,21 +16,6 @@
   </div>
 </section>
 
-<!-- ── Stats ──────────────────────────────────────────────────────────────── -->
-{{ $activeProjects := where (where .Site.RegularPages "Section" "project") "Params.status" "active" }}
-<div class="stats-bar">
-  <div class="stat">
-    <div class="stat-n">{{ len $activeProjects }}</div>
-    <div class="stat-l">Active research projects</div>
-  </div>
-  {{ range .Site.Data.stats }}
-  <div class="stat">
-    <div class="stat-n">{{ .number }}</div>
-    <div class="stat-l">{{ .label }}</div>
-  </div>
-  {{ end }}
-</div>
-
 <!-- ── PI ─────────────────────────────────────────────────────────────────── -->
 {{ $pi := index (where .Site.RegularPages "Params.pi" true) 0 }}
 {{ with $pi }}

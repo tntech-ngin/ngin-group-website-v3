@@ -9,6 +9,8 @@
     {{ $active := where .Pages "Params.status" "active" }}
     {{ $completed := where .Pages "Params.status" "completed" }}
 
+    <p class="page-summary">{{ len $active }} active projects · {{ len $completed }} completed · 4 core research areas</p>
+
     <section class="project-section">
       <h2 class="project-section-title">Active</h2>
       <div class="project-grid">

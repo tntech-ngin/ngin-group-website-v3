@@ -8,11 +8,11 @@
 
     {{ if .Content }}<div class="page-content" style="margin-bottom:2rem">{{ .Content }}</div>{{ end }}
 
-    {{ range $status := slice "active" "completed" }}
+    {{ range $status := slice "active" "completed" "other" }}
     {{ $items := where $.Site.Data.grants "status" $status }}
     {{ if $items }}
     <section class="pub-year-group">
-      <h2 class="pub-year">{{ if eq $status "active" }}Active{{ else }}Completed{{ end }}</h2>
+      <h2 class="pub-year">{{ if eq $status "active" }}Active{{ else if eq $status "completed" }}Completed{{ else }}Internal Grants, Gifts, and Other Support{{ end }}</h2>
       <ul class="pub-list">
         {{ range $items }}
         <li class="pub-item">

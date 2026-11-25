@@ -12,6 +12,10 @@
       (dict "key" "undergraduate" "label" "Undergraduate Students")
     }}
 
+    {{ $current := where (where .Pages "Params.status" "current") "Params.pi" "!=" true }}
+    {{ $alumni := where .Pages "Params.status" "alumni" }}
+    <p class="page-summary">{{ len $current }} current members · {{ len $alumni }} alumni</p>
+
     {{ $pis := where .Pages "Params.pi" true }}
     {{ if $pis }}
     <div class="team-section-label">Principal Investigator</div>

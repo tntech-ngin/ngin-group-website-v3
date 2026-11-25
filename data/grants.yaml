@@ -1,5 +1,5 @@
 # External funding. Rendered at /grants/ (layout: grants).
-# status: active | completed. amount is the total award; share is the TNTech portion when different.
+# status: active | completed | other (internal grants, gifts, credits, senior personnel). amount is the total award; share is the TNTech portion when different.
 
 - status: active
   title: "Acquisition of a Multi-Accelerator Architecture for Advanced Scalable Computing Research"
@@ -35,7 +35,7 @@
   funder: "NSF CC* Integration-Large"
   number: "2126148"
   role: "PI"
-  amount: "$997,221"
+  amount: "$997,221 (including REU supplement)"
   years: "2021–2026"
   project: /project/hydra/
   award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2126148"
@@ -98,3 +98,57 @@
   years: "2020–2022"
   project: /project/llris/
   award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2016714"
+
+- status: completed
+  title: "Computer Science Hub Outreach for P-12/K-12 Students and Teachers"
+  funder: "State of Tennessee via Battelle Education"
+  role: "Co-PI"
+  amount: "$50,000"
+  years: "2022–2023"
+
+- status: other
+  title: "CyberCorps Scholarship for Service (Renewal): An Enhanced and Integrated Scholar Experience in Cybersecurity"
+  funder: "NSF SFS"
+  number: "2043324"
+  role: "Senior Personnel"
+  amount: "$4,443,669"
+  years: "2021–2026"
+  award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2043324"
+
+- status: other
+  title: "Open Edge-Cloud Teaching Lab (OECTL)"
+  funder: "Tennessee Tech"
+  role: "PI"
+  amount: "$79,750"
+  years: "2021"
+
+- status: other
+  title: "Integrating Cloud Resources into Genomics Workflow using Next-generation Networking (Faculty Research Grant)"
+  funder: "Tennessee Tech"
+  role: "PI"
+  amount: "$10,000"
+  years: "2020–2021"
+
+- status: other
+  title: "Networking Teaching Laboratory Improvement"
+  funder: "Tennessee Tech"
+  role: "PI"
+  amount: "$5,000"
+  years: "2020"
+
+- status: other
+  title: "x86 node for hICN testbed (equipment gift)"
+  funder: "Cisco"
+  amount: "approx. $35,000"
+
+- status: other
+  title: "Google Cloud Research Credits"
+  funder: "Google"
+  role: "PI"
+  amount: "$5,000"
+  years: "2020–2023"
+
+- status: other
+  title: "Google Cloud Platform Education Grant (cloud credits for teaching)"
+  funder: "Google"
+  amount: "$14,000"
