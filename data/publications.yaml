@@ -1,5 +1,16 @@
 - year: 2026
   entries:
+  - key: jones2026entry
+    title: 'From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions'
+    authors:
+    - Micah Jones
+    - Fadi Mohsen
+    - Usman Rauf
+    - Christos Papadopoulos
+    - Susmit Shannigrahi
+    venue: Vehicular Communications
+    year: 2026
+    link: ''
   - key: usmani2026securing
     title: Securing Video Streams Through Attribute-Based Encryption
     authors:

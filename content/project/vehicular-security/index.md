@@ -29,4 +29,8 @@ The NGIN Lab's vehicular security research addresses two complementary problems:
 
 This work is done in collaboration with Christos Papadopoulos (CSU), Fadi Mohsen, Usman Rauf, and Micah Jones.
 
+**Publications:**
+
+- Micah Jones, Fadi Mohsen, Usman Rauf, Christos Papadopoulos, and Susmit Shannigrahi. ["From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions."](/news/news-2026-vehcom-survey/) *Vehicular Communications*, 2026.
+
 **Code:** [github.com/tntech-ngin](https://github.com/tntech-ngin)

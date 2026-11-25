@@ -12,6 +12,13 @@
 #   link:     optional URL (public site page or external)
 #   notes:    optional one-liner
 
+- date: '2026-11-24'
+  category: research
+  type: paper
+  title: 'From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions'
+  role: accepted
+  notes: Vehicular Communications (Elsevier), review article
+  link: /publication/
 - date: '2026-11-17'
   category: research
   type: paper

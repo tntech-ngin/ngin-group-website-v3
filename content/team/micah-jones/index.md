@@ -9,8 +9,10 @@ image: ""
 category: "ms"
 status: "current"
 years: "2025–"
-focus: ""
+focus: "In-vehicle cybersecurity"
 expertise: []
 ---
 
 MS student in the NGIN Lab. Previously an undergraduate NSF REU researcher in the lab (2023–).
+
+First author of ["From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions."](/news/news-2026-vehcom-survey/) *Vehicular Communications*, 2026.
