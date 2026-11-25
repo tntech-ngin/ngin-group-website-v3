@@ -1,62 +1,64 @@
 {{ define "main" }}
 
-<!-- ── Hero ──────────────────────────────────────────────────────────────── -->
+<!-- ── Hero + PI ──────────────────────────────────────────────────────────── -->
+{{ $pi := index (where .Site.RegularPages "Params.pi" true) 0 }}
 <section class="hero">
   <img src="{{ "images/hero.jpg" | relURL }}" alt="NGIN Lab" class="hero-img">
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <h4 class="hero-kicker">Tennessee Technological University</h4>
-    <h1 class="hero-label">NGIN: Next Generation Internet Research Lab</h1>
-    <h3 class="hero-h1">Building the next generation<br><em>of the Internet</em></h3>
-    <p class="hero-p">The NGIN Lab builds AI-embedded intelligent distributed systems, measures the Internet at exascale, and pushes low-latency AR/VR, video distribution, and intelligent edge IoT to their limits.</p>
-    <div class="hero-actions">
-      <a href="{{ "/about/" | absURL }}" class="btn-primary">About NGIN Lab</a>
-      <a href="{{ "/project/" | absURL }}" class="btn-ghost">View research</a>
-    </div>
-  </div>
-</section>
-
-<!-- ── PI ─────────────────────────────────────────────────────────────────── -->
-{{ $pi := index (where .Site.RegularPages "Params.pi" true) 0 }}
-{{ with $pi }}
-<section class="pi-block">
-  <div class="pi-block-inner">
-    <a href="{{ .RelPermalink }}" class="pi-photo">
-      {{ if .Params.image }}
-      <img src="{{ .RelPermalink }}{{ .Params.image }}" alt="{{ .Params.name }}">
-      {{ else }}
-      <div class="pi-photo--placeholder">?</div>
+    <div class="hero-split">
+      <div class="hero-text">
+        <h4 class="hero-kicker">Tennessee Technological University</h4>
+        <h1 class="hero-label">NGIN: Next Generation Internet Research Lab</h1>
+        <h3 class="hero-h1">Building the next generation<br><em>of the Internet</em></h3>
+        <p class="hero-p">The NGIN Lab builds AI-embedded intelligent distributed systems, measures the Internet at exascale, and pushes low-latency AR/VR, video distribution, and intelligent edge IoT to their limits.</p>
+        <div class="hero-actions">
+          <a href="{{ "/about/" | absURL }}" class="btn-primary">About NGIN Lab</a>
+          <a href="{{ "/project/" | absURL }}" class="btn-ghost">View research</a>
+        </div>
+      </div>
+      {{ with $pi }}
+      <div class="pi-card">
+        <div class="pi-head">
+          <a href="{{ .RelPermalink }}" class="pi-photo">
+            {{ if .Params.image }}
+            <img src="{{ .RelPermalink }}{{ .Params.image }}" alt="{{ .Params.name }}">
+            {{ else }}
+            <div class="pi-photo--placeholder">?</div>
+            {{ end }}
+          </a>
+          <div>
+            <a href="{{ .RelPermalink }}" class="pi-name">{{ .Params.name }}</a>
+            <div class="pi-title">{{ .Params.title }} · {{ .Params.institution }}</div>
+          </div>
+        </div>
+        {{ with .Params.tagline }}<div class="pi-tagline">{{ . | markdownify }}</div>{{ end }}
+        <div class="pi-contact-grid">
+          <div class="pi-contact-col">
+            <div class="pi-contact-label">Physical</div>
+            {{ with .Params.office }}<div class="pi-contact-item">{{ partial "icon.html" "location" }}{{ . }}</div>{{ end }}
+            {{ with .Params.phone }}<div class="pi-contact-item">{{ partial "icon.html" "phone" }}{{ . }}</div>{{ end }}
+          </div>
+          <div class="pi-contact-col">
+            <div class="pi-contact-label">Online</div>
+            {{ with .Params.email }}<a href="mailto:{{ . }}" class="pi-contact-item pi-contact-link">{{ partial "icon.html" "email" }}{{ . }}</a>{{ end }}
+            {{ with .Params.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener" class="pi-contact-item pi-contact-link">{{ partial "icon.html" "linkedin" }}LinkedIn</a>{{ end }}
+            {{ with .Params.website }}<a href="{{ . }}" target="_blank" rel="noopener" class="pi-contact-item pi-contact-link">{{ partial "icon.html" "scholar" }}Google Scholar</a>{{ end }}
+            {{ with .Params.cv_url }}<a href="{{ . | relURL }}" target="_blank" rel="noopener" class="pi-contact-item pi-contact-link">{{ partial "icon.html" "cv" }}Download CV</a>{{ end }}
+          </div>
+        </div>
+        <div class="pi-more">
+          <a href="{{ .RelPermalink }}" class="pi-more-link">Read full bio →</a>
+        </div>
+      </div>
       {{ end }}
-    </a>
-    <div class="pi-info">
-      <a href="{{ .RelPermalink }}" class="pi-name">{{ .Params.name }}</a>
-      <div class="pi-title">{{ .Params.title }} · {{ .Params.institution }}</div>
-      {{ if .Params.tagline }}<p class="pi-tagline">{{ .Params.tagline }}</p>{{ end }}
-      <div class="pi-contact-grid">
-        <div class="pi-contact-col">
-          <div class="pi-contact-label">Physical</div>
-          {{ with .Params.office }}<div class="pi-contact-item">{{ partial "icon.html" "location" }}{{ . }}</div>{{ end }}
-          {{ with .Params.phone }}<div class="pi-contact-item">{{ partial "icon.html" "phone" }}{{ . }}</div>{{ end }}
-        </div>
-        <div class="pi-contact-col">
-          <div class="pi-contact-label">Online</div>
-          {{ with .Params.email }}<a href="mailto:{{ . }}" class="pi-contact-item pi-contact-link">{{ partial "icon.html" "email" }}{{ . }}</a>{{ end }}
-          {{ with .Params.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener" class="pi-contact-item pi-contact-link">{{ partial "icon.html" "linkedin" }}LinkedIn</a>{{ end }}
-          {{ with .Params.website }}<a href="{{ . }}" target="_blank" rel="noopener" class="pi-contact-item pi-contact-link">{{ partial "icon.html" "scholar" }}Google Scholar</a>{{ end }}
-          {{ with .Params.cv_url }}<a href="{{ . | relURL }}" target="_blank" rel="noopener" class="pi-contact-item pi-contact-link">{{ partial "icon.html" "cv" }}Download CV</a>{{ end }}
-        </div>
-      </div>
-      <div class="pi-more">
-        <a href="{{ .RelPermalink }}" class="pi-more-link">Read full bio →</a>
-      </div>
-      {{ with .Params.email }}
-      <div class="pi-highlight">
+    </div>
+    {{ with $pi }}{{ with .Params.email }}
+    <div class="pi-highlight">
       I'm always happy to hear from motivated students interested in PhD opportunities. If that's you, please send (a) a brief CV and (b) a short summary of your research interests. I try to read every email, though I may not always be able to reply individually.</div>
-      {{ end }}
-    </div>
+    {{ end }}{{ end }}
   </div>
 </section>
-{{ end }}
 
 <!-- ── News ───────────────────────────────────────────────────────────────── -->
 <section class="home-section">
