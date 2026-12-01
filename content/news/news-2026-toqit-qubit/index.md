@@ -3,6 +3,8 @@ title: "Tennessee Tech Selected for a $5.7M QUBIT Grant to Build the Tennessee O
 date: 2026-12-01
 draft: true  # EMBARGOED: remove this line and set the date once the announcement is public
 tag: "grant"
+projects:
+  - "toqit"
 summary: "Tennessee Tech has been selected for a QUBIT grant of up to $5.7 million to support the Tennessee Open Quantum Innovation Testbed (TOQIT)."
 ---
 

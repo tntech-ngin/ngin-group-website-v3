@@ -7,6 +7,7 @@
   role: "Co-PI"
   amount: "up to $5,700,000"
   years: "2026–"
+  project: /project/toqit/
 
 - status: active
   title: "Acquisition of a Multi-Accelerator Architecture for Advanced Scalable Computing Research"

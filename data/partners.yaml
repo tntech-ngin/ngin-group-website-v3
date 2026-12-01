@@ -23,6 +23,9 @@ funders:
     logo: "cisco-logo.svg"
     url: "https://www.cisco.com"
 
+  - name: "QUBIT"
+    abbr: "QUBIT"
+
   - name: "Tennessee Board of Regents"
     abbr: "TBR"
     logo: "tbr-logo.png"
