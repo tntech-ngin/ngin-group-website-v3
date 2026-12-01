@@ -2,6 +2,13 @@
 # status: active | completed | other (internal grants, gifts, credits, senior personnel). amount is the total award; share is the TNTech portion when different.
 
 - status: active
+  title: "Tennessee Open Quantum Innovation Testbed (TOQIT)"
+  funder: "QUBIT"
+  role: "Co-PI"
+  amount: "up to $5,700,000"
+  years: "2026–"
+
+- status: active
   title: "Acquisition of a Multi-Accelerator Architecture for Advanced Scalable Computing Research"
   funder: "NSF MRI Track 1"
   number: "2511818"
