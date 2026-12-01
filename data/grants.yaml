@@ -2,11 +2,11 @@
 # status: active | completed | other (internal grants, gifts, credits, senior personnel). amount is the total award; share is the TNTech portion when different.
 
 - status: active
-  title: "Tennessee Open Quantum Innovation Testbed (TOQIT)"
+  title: "Tennessee Open Quantum Innovation Testbed (TOQIT): An Open-Access Photonic Quantum Ecosystem for Networking, Computing, and Sensing"
   funder: "QUBIT"
   role: "Co-PI"
   amount: "up to $5,700,000"
-  years: "2026–"
+  years: "2027–2029"
   project: /project/toqit/
 
 - status: active
