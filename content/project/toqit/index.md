@@ -28,6 +28,6 @@ NGIN Lab leads fiber engineering and deployment coordination for the regional qu
 
 **Funding:** QUBIT grant of up to $5.7 million to Tennessee Technological University. The award is contingent on agreement on the final project scope and budget and execution of a grant contract.
 
-**Team:** Muhammad Ismail (PI), Susmit Shannigrahi (Co-PI), Anthony Skjellum, Mohamed Shaban, Nezih Pala, David Hyde, Haocun Yu, and Matthew Billings, Tennessee Technological University.
+**Team:** Muhammad Ismail (PI), Susmit Shannigrahi (Co-PI), Anthony Skjellum, Mohamed Shaban, Nezih Pala, and Matthew Billings, Tennessee Technological University; David Hyde, Vanderbilt University; and Haocun Yu, University of Tennessee Knoxville.
 
 **Partners:** University of Tennessee Knoxville, Vanderbilt University, Qunnect, ORCA Computing, and Single Quantum, with support from Middle Tennessee State University, University of Tennessee Chattanooga, Texas A&M University, Virginia Tech, Idaho National Laboratory, and Argonne National Laboratory.
