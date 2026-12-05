@@ -12,6 +12,13 @@
 #   link:     optional URL (public site page or external)
 #   notes:    optional one-liner
 
+- date: '2026-11-30'
+  category: research
+  type: grant
+  title: 'Launch Tennessee Proof-of-Concept: Agentic-SecureStream3D'
+  role: PI
+  notes: $15,000
+  link: /project/securestream3d/
 - date: '2026-11-24'
   category: research
   type: paper

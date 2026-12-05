@@ -2,6 +2,14 @@
 # status: active | completed | other (internal grants, gifts, credits, senior personnel). amount is the total award; share is the TNTech portion when different.
 
 - status: active
+  title: "Agentic-SecureStream3D: Bandwidth-Efficient, Low-Latency, Secure Streaming of 3D Point Cloud Content using AI Agents"
+  funder: "Launch Tennessee Proof-of-Concept (POC)"
+  role: "PI"
+  amount: "$15,000"
+  years: "2026–"
+  project: /project/securestream3d/
+
+- status: active
   title: "Acquisition of a Multi-Accelerator Architecture for Advanced Scalable Computing Research"
   funder: "NSF MRI Track 1"
   number: "2511818"

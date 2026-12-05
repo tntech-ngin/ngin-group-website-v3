@@ -33,6 +33,11 @@ funders:
     logo: "battelle-logo.png"
     url: "https://education.battelle.org"
 
+  - name: "Launch Tennessee"
+    abbr: "LaunchTN"
+    logo: "launchtn-logo.png"
+    url: "https://launchtn.org"
+
 collaborators:
   - name: "Tennessee Technological University"
     abbr: "TTU"
