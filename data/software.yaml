@@ -13,7 +13,7 @@
 
 - name: "NDN Data Collection Framework"
   funder: "NSF funded"
-  url: "https://www.tntech-ngin.net/datasets"
+  url: "https://tntech-ngin.net/datasets/"
   description: "NDN data collection toolset."
 
 - name: "N-DISE"
