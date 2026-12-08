@@ -126,7 +126,7 @@
     doi: ''
     link: ''
     arxiv: ''
-    abstract: ''
+    abstract: Synthetic network traffic generation is increasingly driven by machine learning, with recent work exploring GAN-based, transformer-based, and diffusion-based approaches. In this preliminary study, we investigate whether a diffusion-transformer framework can faithfully reproduce packet-level backbone traffic directly from raw sequences, without image encoding or flow-level abstraction. Trained on 80 GB of CAIDA 100G backbone traces, the framework can faithfully reproduce the observed distribution of packet size, inter-arrival timing, and protocol composition. We report an illustrative comparison against a smaller-scale training run, and discuss the limitations of the current evaluation and outline open challenges such as held-out generalization testing, baseline comparison, longer-horizon coherence, and formal privacy guarantees as directions for future work.
     pages: ''
     primary: true
     bibtex: "@inproceedings{puttaswamy2026scaling,\n  author    = {Shashwitha Puttaswamy and Sadat Bin Faruque and Sankalpa Timilsina and Susmit Shannigrahi},\n  title     = {Scaling Synthetic Network Traffic Generation with Diffusion Transformers},\n  booktitle = {2026 IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS)},\n  year      = {2026}\n}"
@@ -220,7 +220,7 @@
     doi: 10.18260/1-2--55948
     link: https://doi.org/10.18260/1-2--55948
     arxiv: ''
-    abstract: ''
+    abstract: 'This paper presents a hands-on outreach activity aimed at increasing high school students’ interest in engineering disciplines through a practical, real-world application: coffee brewing analysis and sensor interfacing. The activity, designed for 10th-grade students, introduces basic concepts in engineering, computing, and data analysis by allowing students to collect data using Phidget sensors and analyze coffee brewing variables such as pH, turbidity, and extraction yield. By combining curiosity-driven inquiry with interactive, hands-on learning experiences, this activity encourages students to explore potential careers in science, technology, engineering, and mathematics (STEM). We discuss the design of the lab, its implementation, and preliminary results from student feedback. Our findings suggest that this multifaceted, real-world application of engineering principles significantly enhances student engagement and understanding of engineering concepts.'
     pages: ''
     primary: true
     bibtex: "@inproceedings{yelamarthi2025brewing,\n  author    = {Kumar Yelamarthi and Susmit Shannigrahi and Sahaya Jestus Lazer},\n  title     = {Brewing Interest in Engineering and Computer Science: A Hands-On Coffee Roasting and Brewing Lab for High School Outreach},\n  booktitle = {2025 ASEE Annual Conference & Exposition},\n  year      = {2025},\n  doi       = {10.18260/1-2--55948}\n}"
@@ -579,7 +579,7 @@
     - hydra-a-federated-data-repository-over-ndn
     - a-federated-data-repository-using-named-data-networking
     - designing-hydra-with-centralized-versus-decentralized-control-a
-    - ndn-sci-building-a-large-scientific-data-management-framework-using
+    - named-data-networking-strategies-for-improving-large-scientific-data
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
 - year: 2023
   entries:
@@ -764,8 +764,8 @@
     bibtex: "@inproceedings{sankalpa2023capture,\n  author    = {Sankalpa Timilsina and Davide Pesavento and Junxiao Shi and Susmit Shannigrahi and Lotfi Benmohamed},\n  title     = {Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed},\n  booktitle = {ACM Conference on Information-Centric Networking (ACM ICN ’23)},\n  year      = {2023},\n  pages     = {101--108},\n  doi       = {10.1145/3623565.3623707}\n}"
     related:
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
-    - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
     - scaling-synthetic-network-traffic-generation-with-diffusion
+    - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
 - year: 2022
   entries:
   - key: reddick2022case
@@ -983,8 +983,8 @@
     - named-data-networking-in-climate-research-and-hep-applications
     - capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed
     - sandie-sdn-assisted-ndn-for-data-intensive-experiments
-    - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
     - managing-scientific-data-with-named-data-networking
+    - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
   - key: islam2022software1
     title: Graph Neural Network Based Prediction of Data Traffic in Cyber-Physical Smart Power Grids
     authors:
@@ -1077,7 +1077,6 @@
     - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
     - securing-video-streams-through-attribute-based-encryption
     - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
-    - ndn-sci-for-managing-large-scale-genomics-data
   - key: threet2022securing
     title: Securing Automotive Architectures with Named Data Networking
     authors:
@@ -1245,7 +1244,6 @@
     - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
     - a-federated-data-repository-using-named-data-networking
     - hydra-a-federated-data-repository-over-ndn
-    - ndn-sci-building-a-large-scientific-data-management-framework-using
   - key: papadopoulos2021name
     title: A Name-Based Secure Communications Architecture for Vehicular Networks
     authors:
@@ -1446,8 +1444,8 @@
     related:
     - a-framework-for-location-independent-data-and-compute-for-data
     - ndn-construction-for-big-science-lessons-learned-from-establishing-a
-    - named-data-networking-for-genomics-data-management-and-integrated
     - discovering-in-network-caching-policies-in-ndn-networks-from-a
+    - named-data-networking-for-genomics-data-management-and-integrated
     - hydra-a-federated-data-repository-over-ndn
   - key: 10.1145/3411496.3421221
     title: 'Dynamic Address Validation Array (DAVA): A Moving Target Defense Protocol for CAN Bus'
@@ -1589,11 +1587,11 @@
     primary: true
     bibtex: "@inproceedings{shannigrahi2018ndnsci,\n  author    = {Susmit Shannigrahi and Chengyu Fan and Christos Papadopoulos and Alex Feltus},\n  title     = {NDN-SCI for Managing Large Scale Genomics Data},\n  booktitle = {Proceedings of the 5th ACM Conference on Information-Centric Networking (ICN), poster},\n  year      = {2018},\n  pages     = {204--205},\n  doi       = {10.1145/3267955.3269022}\n}"
     related:
-    - ndn-sci-building-a-large-scientific-data-management-framework-using
     - managing-scientific-data-with-named-data-networking
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
     - ndn-construction-for-big-science-lessons-learned-from-establishing-a
     - case-study-of-attribute-based-access-control-for-genomics-data-using
+    - ndn-tr68-utilizing-ndn-for-domain-science-applications-a-genomics
   - key: Shannigrahi:2018:BID:3229574.3229575
     title: 'Bridging the ICN Deployment Gap with IPoC: An IP-over-ICN Protocol for 5G Networks'
     authors:
@@ -1639,9 +1637,9 @@
     related:
     - request-aggregation-caching-and-forwarding-strategies-for-improving
     - managing-scientific-data-with-named-data-networking
-    - ndn-sci-building-a-large-scientific-data-management-framework-using
     - named-data-networking-in-climate-research-and-hep-applications
     - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
+    - scari-a-strategic-caching-and-reservation-protocol-for-icn
   - key: '8540804'
     title: 'NDN Construction for Big Science: Lessons Learned from Establishing a Testbed'
     authors:
@@ -1669,29 +1667,6 @@
     - ndn-sci-for-managing-large-scale-genomics-data
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
     - request-aggregation-caching-and-forwarding-strategies-for-improving
-  - key: journal
-    title: NDN-SCI - Building a Large Scientific Data Management Framework using Named Data Networking(under review)
-    authors:
-    - Susmit Shannigrahi
-    - Chengyu Fan
-    - Christos Papadopoulos
-    venue: IEEE Transactions on Computing Systems
-    year: 2018
-    slug: ndn-sci-building-a-large-scientific-data-management-framework-using
-    type: article
-    doi: ''
-    link: ''
-    arxiv: ''
-    abstract: ''
-    pages: 1-18
-    primary: true
-    bibtex: "@article{journal,\n  author    = {Susmit Shannigrahi and Chengyu Fan and Christos Papadopoulos},\n  title     = {NDN-SCI - Building a Large Scientific Data Management Framework using Named Data Networking(under review)},\n  journal   = {IEEE Transactions on Computing Systems},\n  year      = {2018},\n  publisher = {IEEE},\n  pages     = {1-18}\n}"
-    related:
-    - ndn-sci-for-managing-large-scale-genomics-data
-    - named-data-networking-strategies-for-improving-large-scientific-data
-    - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
-    - managing-scientific-data-with-named-data-networking
-    - designing-hydra-with-centralized-versus-decentralized-control-a
   - key: Shannigrahi:scari
     title: 'SCARI: A Strategic Caching and Reservation Protocol for ICN'
     authors:
