@@ -520,3 +520,5 @@ body {
 @media (max-width:600px) { .page-pager { grid-template-columns:1fr; } .page-pager-up, .page-pager-next { text-align:left; } }
 .service-list .news-line-title a { color:var(--navy); font-weight:600; }
 .service-list .news-line-title a:hover { color:var(--orange-dark); }
+
+.pub-title a:hover { color: var(--orange-dark); text-decoration: underline; }

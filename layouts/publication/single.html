@@ -1,0 +1,79 @@
+{{ define "head" }}
+{{ $p := .Params.paper }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{/* Google Scholar reads these */}}
+<meta name="citation_title" content="{{ $p.title }}">
+{{ range $p.authors }}<meta name="citation_author" content="{{ . }}">
+{{ end }}{{ with $p.year }}<meta name="citation_publication_date" content="{{ . }}">{{ end }}
+{{ if $p.venue }}
+  {{ if eq $p.type "article" }}<meta name="citation_journal_title" content="{{ $p.venue }}">
+  {{ else if in (slice "inproceedings" "conference") $p.type }}<meta name="citation_conference_title" content="{{ $p.venue }}">
+  {{ else if in (slice "mastersthesis" "phdthesis") $p.type }}<meta name="citation_dissertation_institution" content="{{ $p.venue }}">
+  {{ else if eq $p.type "techreport" }}<meta name="citation_technical_report_institution" content="{{ $p.venue }}">
+  {{ end }}
+{{ end }}
+{{ with $p.pages }}
+  {{ $r := split (replace (replace . "–" "-") "--" "-") "-" }}
+  <meta name="citation_firstpage" content="{{ index $r 0 }}">
+  {{ if gt (len $r) 1 }}<meta name="citation_lastpage" content="{{ index $r 1 }}">{{ end }}
+{{ end }}
+{{ with $p.doi }}<meta name="citation_doi" content="{{ . }}">{{ end }}
+{{ with $p.arxiv }}<meta name="citation_arxiv_id" content="{{ . }}">{{ end }}
+<meta name="citation_abstract_html_url" content="{{ .Permalink }}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ $p.title }}">
+<meta property="og:description" content="{{ .Description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{ end }}
+
+{{ define "main" }}
+{{ $p := .Params.paper }}
+<article class="page-wrap">
+  <div class="page-inner">
+    <header class="page-header">
+      <div class="eyebrow"><a href="{{ "/publication/" | relURL }}">Publications</a></div>
+      <h1>{{ $p.title }}</h1>
+    </header>
+    <div class="page-content paper">
+      <p>{{ delimit $p.authors ", " }}</p>
+      <p><em>{{ $p.venue }}</em>{{ with $p.year }}, {{ . }}{{ end }}{{ with $p.pages }}, pp. {{ . }}{{ end }}</p>
+      <p>
+        {{ if $p.doi }}<a href="https://doi.org/{{ $p.doi }}">Published version (DOI)</a>{{ else if $p.link }}<a href="{{ $p.link }}">Published version</a>{{ end }}
+        {{ with $p.arxiv }}{{ if or $p.doi $p.link }} · {{ end }}<a href="https://arxiv.org/pdf/{{ . }}">Free PDF (arXiv)</a>{{ end }}
+        {{ if eq $p.doi "10.1145/3623565.3623707" }} · <a href="{{ "/datasets/ndn-traffic-traces/" | relURL }}">Dataset</a>{{ end }}
+        {{ if eq $p.doi "10.1109/LCN60385.2024.10639626" }} · <a href="{{ "/datasets/science-dmz-measurements/" | relURL }}">Dataset</a>{{ end }}
+      </p>
+
+      {{ with $p.abstract }}
+      <h2>Abstract</h2>
+      <p>{{ . }}</p>
+      {{ end }}
+
+      <h2>Cite this paper</h2>
+      <blockquote>{{ delimit $p.authors ", " }}. "{{ $p.title }}." <em>{{ $p.venue }}</em>{{ with $p.year }}, {{ . }}{{ end }}.{{ with $p.doi }} https://doi.org/{{ . }}{{ end }}</blockquote>
+      <pre class="bibtex"><code>{{ $p.bibtex }}</code></pre>
+
+      {{ with $p.related }}
+      <h2>Related papers</h2>
+      <ul>
+        {{ range . }}{{ with site.GetPage (printf "/publication/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> ({{ .Params.paper.year }})</li>{{ end }}{{ end }}
+      </ul>
+      {{ end }}
+    </div>
+  </div>
+</article>
+
+<style>
+  .paper blockquote { border-left: 3px solid var(--orange-dark); padding-left: 1rem; margin: 0 0 1rem; }
+  .paper .bibtex { white-space: pre-wrap; background: var(--bg-alt); padding: 1rem; border-radius: 6px; font-size: 13px; line-height: 1.5; margin-bottom: 1rem; }
+  .paper ul { padding-left: 1.25rem; margin-bottom: 1rem; }
+</style>
+
+{{ $authors := slice }}
+{{ range $p.authors }}{{ $authors = $authors | append (dict "@type" "Person" "name" .) }}{{ end }}
+{{ $same := slice }}
+{{ with $p.doi }}{{ $same = $same | append (printf "https://doi.org/%s" .) }}{{ end }}
+{{ with $p.arxiv }}{{ $same = $same | append (printf "https://arxiv.org/abs/%s" .) }}{{ end }}
+{{ $ld := dict "@context" "https://schema.org" "@type" "ScholarlyArticle" "headline" $p.title "name" $p.title "author" $authors "url" .Permalink "datePublished" (printf "%v" $p.year) "isPartOf" (dict "@type" "CreativeWork" "name" $p.venue) "abstract" $p.abstract "sameAs" $same }}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{ end }}

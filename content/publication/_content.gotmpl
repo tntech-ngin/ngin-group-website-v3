@@ -1,0 +1,18 @@
+{{/* One page per paper, built from data/publications.yaml */}}
+{{ range hugo.Data.publications }}
+  {{ range .entries }}
+    {{ if .primary }}
+      {{ $desc := .abstract }}
+      {{ if not $desc }}{{ $desc = printf "%s. %s, %v. By %s." .title .venue .year (delimit .authors ", ") }}{{ end }}
+      {{ if gt (len $desc) 160 }}{{ $desc = printf "%s..." (substr $desc 0 155) }}{{ end }}
+      {{ $.AddPage (dict
+        "path" .slug
+        "kind" "page"
+        "title" .title
+        "description" $desc
+        "dates" (dict "date" (time.AsTime (printf "%v-01-01" (.year | default 2000))))
+        "params" (dict "paper" .)
+      ) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
