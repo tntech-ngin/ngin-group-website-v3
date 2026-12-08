@@ -2,7 +2,8 @@
 title: "NDN Traffic Traces Dataset"
 description: "Real Named Data Networking (NDN) traffic traces from the NDN testbed, 2023-2026. pcapng packet captures, available on request from the NGIN Lab."
 date: 2026-12-08
-layout: "datasets"
+weight: 1
+summary: "Real Named Data Networking traffic from the NDN testbed, 2023-2026. pcapng packet captures, 149.6 GB."
 ---
 
 Real Named Data Networking (NDN) traffic, captured daily on routers of the global [NDN testbed](https://named-data.net/ndn-testbed/) since April 2023. The dataset holds `pcapng` packet traces from universities and research labs in the United States, Brazil, Europe, India and Japan.

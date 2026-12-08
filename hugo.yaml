@@ -19,6 +19,8 @@ params:
       url: "/grants/"
     - name: "Software"
       url: "/software/"
+    - name: "Datasets"
+      url: "/datasets/"
     - name: "Publications"
       url: "/publication/"
     - name: "Honors"

@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Science DMZ and Campus Network Performance Measurements",
+  "description": "Active network measurements comparing a Science DMZ with a general-purpose campus network at Tennessee Technological University: ping, traceroute, iPerf3 and data transfer results from campus hosts, Science DMZ hosts and Google Cloud virtual machines, June 2023 to March 2024. Available on request by email.",
+  "url": "https://tntech-ngin.net/datasets/science-dmz-measurements/",
+  "keywords": [
+    "Science DMZ",
+    "network measurement",
+    "latency",
+    "throughput",
+    "jitter",
+    "traceroute",
+    "ping",
+    "iPerf3",
+    "campus network",
+    "Internet2",
+    "perfSONAR"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "NGIN Lab, Tennessee Technological University",
+    "url": "https://tntech-ngin.net/",
+    "email": "sshannigrahi@tntech.edu"
+  },
+  "citation": "Mutter, E. and Shannigrahi, S. (2024). Science DMZ Networks: How Different Are They Really? IEEE LCN 2024, 1-9. https://doi.org/10.1109/LCN60385.2024.10639626",
+  "license": "https://opensource.org/license/mit",
+  "conditionsOfAccess": "Available on request by email to sshannigrahi@tntech.edu",
+  "temporalCoverage": "2023-06-20/2024-03-04",
+  "measurementTechnique": "Active measurement with ping, traceroute, iPerf3 and packet capture of file downloads",
+  "dateModified": "2026-12-08"
+}

@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "NDN Traffic Traces from the Named Data Networking Testbed",
+  "alternateName": "NDN traffic traces",
+  "description": "Real Named Data Networking (NDN) traffic captured daily on routers of the global NDN testbed since April 2023. pcapng packet traces compressed with Zstandard, 20,123 files (149.6 GB), from universities and research labs in the United States, Brazil, Europe, India and Japan. Available on request by email.",
+  "url": "https://tntech-ngin.net/datasets/ndn-traffic-traces/",
+  "sameAs": "https://github.com/tntech-ngin/ndn-traffic-traces",
+  "keywords": [
+    "Named Data Networking",
+    "NDN",
+    "traffic traces",
+    "packet capture",
+    "pcapng",
+    "Information-Centric Networking",
+    "network measurement",
+    "NDN testbed"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "NGIN Lab, Tennessee Technological University",
+    "url": "https://tntech-ngin.net/",
+    "email": "sshannigrahi@tntech.edu"
+  },
+  "citation": "Timilsina, S., Pesavento, D., Shi, J., Shannigrahi, S., and Benmohamed, L. (2023). Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed. ICN '23, 101-108. https://doi.org/10.1145/3623565.3623707",
+  "license": "https://opendatacommons.org/licenses/by/1.0/",
+  "conditionsOfAccess": "Available on request by email to sshannigrahi@tntech.edu",
+  "temporalCoverage": "2023-04-19/2026-12-08",
+  "measurementTechnique": "Packet capture on NDN testbed routers with ndntdump",
+  "dateModified": "2026-12-08"
+}

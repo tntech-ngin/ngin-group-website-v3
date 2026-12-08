@@ -25,3 +25,5 @@ Key outcomes:
 **Funding:** NSF CC* Networking Infrastructure #2018373 — *Creation of a Science DMZ and 10Gbps Connection to Internet2 for Tennessee Tech University* ($292,322, including REU supplement, 2020–2024)
 
 **Team:** Susmit Shannigrahi (PI)
+
+**Dataset:** [Science DMZ network measurements](/datasets/science-dmz-measurements/)

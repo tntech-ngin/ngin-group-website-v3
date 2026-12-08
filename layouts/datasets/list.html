@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="page-wrap">
+  <div class="page-inner">
+    <header class="page-header">
+      <div class="eyebrow">Datasets</div>
+      <h1>{{ .Title }}</h1>
+    </header>
+    <div class="page-content">
+      {{ .Content }}
+      {{ range .Pages.ByWeight }}
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p>{{ .Params.summary }}</p>
+      {{ end }}
+    </div>
+  </div>
+</div>
+{{ end }}

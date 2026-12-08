@@ -29,3 +29,5 @@ Key properties:
 The NGIN Lab has contributed to NDN since 2013, including core contributions to NFD (the NDN Forwarding Daemon), ndn-cxx, NDN-atmos (climate data), and SANDIE (HEP data). NDN software from this lab has been deployed at CERN, Caltech, LBNL, Clemson, and CSU.
 
 **Code:** [github.com/named-data](https://github.com/named-data) | [github.com/tntech-ngin](https://github.com/tntech-ngin)
+
+**Dataset:** [NDN traffic traces from the NDN testbed](/datasets/ndn-traffic-traces/)
