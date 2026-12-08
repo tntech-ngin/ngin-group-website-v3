@@ -11,6 +11,9 @@ status: "completed"
 funder: "NSF CCRI #2016714"
 amount: "$132,200"
 collaborators: []
+papers:
+  - next-generation-networking-and-edge-computing-for-mixed-reality-real
+  - cledge-a-hybrid-cloud-edge-computing-framework-over-information-centric
 ---
 
 The AR/VR community agrees that ideal end-to-end latency for immersive communication should be 10–50 ms. Achieving this with current cloud computing and network technology is extremely difficult — round-trip times to centralized cloud data centers alone often exceed this budget.

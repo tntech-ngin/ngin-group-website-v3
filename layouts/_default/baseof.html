@@ -3,8 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
-  <meta name="description" content="{{ if .Description }}{{ .Description }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  {{ $pageTitle := or .Params.seo_title .Title }}
+  {{ if and (eq .Section "talks") .IsPage }}{{ $pageTitle = printf "%s (%s, %s)" .Title .Params.venue (.Date.Format "2006") }}{{ end }}
+  {{ $desc := or .Description .Params.summary }}
+  {{ if and (eq .Section "talks") .IsPage }}
+    {{ $kind := cond (eq .Params.tag "invited-talk") "Invited talk by Susmit Shannigrahi" "Conference or workshop presentation" }}
+    {{ $with := "" }}{{ with .Params.coauthors }}{{ $with = printf " with %s" (delimit . ", " " and ") }}{{ end }}
+    {{ $desc = printf "%s%s at %s, %s: %s." $kind $with .Params.venue (.Date.Format "2006") .Title }}
+  {{ end }}
+  {{ if and (not $desc) .IsPage }}{{ $desc = .Summary }}{{ end }}
+  {{ if and (not $desc) (eq .Kind "term") }}{{ $desc = printf "NGIN Lab research projects tagged %s, at Tennessee Technological University." .Title }}{{ end }}
+  {{ $desc = or $desc site.Params.description }}
+  {{ $desc = $desc | plainify | htmlUnescape }}
+  {{ if gt (strings.RuneCount $desc) 160 }}{{ $desc = printf "%s..." (substr $desc 0 155) }}{{ end }}
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $pageTitle }} — {{ .Site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $pageTitle }}{{ end }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta name="twitter:card" content="summary">
+  {{ if not .IsHome }}
+    {{ $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" site.Title "item" site.Home.Permalink) }}
+    {{ with .CurrentSection }}{{ if and (ne .Kind "home") (ne . $) }}{{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink) }}{{ end }}{{ end }}
+    {{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add (len $crumbs) 1) "name" .Title "item" .Permalink) }}
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs | jsonify | safeJS }}</script>
+  {{ end }}
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
   <link rel="icon" href="{{ "favicon.ico" | relURL }}">
   {{ if .Params.noindex }}<meta name="robots" content="noindex, nofollow">{{ end }}

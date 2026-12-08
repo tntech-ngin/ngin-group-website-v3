@@ -10,6 +10,11 @@ summary: "Bandwidth-efficient, low-latency, secure streaming of 3D point cloud c
 status: "active"
 funder: "Launch Tennessee"
 amount: "$15,000"
+papers:
+  - secure-point-cloud-streaming-with-learning-based-super-resolution
+  - learning-based-reconstruction-attacks-on-coordinate-obfuscated-point
+  - lightweight-drm-for-volumetric-point-clouds-through-attribute-based
+  - abe-vvs-attribute-based-encrypted-volumetric-video-streaming
 ---
 
 3D point clouds are used for immersive AR/VR content. They are large, so they are hard to stream with low delay, and encrypting all of the data adds more cost.

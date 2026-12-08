@@ -1,6 +1,5 @@
 {{ define "head" }}
 {{ $p := .Params.paper }}
-<link rel="canonical" href="{{ .Permalink }}">
 {{/* Google Scholar reads these */}}
 <meta name="citation_title" content="{{ $p.title }}">
 {{ range $p.authors }}<meta name="citation_author" content="{{ . }}">
@@ -20,10 +19,6 @@
 {{ with $p.doi }}<meta name="citation_doi" content="{{ . }}">{{ end }}
 {{ with $p.arxiv }}<meta name="citation_arxiv_id" content="{{ . }}">{{ end }}
 <meta name="citation_abstract_html_url" content="{{ .Permalink }}">
-<meta property="og:type" content="article">
-<meta property="og:title" content="{{ $p.title }}">
-<meta property="og:description" content="{{ .Description }}">
-<meta property="og:url" content="{{ .Permalink }}">
 {{ end }}
 
 {{ define "main" }}

@@ -5,43 +5,66 @@
   funder: "NSF funded"
   url: "https://github.com/tntech-ngin/ndn-hydra/"
   description: "A federated data repository for big science."
+  details: "It joins storage servers contributed by research communities into one repository over Named Data Networking, with automated replication and data requested by name. Written in Python."
+  project: /project/hydra/
+  paper: hydra-a-scalable-decentralized-p2p-storage-federation-for-large
 
 - name: "hipFT"
   funder: "NSF funded"
-  url: "https://hipft.net"
+  url: "/project/hipft/"
   description: "Error-free file transfer for large scientific data."
+  details: "It adds end-to-end integrity verification beyond what TCP provides, for high-bandwidth Science DMZ networks."
+  paper: looking-for-errors-tcp-misses
 
 - name: "NDN Data Collection Framework"
   funder: "NSF funded"
-  url: "https://tntech-ngin.net/datasets/ndn-traffic-traces/"
+  url: "/datasets/ndn-traffic-traces/"
   description: "NDN data collection toolset."
+  details: "Scripts that capture Named Data Networking traffic on testbed routers, plot it, and replay it in ndnSIM."
+  code:
+    - {label: "Capture scripts", url: "https://github.com/tntech-ngin/ndn-traffic-capture-scripts"}
+    - {label: "Plotting scripts", url: "https://github.com/tntech-ngin/ndn-traffic-plotting-scripts"}
+    - {label: "ndnSIM replay", url: "https://github.com/tntech-ngin/ndn-traffic-replay-ndnSIM"}
+  paper: capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed
 
 - name: "N-DISE"
   funder: "NSF funded"
   url: "https://github.com/neu-yehlab/n-dise"
   description: "NDN for Data Intensive Science Experiments."
+  details: "Petascale data distribution, caching and access over Named Data Networking for high-energy physics, including an XRootD plugin."
+  project: /project/n-dise/
+  paper: n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
 
 - name: "NDN-SCI"
   funder: "NSF funded"
   url: "https://github.com/named-data/ndn-atmos"
   description: "An NDN-based scientific data management framework."
+  details: "Dataset discovery and synchronized name catalogs for climate and high-energy physics data."
+  paper: managing-scientific-data-with-named-data-networking
 
 - name: "IPoC"
   funder: "CableLabs"
   url: "https://github.com/named-data/IPoC"
   description: "An IP-over-ICN protocol for 5G mobile networks."
+  details: "It tunnels IP traffic over a Content Centric or Named Data Network to provide an IP mobility plane for mobile networks."
+  paper: bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
 
 - name: "NFD"
   funder: "NSF funded"
   url: "https://github.com/named-data/NFD"
   description: "The Named Data Networking Forwarding Daemon."
+  details: "The network forwarder that implements the NDN protocol, designed to be modular and extensible for experiments."
+  paper: nfd-developer-s-guide
 
 - name: "ndn-cxx"
   funder: "NSF funded"
   url: "https://github.com/named-data/ndn-cxx"
   description: "A C++ library implementing the Named Data Networking primitives."
+  details: "The library that NFD and many NDN applications are built on."
 
 - name: "SANDIE"
   funder: "NSF funded"
   url: "https://github.com/cmscaltech/sandie-ndn"
   description: "SDN-assisted NDN for data-intensive science."
+  details: "Named Data Networking for distributing Large Hadron Collider data."
+  paper: sandie-sdn-assisted-ndn-for-data-intensive-experiments

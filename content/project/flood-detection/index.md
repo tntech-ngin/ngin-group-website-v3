@@ -9,6 +9,9 @@ tags:
 summary: "Low-cost camera and water level sensors with edge machine learning to detect and forecast floods in real time."
 status: "active"
 collaborators: []
+papers:
+  - multimodal-deep-learning-for-flood-detection-integrating-water-level
+  - aquacam-an-ml-enhanced-low-cost-deploy-anywhere-water-level-detection
 ---
 
 Flood monitoring usually depends on expensive, purpose-built instruments, which limits how many sites can be watched. This project builds low-cost sensing and machine learning systems that detect and forecast floods in real time.

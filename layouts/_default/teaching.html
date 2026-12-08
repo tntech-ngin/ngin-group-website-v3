@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article class="page-wrap">
+  <div class="page-inner">
+    <header class="page-header">
+      <h1>{{ .Title }}</h1>
+    </header>
+    <div class="page-content">
+      <h2>Courses</h2>
+      {{ range .Params.courses }}
+      <h3 id="{{ .name | urlize }}">{{ .name }} ({{ .code }})</h3>
+      <p>{{ .description }}</p>
+      <p>Course sites: {{ range $i, $s := .sites }}{{ if $i }} · {{ end }}<a href="{{ $s.url }}">{{ $s.label }}</a>{{ end }}</p>
+      {{ end }}
+      {{ .Content }}
+    </div>
+  </div>
+</article>
+
+{{ $list := slice }}
+{{ range .Params.courses }}
+  {{ $c := dict "@type" "Course" "name" .name "courseCode" .code "description" .description "provider" (dict "@type" "CollegeOrUniversity" "name" "Tennessee Technological University") }}
+  {{ $list = $list | append (dict "@type" "ListItem" "position" (add (len $list) 1) "item" $c) }}
+{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ItemList" "name" "Courses" "itemListElement" $list | jsonify | safeJS }}</script>
+{{ end }}

@@ -14,6 +14,14 @@ collaborators:
   - "Caltech"
   - "LBNL"
   - "Clemson"
+papers:
+  - capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed
+  - request-aggregation-caching-and-forwarding-strategies-for-improving
+  - managing-scientific-data-with-named-data-networking
+  - named-data-networking-for-genomics-data-management-and-integrated
+  - what-s-in-a-name-naming-big-science-data-in-named-data-networking
+  - supporting-climate-research-using-named-data-networking
+  - nfd-developer-s-guide
 ---
 
 The current Internet was designed to connect computers — hosts — and everything is addressed by location (IP address). As the Internet has evolved into a content delivery system, this host-centric model creates inefficiencies: the same popular content is downloaded repeatedly from origin servers, security is bolted on rather than built in, and mobility requires complex workarounds.

@@ -6,6 +6,7 @@ venue: "UCLA, CA"
 summary: "UCLA, CA, 2015"
 projects:
   - "ndn"
+paper: managing-scientific-data-with-named-data-networking
 ---
 
 Presented at UCLA, CA, 2015.

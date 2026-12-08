@@ -6,6 +6,7 @@ venue: "ICN 2017, Berlin, DE"
 summary: "ICN 2017, Berlin, DE, 2017"
 projects:
   - "ndn"
+paper: request-aggregation-caching-and-forwarding-strategies-for-improving
 ---
 
 Presented at ICN 2017, Berlin, DE, 2017.

@@ -11,6 +11,13 @@ summary: "Securing in-vehicle CAN bus communication and vehicle-to-everything (V
 status: "active"
 collaborators:
   - "Colorado State University"
+papers:
+  - an-argument-for-ndn-bridges-in-hierarchical-in-vehicle-networks
+  - securing-automotive-architectures-with-named-data-networking
+  - a-name-based-secure-communications-architecture-for-vehicular-networks
+  - dynamic-address-validation-array-dava-a-moving-target-defense-protocol
+  - in-vehicle-networking-with-ndn
+  - demo-in-vehicle-communication-using-named-data-networking
 ---
 
 Modern vehicles are increasingly connected — to each other, to roadside infrastructure, and to the cloud — while running hundreds of electronic control units (ECUs) communicating over the Controller Area Network (CAN bus). This creates a large and largely unprotected attack surface: CAN bus has no built-in authentication or encryption, and a compromised ECU can issue commands to brakes, steering, and engine systems.

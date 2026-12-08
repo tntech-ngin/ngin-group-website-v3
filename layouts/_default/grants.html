@@ -15,13 +15,13 @@
       <h2 class="pub-year">{{ if eq $status "active" }}Active{{ else if eq $status "completed" }}Completed{{ else }}Internal Grants, Gifts, and Other Support{{ end }}</h2>
       <ul class="pub-list">
         {{ range $items }}
-        <li class="pub-item">
-          <p class="pub-title">{{ .title }}</p>
+        <li class="pub-item" id="{{ with .number }}grant-{{ . }}{{ else }}{{ .title | urlize }}{{ end }}">
+          <h3 class="pub-title">{{ if .project }}<a href="{{ .project }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
           <p class="pub-authors">{{ .funder }}{{ with .number }} #{{ . }}{{ end }}{{ with .role }} · <strong>{{ . }}</strong>{{ end }}</p>
           <p class="pub-meta">
             <span class="pub-venue">{{ .amount }}{{ with .share }} (TNTech share {{ . }}){{ end }}{{ with .years }} · {{ . }}{{ end }}</span>
-            {{ with .project }}<a href="{{ . }}" class="pub-link">Project →</a>{{ end }}
-            {{ with .award_url }}<a href="{{ . }}" target="_blank" rel="noopener" class="pub-link">Award →</a>{{ end }}
+            {{ if .project }}<a href="{{ .project }}" class="pub-link">Project page →</a>{{ end }}
+            {{ if .award_url }}<a href="{{ .award_url }}" target="_blank" rel="noopener" class="pub-link">NSF award {{ .number }} →</a>{{ end }}
           </p>
         </li>
         {{ end }}
@@ -29,6 +29,15 @@
     </section>
     {{ end }}
     {{ end }}
+
+    {{ $list := slice }}
+    {{ range $.Site.Data.grants }}{{ if ne .status "other" }}
+      {{ $g := dict "@type" "MonetaryGrant" "name" .title "funder" (dict "@type" "Organization" "name" .funder) }}
+      {{ with .number }}{{ $g = merge $g (dict "identifier" .) }}{{ end }}
+      {{ with .award_url }}{{ $g = merge $g (dict "url" .) }}{{ end }}
+      {{ $list = $list | append (dict "@type" "ListItem" "position" (add (len $list) 1) "item" $g) }}
+    {{ end }}{{ end }}
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ItemList" "name" "Research grants" "itemListElement" $list | jsonify | safeJS }}</script>
   </div>
 </div>
 {{ end }}

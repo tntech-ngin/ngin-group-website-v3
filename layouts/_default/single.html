@@ -11,6 +11,19 @@
     </div>
 
     {{ if eq .Section "project" }}
+      {{ with .Params.external_link }}
+      <div class="page-related"><a href="{{ . }}" target="_blank" rel="noopener" class="pub-link">{{ $.Title }}: project website →</a></div>
+      {{ end }}
+      {{ with .Params.papers }}
+      <div class="page-related">
+        <div class="page-related-label">Related publications</div>
+        <ul class="page-related-list">
+          {{ range . }}{{ with site.GetPage (printf "/publication/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="page-related-meta">{{ .Params.paper.year }}</span></li>{{ else }}{{ errorf "unknown paper %q in %s" . $.File.Path }}{{ end }}{{ end }}
+        </ul>
+      </div>
+      {{ end }}
+      {{ $ld := dict "@context" "https://schema.org" "@type" "ResearchProject" "name" .Title "description" .Params.summary "url" .Permalink "parentOrganization" (dict "@type" "ResearchOrganization" "name" "NGIN Lab, Tennessee Technological University" "url" site.Home.Permalink) }}
+      <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
       {{ with .Params.tags }}
       <div class="page-related">
         <div class="page-related-label">Topics</div>

@@ -6,6 +6,7 @@ venue: "SIGCOMM Workshops, Budapest, Hungary"
 summary: "SIGCOMM Workshops, Budapest, Hungary, 2018"
 projects:
   - "ndn"
+paper: bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
 ---
 
 Presented at SIGCOMM Workshops, Budapest, Hungary, 2018.

@@ -99,10 +99,7 @@
     </div>
     <div class="news-grid">
       {{ range first 3 $featured }}
-      {{ $href := .RelPermalink }}
-      {{ $external := false }}
-      {{ with .Params.external_link }}{{ $href = . }}{{ $external = true }}{{ end }}
-      <a href="{{ $href }}" class="news-card"{{ if $external }} target="_blank" rel="noopener"{{ end }}>
+      <a href="{{ .RelPermalink }}" class="news-card">
         <img src="https://picsum.photos/seed/{{ .File.ContentBaseName }}/800/500" alt="{{ .Title }}" class="news-card-img">
         <div class="news-card-body">
           {{ with .Params.funder }}<span class="tag tag-publication">{{ . }}</span>{{ end }}
