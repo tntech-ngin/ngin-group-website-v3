@@ -1,6 +1,6 @@
 ---
 title: "Science DMZ Network Measurement Dataset"
-description: "Ping, traceroute, iPerf3 and data transfer measurements comparing a Science DMZ with a campus network, 2023-2024. Available on request from the NGIN Lab."
+description: "Ping, traceroute, iPerf3 and data transfer measurements comparing a Science DMZ with a campus network, 2023-2024. From the NGIN Lab, on GitHub."
 summary: "Latency, route and throughput measurements comparing a Science DMZ with a general-purpose campus network, 2023-2024."
 date: 2026-12-08
 weight: 2
@@ -10,7 +10,9 @@ Active measurements comparing a [Science DMZ](/project/science-dmz/) with a gene
 
 ## How to get the data
 
-**Email [sshannigrahi@tntech.edu](mailto:sshannigrahi@tntech.edu?subject=Science%20DMZ%20dataset%20request) to request it.**
+The measurement scripts and results are in the [dmz-measurements repository](https://github.com/tntech-ngin/dmz-measurements) on GitHub.
+
+For questions about the data, email [sshannigrahi@tntech.edu](mailto:sshannigrahi@tntech.edu?subject=Science%20DMZ%20dataset).
 
 ## Cite this paper
 
