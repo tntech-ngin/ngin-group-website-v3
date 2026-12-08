@@ -7,6 +7,8 @@ summary: "Memphis, TN, 2017"
 coauthors:
   - "Chengyu Fan"
   - "Christos Papadopoulos"
+projects:
+  - "ndn"
 ---
 
 Invited talk with Chengyu Fan and Christos Papadopoulos, Memphis, TN, 2017.

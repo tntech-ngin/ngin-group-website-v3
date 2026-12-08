@@ -4,6 +4,8 @@ date: 2018-08-01
 tag: "presentation"
 venue: "SIGCOMM Workshops, Budapest, Hungary"
 summary: "SIGCOMM Workshops, Budapest, Hungary, 2018"
+projects:
+  - "ndn"
 ---
 
 Presented at SIGCOMM Workshops, Budapest, Hungary, 2018.

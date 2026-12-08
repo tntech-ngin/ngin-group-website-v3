@@ -9,6 +9,42 @@
     <div class="page-content">
       {{ .Content }}
     </div>
+
+    {{ if eq .Section "project" }}
+      {{ with .Params.tags }}
+      <div class="page-related">
+        <div class="page-related-label">Topics</div>
+        <div class="page-tags">{{ range . }}<a href="{{ (printf "/tags/%s/" (. | urlize)) | relURL }}" class="page-tag">{{ . }}</a>{{ end }}</div>
+      </div>
+      {{ end }}
+      {{ $slug := .File.ContentBaseName }}
+      {{ if eq $slug "index" }}{{ $slug = path.Base .File.Dir }}{{ end }}
+      {{ with where site.RegularPages "Params.projects" "intersect" (slice $slug) }}
+      <div class="page-related">
+        <div class="page-related-label">News and talks</div>
+        <ul class="page-related-list">
+          {{ range .ByDate.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="page-related-meta">{{ .Section | humanize }} · {{ .Date.Format "2006" }}</span></li>{{ end }}
+        </ul>
+      </div>
+      {{ end }}
+    {{ end }}
+
+    {{ with .Params.projects }}
+    <div class="page-related">
+      <div class="page-related-label">Related project{{ if gt (len .) 1 }}s{{ end }}</div>
+      <ul class="page-related-list">
+        {{ range . }}{{ with site.GetPage (printf "/project/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}
+      </ul>
+    </div>
+    {{ end }}
+
+    {{ if ne .CurrentSection.Kind "home" }}
+    <div class="page-pager">
+      {{ with .NextInSection }}<a href="{{ .RelPermalink }}" class="page-pager-prev">← {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+      {{ with .CurrentSection }}{{ if ne .Kind "home" }}<a href="{{ .RelPermalink }}" class="page-pager-up">All {{ .Title | lower }}</a>{{ end }}{{ end }}
+      {{ with .PrevInSection }}<a href="{{ .RelPermalink }}" class="page-pager-next">{{ .Title }} →</a>{{ else }}<span></span>{{ end }}
+    </div>
+    {{ end }}
   </div>
 </article>
 {{ end }}

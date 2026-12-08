@@ -7,11 +7,11 @@ phone: "(931) 372-6259"
 office: "Bruner Hall 331, Tennessee Tech University, Cookeville, TN 38505"
 cv_url: "/cv/susmit-shannigrahi-cv.pdf"
 tagline: |
-  I'm an Associate Professor and Graduate Director in the Department of Computer Science at Tennessee Technological University (Tennessee Tech) in Cookeville, Tennessee, where I lead the Next Generation Internet (NGIN) Research Lab.
+  I'm an Associate Professor and Graduate Director in the Department of Computer Science at Tennessee Technological University (Tennessee Tech) in Cookeville, Tennessee, where I lead the [Next Generation Internet (NGIN) Research Lab](/about/).
 
-  NGIN Lab builds computer networks and distributed systems that sense, adapt, and heal on their own. Our research covers AI for networking, AI-embedded distributed systems, exascale network measurement, and low-latency AR/VR networking. We are also designing and building TREN, Tennessee's first research and education network connecting universities across the state.
+  NGIN Lab builds computer networks and distributed systems that sense, adapt, and heal on their own. Our research covers AI for networking, AI-embedded distributed systems, exascale network measurement, and low-latency AR/VR networking. We are also designing and building [TREN](/project/tren/), Tennessee's first research and education network connecting universities across the state.
 
-  Since 2019, the lab has graduated 18 students and published 60+ peer-reviewed papers. It currently hosts 6 PhD students, 1 Master's student, and 1 REU student. I have been part of $8.17M in research, teaching, and service grants, including $3.73M as PI or Co-PI.
+  Since 2019, the lab has graduated 18 students and published [60+ peer-reviewed papers](/publication/). It currently hosts 6 PhD students, 1 Master's student, and 1 REU student ([meet the team](/team/)). I have been part of [$8.17M in research, teaching, and service grants](/grants/), including $3.73M as PI or Co-PI.
 pi: true
 linkedin: "https://www.linkedin.com/in/susmit-shannigrahi-90433b8"
 website: "https://scholar.google.com/citations?user=JA1kZxsAAAAJ&hl=en"

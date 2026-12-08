@@ -10,6 +10,8 @@
 #   end:      optional end year or "present", for ongoing roles
 #   role:     optional, e.g. attendee, presenter, PI, instructor
 #   link:     optional URL (public site page or external)
+#   page:     optional site page for this item (service entries link their title to it)
+#   news:     optional news post about this item
 #   notes:    optional one-liner
 
 - date: '2026-11-30'
@@ -994,22 +996,31 @@
   category: service
   type: PC
   title: Technical Program Committee Member, IEEE VNC 2027
+  page: /service/vnc-2027-tpc/
+  news: /news/news-2026-vnc-2027-tpc/
 - date: '2026-09-11'
   category: service
   type: PC
   title: Technical Program Committee Member, IEEE NetSoft 2027
+  page: /service/netsoft-2027-tpc/
+  news: /news/news-2026-netsoft-2027-tpc/
 - date: '2026-08-17'
   category: service
   type: PC
   title: Technical Program Committee Member, ICDCN 2027
+  page: /service/icdcn-2027-tpc/
+  news: /news/news-2026-ism-icdcn-pc/
 - date: '2026-08-17'
   category: service
   type: PC
   title: Program Committee Member, IEEE ISM 2026
+  page: /service/ism-2026-pc/
+  news: /news/news-2026-ism-icdcn-pc/
 - date: '2026-07-21'
   category: service
   type: review
   title: Peer Reviewer, IEEE/ACM Transactions on Networking
+  page: /service/ton-review-2026/
 - date: '2026'
   category: service
   type: chair
@@ -1242,3 +1253,105 @@
   category: service
   type: review
   title: Reviewer, Computer Networks (Elsevier)
+
+# Added from the CV repository (service.tex, reviews.tex, panels_workshops.tex, other_activities.tex)
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE/ACM Transactions on Networking'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, ACM ICN'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IFIP Networking'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, INFOCOM NOM Workshop'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE ICNP'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE INFOCOM'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, ACM SIGCOMM Computer Communication Review'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE ComSoc journals'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, Future Generation Computer Systems (Elsevier)'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE Transactions on Services Computing'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, Caching for Communication Systems and Networks'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE Transactions on Education'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, MDPI journals'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE Internet of Things Journal'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, Vehicular Communications (Elsevier)'
+- date: '2019'
+  category: service
+  type: workshop
+  role: participant
+  title: 'NSF NeTS-ECI Workshop on emerging challenges and research opportunities in networking, Alexandria, VA'
+- date: '2016'
+  category: service
+  type: workshop
+  role: participant
+  title: 'NSF Graduate Data Science Workshop, University of Washington, Seattle, WA'
+- date: '2015'
+  category: service
+  type: workshop
+  role: participant
+  title: 'NSF Graduate Data Science Workshop on Data Enabled Science and Engineering, University of Washington, Seattle, WA'
+- date: '2014'
+  category: service
+  type: workshop
+  role: participant
+  title: 'Operating Innovative Networks: next-generation campus infrastructure for data-intensive science, LBNL, Berkeley, CA'
+- date: '2009'
+  category: service
+  type: community
+  title: 'Steering Committee Member, Fedora Ambassadors, The Fedora Project'
+  end: '2011'
+- date: '2009'
+  category: service
+  type: community
+  title: 'Founder and contributor, Fedora Medical Special Interest Group'
+  end: '2012'
+- date: '2007'
+  category: service
+  type: community
+  title: 'Fedora Mirror Manager, WBUT, Kolkata, India'
+  end: '2009'
+- date: '2005'
+  category: service
+  type: community
+  title: 'Fedora Ambassador, mentor, and Fedora Freemedia leader, The Fedora Project'
+  end: '2010'

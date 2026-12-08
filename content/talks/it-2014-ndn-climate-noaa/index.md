@@ -6,6 +6,8 @@ venue: "NOAA, Boulder, CO"
 summary: "NOAA, Boulder, CO, 2014"
 coauthors:
   - "Christos Papadopoulos"
+projects:
+  - "ndn"
 ---
 
 Invited talk with Christos Papadopoulos at NOAA, Boulder, CO, 2014.

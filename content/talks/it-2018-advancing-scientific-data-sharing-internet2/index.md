@@ -7,6 +7,8 @@ summary: "Internet2 Technology Exchange, Orlando, Florida, 2018"
 coauthors:
   - "John Hicks (Internet2)"
   - "Michael Kowal (Cisco)"
+projects:
+  - "ndn"
 ---
 
 Invited talk with John Hicks (Internet2) and Michael Kowal (Cisco) at Internet2 Technology Exchange, Orlando, Florida, 2018.

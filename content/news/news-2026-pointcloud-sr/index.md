@@ -3,6 +3,8 @@ title: "Paper Accepted in the International Journal of Semantic Computing"
 date: 2026-08-14
 tag: "publication"
 summary: "Secure Point Cloud Streaming with Learning-Based Super-Resolution."
+projects:
+  - "llris"
 ---
 
 Our paper **"Secure Point Cloud Streaming with Learning-Based Super-Resolution"** has been accepted for publication in the *International Journal of Semantic Computing*.

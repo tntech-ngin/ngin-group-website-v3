@@ -3,6 +3,8 @@ title: "Big Win: $900K NSF Grant to Build a Multi-Accelerator Computing Cluster 
 date: 2026-07-29
 tag: "grant"
 summary: "NSF Major Research Instrumentation award brings a state-of-the-art multi-accelerator computing architecture to Tennessee Tech."
+projects:
+  - "mri-multi-accelerator"
 ---
 
 We are excited to receive a **$900,000 Major Research Instrumentation (MRI) Track 1 grant** from the National Science Foundation ([Award #2511818](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2511818)) to acquire a state-of-the-art multi-accelerator computing architecture for advanced scalable computing research.

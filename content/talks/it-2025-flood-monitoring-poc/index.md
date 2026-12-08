@@ -6,6 +6,8 @@ venue: "TNTech Innovation Day"
 summary: "TNTech Innovation Day, 2025"
 coauthors:
   - "Alfred Kalyanapu"
+projects:
+  - "flood-detection"
 ---
 
 Invited talk with Alfred Kalyanapu at TNTech Innovation Day, 2025.
