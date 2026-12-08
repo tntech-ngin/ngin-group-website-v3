@@ -191,6 +191,10 @@ def main():
         raw = raw_entries.get((pub["key"], pub["title"]), {}) or raw_by_key.get(pub["key"], {})
         pub["slug"] = slug_for(pub["title"])
         meta = metadata.get(pub["slug"], {})
+        # an older entry for a paper that was later published under a longer title
+        if meta.get("same_as"):
+            pub["slug"] = meta["same_as"]
+            meta = metadata.get(pub["slug"], {})
         pub["type"] = record.get("ENTRYTYPE", "misc").lower()
         pub["doi"] = doi_for(raw, meta)
         url = raw.get("url", "").strip().strip("{}")

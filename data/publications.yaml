@@ -65,10 +65,7 @@
     primary: true
     bibtex: "@article{jones2026entry,\n  author    = {Micah Jones and Fadi Mohsen and Usman Rauf and Christos Papadopoulos and Susmit Shannigrahi},\n  title     = {From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions},\n  journal   = {Vehicular Communications},\n  year      = {2026},\n  publisher = {Elsevier},\n  pages     = {101101},\n  doi       = {10.1016/j.vehcom.2026.101101},\n  eprint    = {2611.35033},\n  archivePrefix = {arXiv}\n}"
     related:
-    - demo-in-vehicle-communication-using-named-data-networking
-    - an-argument-for-ndn-bridges-in-hierarchical-in-vehicle-networks
     - a-name-based-secure-communications-architecture-for-vehicular-networks
-    - networking-and-computing-in-biomechanical-research-challenges-and
   - key: usmani2026securing
     title: Securing Video Streams Through Attribute-Based Encryption
     authors:
@@ -134,7 +131,6 @@
     primary: true
     bibtex: "@inproceedings{puttaswamy2026scaling,\n  author    = {Shashwitha Puttaswamy and Sadat Bin Faruque and Sankalpa Timilsina and Susmit Shannigrahi},\n  title     = {Scaling Synthetic Network Traffic Generation with Diffusion Transformers},\n  booktitle = {2026 IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS)},\n  year      = {2026}\n}"
     related:
-    - next-generation-networking-and-edge-computing-for-mixed-reality-real
     - capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed
   - key: usmani2026secure
     title: Secure Point Cloud Streaming with Learning-Based Super-Resolution
@@ -160,7 +156,7 @@
     - abe-vvs-attribute-based-encrypted-volumetric-video-streaming
     - lightweight-drm-for-volumetric-point-clouds-through-attribute-based
     - learning-based-reconstruction-attacks-on-coordinate-obfuscated-point
-    - securing-immersive-360-video-streams-through-attribute-based-selective
+    - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
   - key: usmani2026learning
     title: Learning-Based Reconstruction Attacks on Coordinate-Obfuscated Point Clouds
     authors:
@@ -184,7 +180,7 @@
     - abe-vvs-attribute-based-encrypted-volumetric-video-streaming
     - secure-ai-driven-super-resolution-for-real-time-mixed-reality
     - secure-point-cloud-streaming-with-learning-based-super-resolution
-    - securing-immersive-360-video-streams-through-attribute-based-selective
+    - securing-video-streams-through-attribute-based-encryption
 - year: 2025
   entries:
   - key: usmani2025secureai
@@ -350,6 +346,7 @@
     bibtex: "@article{abdollah2025mdtp,\n  author    = {Sepideh Abdollah and Craig Partridge and Susmit Shannigrahi},\n  title     = {MDTP–An Adaptive Multi-Source Data Transfer Protocol},\n  journal   = {IEEE ICCCN},\n  year      = {2025},\n  pages     = {1--9},\n  doi       = {10.1109/icccn65249.2025.11133911},\n  eprint    = {2505.09597},\n  archivePrefix = {arXiv}\n}"
     related:
     - big-data-transmission-errors-and-the-internet
+    - named-data-networking-strategies-for-improving-large-scientific-data
   - key: waquas2025securing
     title: Securing Immersive 360 Video Streams through Attribute-Based Selective Encryption
     authors:
@@ -460,6 +457,7 @@
     bibtex: "@inproceedings{latham2025aquacam,\n  author    = {Jacob Latham and Grace Dadzie and Alfred Kalyanapu and Susmit Shannigrahi},\n  title     = {AquaCam: An ML-enhanced Low-Cost, Deploy-Anywhere Water Level Detection Sensor},\n  booktitle = {IEEE PerCom},\n  year      = {2025},\n  pages     = {628--632},\n  doi       = {10.1109/percomworkshops65533.2025.00149}\n}"
     related:
     - multimodal-deep-learning-for-flood-detection-integrating-water-level
+    - a-federated-data-repository-using-named-data-networking
 - year: 2024
   entries:
   - key: timilsina2024lidc
@@ -481,10 +479,10 @@
     bibtex: "@inproceedings{timilsina2024lidc,\n  author    = {Sankalpa Timilsina and Susmit Shannigrahi},\n  title     = {LIDC: A Location Independent Multi-Cluster Computing Framework for Data Intensive Science},\n  booktitle = {INDIS Workshop, Supercomputing 2024},\n  year      = {2024},\n  pages     = {760--764},\n  doi       = {10.1109/scw63240.2024.00108},\n  eprint    = {2510.21373},\n  archivePrefix = {arXiv}\n}"
     related:
     - a-framework-for-location-independent-data-and-compute-for-data
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
     - learning-to-schedule-a-supervised-learning-framework-for-network-aware
+    - a-federated-data-repository-using-named-data-networking
+    - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
     - ndn-tr70-utilizing-ndn-dpdk-for-kubernetes-genomics-data-lake
-    - named-data-networking-for-genomics-data-management-and-integrated
   - key: iordache2024named
     title: A Named Data Networking Based Fast Open Storage System Plugin for XRootD
     authors:
@@ -512,10 +510,8 @@
     bibtex: "@inproceedings{iordache2024named,\n  author    = {Cătălin Iordache and Susmit Shannigrahi and Yuanhao Wu and Sichen Song and Faruk Volkan Multu and Justas Balcas and Raimondas Širvinskas and Sankalpa Timilsina and Davide Pesavento and Harvey Newman and others},\n  title     = {A Named Data Networking Based Fast Open Storage System Plugin for XRootD},\n  booktitle = {EPJ Web of Conferences},\n  year      = {2024},\n  volume    = {295},\n  pages     = {01004},\n  doi       = {10.1051/epjconf/202429501004}\n}"
     related:
     - named-data-networking-based-file-access-for-xrootd
-    - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
     - ndn-tr70-utilizing-ndn-dpdk-for-kubernetes-genomics-data-lake
-    - ndn-bridges-in-hierarchical-in-vehicle-networks
-    - named-data-networking-for-genomics-data-management-and-integrated
+    - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
   - key: sankalpa2024indis
     title: 'LIDC: A Location Independent Multi-Cluster Computing Framework for Data Intensive Science'
     authors:
@@ -552,7 +548,7 @@
     bibtex: "@inproceedings{mutter2024sciencedmznetworksdifferent,\n  author    = {Emily Mutter and Susmit Shannigrahi},\n  title     = {Science DMZ Networks: How Different are They Really?},\n  booktitle = {IEEE LCN '24},\n  year      = {2024},\n  pages     = {1--9},\n  doi       = {10.1109/lcn60385.2024.10639626},\n  eprint    = {2407.01822},\n  archivePrefix = {arXiv}\n}"
     related:
     - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
-    - what-s-in-a-name-naming-big-science-data-in-named-data-networking
+    - named-data-networking-strategies-for-improving-large-scientific-data
   - key: presley2024hydra
     title: 'Hydra: A Scalable Decentralized P2P Storage Federation for Large Scientific Datasets'
     authors:
@@ -581,9 +577,9 @@
     bibtex: "@inproceedings{presley2024hydra,\n  author    = {Justin Presley and Xi Wang and Xusheng Ai and Tianyuan Yu and Tymothy Brandel and Proyash Podder and Varun Patil and Alexander Afanasyev and Frank Feltus and Lixia Zhang and others},\n  title     = {Hydra: A Scalable Decentralized P2P Storage Federation for Large Scientific Datasets},\n  booktitle = {2024 International Conference on Computing, Networking and Communications (ICNC)},\n  year      = {2024},\n  pages     = {810--816},\n  doi       = {10.1109/icnc59896.2024.10556269}\n}"
     related:
     - hydra-a-federated-data-repository-over-ndn
+    - a-federated-data-repository-using-named-data-networking
     - designing-hydra-with-centralized-versus-decentralized-control-a
     - ndn-sci-building-a-large-scientific-data-management-framework-using
-    - named-data-networking-strategies-for-improving-large-scientific-data
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
 - year: 2023
   entries:
@@ -598,16 +594,18 @@
     doi: ''
     link: ''
     arxiv: ''
-    abstract: ''
+    abstract: Automotive networks are not ready for the next generation of vehicles they will be supporting. The security assumptions of a closed network already do not hold, and once attackers figure out how to exploit the vulnerabilities that exist in vehicles at scale it is likely that vehicles will be the next great cyber battleground. If nothing is done, society risks the physical safety of everyone who interacts with a vehicle. Heavy trucks are particularly vulnerable because they operate in small business environments that have themselves historically been at high risk for cyber attacks. Further, their position in the supply chain makes them an excellent target for ransom and terrorist attacks. With the inevitable advent of autonomous vehicles on the horizon, the automotive industry is becoming ever more aware of the inadequacy of these networks to meet the bandwidth requirements for next-generation peripherals. Without the ability to replace the legacy hardware entirely, the next
+      generation of in-vehicle networks will need to be modular so it can accommodate these technologies while integrating more advanced technologies like LIDAR and V2X networks. The expectation is that in-vehicle networks will be segmented into some form of the hierarchical network where segments are bridged together by Automotive Ethernet. The question this thesis seeks to address is which networking protocol should be used to implement these bridges. This thesis takes the position that Named Data Networking (NDN) is a better bridging protocol than considered alternatives, namely TCP/IP, in terms of integrated security, promised performance, and its innate ability to preserve design paradigms that are already present in in-vehicle networks. This thesis presents a theoretical design to support these ideas and describes a physical testbed implementation based on this design made of Raspberry Pis. This thesis concludes with an evaluation of the performance of this implementation and the security
+      between segments that NDN’s presence on the network implicitly provides.
     pages: ''
     primary: true
     bibtex: "@mastersthesis{threet2023thesis,\n  author    = {Zachariah G. Threet},\n  title     = {NDN Bridges in Hierarchical In-Vehicle Networks},\n  school    = {MS Thesis, Tennessee Technological University},\n  year      = {2023}\n}"
     related:
     - an-argument-for-ndn-bridges-in-hierarchical-in-vehicle-networks
-    - demo-in-vehicle-communication-using-named-data-networking
-    - an-efficient-vehicle-to-vehicle-charging-coordination-protocol-using
+    - securing-automotive-architectures-with-named-data-networking
+    - a-name-based-secure-communications-architecture-for-vehicular-networks
+    - next-generation-networking-and-edge-computing-for-mixed-reality-real
     - in-vehicle-networking-with-ndn
-    - a-named-data-networking-based-fast-open-storage-system-plugin-for
   - key: presley2023thesis
     title: A Federated Data Repository Using Named Data Networking
     authors:
@@ -619,13 +617,18 @@
     doi: ''
     link: ''
     arxiv: ''
-    abstract: ''
+    abstract: Today’s big data science communities manage their data publication and replication at the application layer. These communities utilize myriad mechanisms to publish, discover, and retrieve datasets - the result is an ecosystem of either centralized, or otherwise a collection of ad-hoc data repositories. Publishing datasets to centralized repositories can be process-intensive, and those repositories do not accept all datasets. The ad-hoc repositories are difficult to find and utilize due to differences in data names, metadata standards, and access methods. To address these problems, some communities use high-level frameworks such as iRODS. However, since these solutions depend on location-oriented TCP/IP protocols, they need to hide the complexity of creating location-independent services over TCP/IP, making them tightly coupled and complex to build and maintain. While storing and accessing all data from commercial cloud platforms could be another solution, such platforms are
+      costly for storing and serving large amounts of data. To address the problem of scientific data publication and storage, I have engineered Hydra, a secure, distributed, and decentralized data repository made of a loose federation of storage servers (nodes) provided by user communities. Hydra provides a scalable and resilient data retrieval service, with data distribution scalability achieved via Named Data Networking (NDN)’s built-in data anycast and in-network caching and resiliency against individual server failures through automated failure detection and maintaining a specific degree of replication. Hydra utilizes "favor", a locally calculated numerical value to decide which nodes will replicate a file. Finally, Hydra utilizes data-centric security for data publication and node authentication. Hydra uses a Network Operation Center (NOC) to bootstrap trust in Hydra nodes and data publishers. The NOC distributes user and node certificates and performs the proof-of-possession challenges.
+      Even though Hydra relies on many partially developed NDN technologies and touches on lightly-explored research areas such as arbitrary-location congestion control; Hydra is shown using the Fabric platform to have great benefits in the theoretical sense while also having minimal overhead in both the network and state. It is shown that more effort is needed to improve the performance of the NDN stack such that applications such as Hydra would be more applicable. Nevertheless, Hydra is a compelling solution for many communities suffering from a data problem.
     pages: ''
     primary: true
     bibtex: "@mastersthesis{presley2023thesis,\n  author    = {Justin C. Presley},\n  title     = {A Federated Data Repository Using Named Data Networking},\n  school    = {MS Thesis, Tennessee Technological University},\n  year      = {2023}\n}"
     related:
     - hydra-a-federated-data-repository-over-ndn
+    - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
     - designing-hydra-with-centralized-versus-decentralized-control-a
+    - a-framework-for-location-independent-data-and-compute-for-data
+    - supporting-climate-research-using-named-data-networking
   - key: timilsina2023thesis
     title: A Framework for Location Independent Data and Compute for Data Intensive Science
     authors:
@@ -637,15 +640,17 @@
     doi: ''
     link: ''
     arxiv: ''
-    abstract: ''
+    abstract: As the growth of scientific datasets rapidly expands due to an increased access to sophisticated instruments and computing platforms, the lack of FAIR principles (Findable, Accessible, Interoperable, Reproducible) in data management and the lack of flexibility in compute placement stands in the way of exascale workflows. The thesis introduces a novel cloud-native framework that uses names as the primary construct to integrate data and computation for scientific workflows. The framework supports FAIR principles by creating name-based data lakes over Named Data Networking (NDN). Such data lakes offer several advantages over traditional repositories in terms of data discovery, better reliability, interoperability, location-independence, and the ability to deploy across multiple computing platforms. The framework not only facilitates data lakes but uses containerization techniques to place computations on compute clusters. In NDN, names can refer not only to data but also functions
+      or computation tasks. The framework allows scientific communities to name computations. These names can point to code, a workflow, or even a container. By specifying the name of the computation and data, and the amount of resource needed, a scientist is able to deploy computation to an available compute cluster easily. Finally, the framework allows users to name services that correlates to data or compute names. Such naming allows the network to map a user request to a service name easily. By naming the two aspects of computations - data and compute, our framework treats the network as a distributed computing machine while simplifying the deployment of scientific workflows.
     pages: ''
     primary: true
     bibtex: "@mastersthesis{timilsina2023thesis,\n  author    = {Sankalpa Timilsina},\n  title     = {A Framework for Location Independent Data and Compute for Data Intensive Science},\n  school    = {MS Thesis, Tennessee Technological University},\n  year      = {2023}\n}"
     related:
     - lidc-a-location-independent-multi-cluster-computing-framework-for-data
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
-    - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
-    - sandie-sdn-assisted-ndn-for-data-intensive-experiments
+    - what-s-in-a-name-naming-big-science-data-in-named-data-networking
+    - named-data-networking-for-genomics-data-management-and-integrated
+    - a-federated-data-repository-using-named-data-networking
+    - ndn-tr70-utilizing-ndn-dpdk-for-kubernetes-genomics-data-lake
   - key: threet2023argument
     title: An Argument for NDN Bridges in Hierarchical In-Vehicle Networks
     authors:
@@ -667,9 +672,9 @@
     related:
     - ndn-bridges-in-hierarchical-in-vehicle-networks
     - securing-automotive-architectures-with-named-data-networking
+    - demo-in-vehicle-communication-using-named-data-networking
     - a-name-based-secure-communications-architecture-for-vehicular-networks
     - in-vehicle-networking-with-ndn
-    - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
   - key: islam2023software
     title: Software-Defined Network-Based Proactive Routing Strategy in Smart Power Grids Using Graph Neural Network and Reinforcement Learning
     authors:
@@ -685,7 +690,8 @@
     doi: 10.1016/j.prime.2023.100187
     link: https://doi.org/10.1016/j.prime.2023.100187
     arxiv: ''
-    abstract: ''
+    abstract: 'Smart power grid relies on sensors and actuators to provide continuous monitoring and precise control functions. Two types of data and command packets are associated with such field devices, namely, periodic fixed scheduling (FS) and emergency-related event-driven (ED) packets, which require different levels of quality-of-service (QoS) support. However, existing routing strategies in smart power grids are not adaptive to network conditions and cannot guarantee differentiated QoS support. To overcome this limitation, we propose a software-defined network (SDN) proactive routing framework in smart grids that takes into account the current and future state of the network while making the routing decisions. The proposed framework offers the following features: (a) It sets up separate queues for ED and FS packets, with higher priority for the ED queue; (b) It predicts the future traffic condition at each switch within the network (congested or not congested) using a graph-neural-network
+      (GNN) model that provides an accurate prediction of the traffic condition despite the sparsity of the ED events; (c) It adopts a reinforcement learning (RL) strategy that establishes an ideal route and updates the queue service rate for each switch along the route following the network’s current and predicted future congestion condition. The proposed framework is tested on the cyber layers of the IEEE 14-bus and 39-bus test systems, and compared to two benchmarks. Our results indicate the superiority of our proposed framework compared with the benchmarks.'
     pages: '100187'
     primary: true
     bibtex: "@article{islam2023software,\n  author    = {Md Aminul Islam and Muhammad Ismail and Rachad Atat and Osman Boyaci and Susmit Shannigrahi},\n  title     = {Software-Defined Network-Based Proactive Routing Strategy in Smart Power Grids Using Graph Neural Network and Reinforcement Learning},\n  journal   = {e-Prime-Advances in Electrical Engineering, Electronics and Energy},\n  year      = {2023},\n  publisher = {Elsevier},\n  pages     = {100187},\n  doi       = {10.1016/j.prime.2023.100187}\n}"
@@ -715,8 +721,8 @@
     related:
     - psmoa-policy-support-for-data-replication
     - psmoa-policy-support-multi-objective-optimization-algorithm-for
-    - ndn-tr68-utilizing-ndn-for-domain-science-applications-a-genomics
     - hydra-a-federated-data-repository-over-ndn
+    - a-federated-data-repository-using-named-data-networking
     - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
   - key: shannigrahi2023big
     title: Big Data, Transmission Errors, and the Internet
@@ -736,7 +742,6 @@
     bibtex: "@inproceedings{shannigrahi2023big,\n  author    = {Susmit Shannigrahi and Craig Partridge},\n  title     = {Big Data, Transmission Errors, and the Internet},\n  booktitle = {2023 53rd Annual IEEE/IFIP International Conference on Dependable Systems and Networks-Supplemental Volume (DSN-S)},\n  year      = {2023},\n  pages     = {142--145},\n  doi       = {10.1109/dsn-s58398.2023.00040}\n}"
     related:
     - looking-for-errors-tcp-misses
-    - internet-protocol-tunneling-over-content-centric-mobile-networks
     - mdtpan-adaptive-multi-source-data-transfer-protocol
   - key: sankalpa2023capture
     title: Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed
@@ -759,9 +764,8 @@
     bibtex: "@inproceedings{sankalpa2023capture,\n  author    = {Sankalpa Timilsina and Davide Pesavento and Junxiao Shi and Susmit Shannigrahi and Lotfi Benmohamed},\n  title     = {Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed},\n  booktitle = {ACM Conference on Information-Centric Networking (ACM ICN ’23)},\n  year      = {2023},\n  pages     = {101--108},\n  doi       = {10.1145/3623565.3623707}\n}"
     related:
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
-    - scaling-synthetic-network-traffic-generation-with-diffusion
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
-    - ndn-construction-for-big-science-lessons-learned-from-establishing-a
+    - scaling-synthetic-network-traffic-generation-with-diffusion
 - year: 2022
   entries:
   - key: reddick2022case
@@ -805,16 +809,16 @@
     doi: 10.14722/autosec.2022.23011
     link: https://doi.org/10.14722/autosec.2022.23011
     arxiv: ''
-    abstract: ''
+    abstract: Data-centric architectures are a candidate for in-vehicle communication. They add naming standardization, data provenance, security, and improve interoperability between different ECUs and networks. In this demo, we demonstrate the feasibility and advantages of data-centric architectures through Named Data Networking (NDN). We deploy a bench-top testbed using Raspberry PIs and replay real CAN data.
     pages: ''
     primary: true
     bibtex: "@inproceedings{threet2022demo,\n  author    = {Zachariah Threet and Christos Papadopoulos and Proyash Podder and Alex Afanasyev and William Lambert and Haley Burnell and Sheikh Ghafoor and Susmit Shannigrahi},\n  title     = {Demo: In-Vehicle Communication Using Named Data Networking},\n  booktitle = {Fourth International Workshop on Automotive and Autonomous Vehicle Security (AutoSec), co-located with NDSS 2022},\n  year      = {2022},\n  doi       = {10.14722/autosec.2022.23011}\n}"
     related:
-    - in-vehicle-networking-with-ndn
-    - an-efficient-vehicle-to-vehicle-charging-coordination-protocol-using
-    - ndn-bridges-in-hierarchical-in-vehicle-networks
-    - a-name-based-secure-communications-architecture-for-vehicular-networks
+    - an-argument-for-ndn-bridges-in-hierarchical-in-vehicle-networks
     - securing-automotive-architectures-with-named-data-networking
+    - in-vehicle-networking-with-ndn
+    - a-name-based-secure-communications-architecture-for-vehicular-networks
+    - an-efficient-vehicle-to-vehicle-charging-coordination-protocol-using
   - key: timilsina2022ndntr70
     title: 'NDN-TR70: Utilizing NDN-DPDK for Kubernetes Genomics Data Lake'
     authors:
@@ -836,8 +840,8 @@
     related:
     - ndn-tr68-utilizing-ndn-for-domain-science-applications-a-genomics
     - named-data-networking-for-genomics-data-management-and-integrated
+    - a-framework-for-location-independent-data-and-compute-for-data
     - a-named-data-networking-based-fast-open-storage-system-plugin-for
-    - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
     - lidc-a-location-independent-multi-cluster-computing-framework-for-data
   - key: https://doi.org/10.48550/arxiv.2211.00919
     title: Hydra – A Federated Data Repository over NDN
@@ -870,7 +874,7 @@
     - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
     - designing-hydra-with-centralized-versus-decentralized-control-a
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
-    - what-s-in-a-name-naming-big-science-data-in-named-data-networking
+    - supporting-climate-research-using-named-data-networking
   - key: robert1
     title: Vehicle-to-Vehicle Charging Coordination over Information Centric Networking
     authors:
@@ -894,7 +898,6 @@
     - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
     - demo-in-vehicle-communication-using-named-data-networking
     - cledge-a-hybrid-cloud-edge-computing-framework-over-information-centric
-    - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
   - key: '9922194'
     title: Securing Automotive Architectures with Named Data Networking
     authors:
@@ -920,10 +923,10 @@
     bibtex: "@inproceedings{9922194,\n  author    = {Zachariah Threet and Christos Papadopoulos and William Lambert and Proyash Podder and Spiros Thanasoulas and Alex Afanasyev and Sheikh Ghafoor and Susmit Shannigrahi},\n  title     = {Securing Automotive Architectures with Named Data Networking},\n  booktitle = {2022 IEEE 25th International Conference on Intelligent Transportation Systems (ITSC)},\n  year      = {2022},\n  pages     = {2663--2668},\n  doi       = {10.1109/ITSC55140.2022.9922194},\n  eprint    = {2206.08278},\n  archivePrefix = {arXiv}\n}"
     related:
     - an-argument-for-ndn-bridges-in-hierarchical-in-vehicle-networks
+    - demo-in-vehicle-communication-using-named-data-networking
     - in-vehicle-networking-with-ndn
     - a-name-based-secure-communications-architecture-for-vehicular-networks
-    - demo-in-vehicle-communication-using-named-data-networking
-    - dynamic-address-validation-array-dava-a-moving-target-defense-protocol
+    - ndn-bridges-in-hierarchical-in-vehicle-networks
   - key: '9843207'
     title: Vehicle-to-Vehicle Charging Coordination over Information Centric Networking
     authors:
@@ -977,11 +980,11 @@
     primary: true
     bibtex: "@inproceedings{10.1145/3517212.3558087,\n  author    = {Yuanhao Wu and Faruk Volkan Mutlu and Yuezhou Liu and Edmund Yeh and Ran Liu and Catalin Iordache and Justas Balcas and Harvey Newman and Raimondas Sirvinskas and Michael Lo and Sichen Song and Jason Cong and Lixia Zhang and Sankalpa Timilsina and Susmit Shannigrahi and Chengyu Fan and Davide Pesavento and Junxiao Shi and Lotfi Benmohamed},\n  title     = {N-DISE: NDN-Based Data Distribution for Large-Scale Data-Intensive Science},\n  booktitle = {Proceedings of the 9th ACM Conference on Information-Centric Networking},\n  year      = {2022},\n  publisher = {Association for Computing Machinery},\n  pages     = {103--113},\n  doi       = {10.1145/3517212.3558087}\n}"
     related:
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
-    - a-framework-for-location-independent-data-and-compute-for-data
     - named-data-networking-in-climate-research-and-hep-applications
     - capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed
     - sandie-sdn-assisted-ndn-for-data-intensive-experiments
+    - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
+    - managing-scientific-data-with-named-data-networking
   - key: islam2022software1
     title: Graph Neural Network Based Prediction of Data Traffic in Cyber-Physical Smart Power Grids
     authors:
@@ -1050,7 +1053,7 @@
     - abe-vvs-attribute-based-encrypted-volumetric-video-streaming
     - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
     - securing-video-streams-through-attribute-based-encryption
-    - named-data-networking-for-content-delivery-network-workflows
+    - securing-immersive-360-video-streams-through-attribute-based-selective
   - key: reddick2022wip
     title: 'WiP: AABAC-Automated Attribute Based Access Control for Genomics Data'
     authors:
@@ -1071,8 +1074,8 @@
     bibtex: "@inproceedings{reddick2022wip,\n  author    = {David Reddick and Justin Presley and Frank Alex Feltus and Susmit Shannigrahi},\n  title     = {WiP: AABAC-Automated Attribute Based Access Control for Genomics Data},\n  booktitle = {Proceedings of the 27th ACM on Symposium on Access Control Models and Technologies},\n  year      = {2022},\n  pages     = {217--222},\n  doi       = {10.1145/3532105.3535037},\n  eprint    = {2204.04591},\n  archivePrefix = {arXiv}\n}"
     related:
     - case-study-of-attribute-based-access-control-for-genomics-data-using
-    - securing-video-streams-through-attribute-based-encryption
     - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
+    - securing-video-streams-through-attribute-based-encryption
     - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
     - ndn-sci-for-managing-large-scale-genomics-data
   - key: threet2022securing
@@ -1120,9 +1123,8 @@
     primary: true
     bibtex: "@inproceedings{robert,\n  author    = {Robert Thompson and Eric Lyons and Ishita Dasgupta and Spyridon Mastorakis and Michael Zink and Susmit Shannigrahi},\n  title     = {An Information Centric Framework for Weather Sensing Data},\n  booktitle = {ICC RAFNET Workshop},\n  year      = {2022},\n  pages     = {1--6},\n  doi       = {10.1109/iccworkshops53468.2022.9882164},\n  eprint    = {2203.14426},\n  archivePrefix = {arXiv}\n}"
     related:
-    - scari-a-strategic-caching-and-reservation-protocol-for-icn
     - graph-neural-network-based-prediction-of-data-traffic-in-cyber-physical
-    - cledge-a-hybrid-cloud-edge-computing-framework-over-information-centric
+    - scari-a-strategic-caching-and-reservation-protocol-for-icn
   - key: 10.1109/ICCWorkshops53468.2022.9882164
     title: An Information Centric Framework for Weather Sensing Data
     authors:
@@ -1163,15 +1165,17 @@
     doi: ''
     link: ''
     arxiv: ''
-    abstract: ''
+    abstract: Advanced imaging and DNA sequencing technologies now enable the diverse biology community to routinely generate and analyze terabytes of high resolution biological data. The community is rapidly heading towards the petascale in single investigator laboratory settings. As evidence, the single NCBI SRA central DNA sequence repository contains over 45 petabytes of biological data. Given the geometric growth of this and other genomics repositories, an exabyte of mineable biological data is imminent. The challenges of effectively utilizing these datasets are enormous as they are not only large in the size but also stored in geographically distributed repositories in various repositories such as National Center for Biotechnology Information (NCBI), DNA Data Bank of Japan (DDBJ), European Bioinformatics Institute (EBI), and NASA’s GeneLab. NDN has several useful properties such as name based data access, data from anywhere, in-network caching that can address data management and cyberinfrastructure
+      challenges faced by the genomics community. This document outlines how we integrated NDN with a contemporary workflow, point out the methods used, and the challanges. This tech report will serve as a starting point for other communities trying to integrate NDN in their workflows.
     pages: ''
     primary: true
     bibtex: "@techreport{pauly2021ndntr68,\n  author    = {Rini Pauly and Cameron Ogle and Cole Mcknight and David Reddick and Justin Presley and Susmit Shannigrahi and Alex Feltus},\n  title     = {NDN-TR68: Utilizing NDN for Domain Science Applications, a Genomics Example},\n  institution = {NDN Technical Report NDN-0068},\n  year      = {2021}\n}"
     related:
-    - ndn-tr70-utilizing-ndn-dpdk-for-kubernetes-genomics-data-lake
-    - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
     - named-data-networking-for-genomics-data-management-and-integrated
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
+    - ndn-tr70-utilizing-ndn-dpdk-for-kubernetes-genomics-data-lake
+    - supporting-climate-research-using-named-data-networking
+    - a-framework-for-location-independent-data-and-compute-for-data
+    - ndn-sci-for-managing-large-scale-genomics-data
   - key: reddick2021thesis
     title: Design of an NDN-Based Data Distribution Infrastructure for Genomics Data Secured With a Novel Ledger Access System Founded on Attribute-Based Encryption
     authors:
@@ -1188,11 +1192,11 @@
     primary: true
     bibtex: "@mastersthesis{reddick2021thesis,\n  author    = {David E. Reddick},\n  title     = {Design of an NDN-Based Data Distribution Infrastructure for Genomics Data Secured With a Novel Ledger Access System Founded on Attribute-Based Encryption},\n  school    = {MS Thesis, Tennessee Technological University},\n  year      = {2021}\n}"
     related:
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
     - case-study-of-attribute-based-access-control-for-genomics-data-using
-    - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
+    - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
     - wip-aabac-automated-attribute-based-access-control-for-genomics-data
+    - securing-immersive-360-video-streams-through-attribute-based-selective
   - key: thompson2021thesis
     title: An Efficient Vehicle-to-Vehicle Charging Coordination Protocol Using Named Data Networking
     authors:
@@ -1204,15 +1208,17 @@
     doi: ''
     link: ''
     arxiv: ''
-    abstract: ''
+    abstract: As electric vehicle usage continues to rise and projected to increase even more in the future, we need to improve our charging infrastructure and with this new electric demand, only the largest and most modern power grids will be able to handle the load of the increased number of electric vehicles. To compound this issue, vehicle charging tends to occur in bursts, where many vehicle owners all begin and end charging around the same time, cumulatively placing large loads on the grid. One solution to this issue is to re-distribute the draw of the charging vehicles by coordinating the charging between the buyer and seller. To accomplish this effectively, both devices need to be in communication that is fast, efficient, and secure. This research aims to create and test a communication protocol for electric vehicle charging coordination that is both efficient and robust This protocol, named V2V-CC, was developed using Named Data Networking, a next generation Internet architecture
+      that provides structure and fast communication, to allow for security, customizable communication, and speed increases over it’s IP counterpart. To evaluate the protocol we created a simulated environment to test the protocol’s effectiveness and resiliency, including highly mobile and extreme loss environments. We also provide a direct comparison with an IP based central coordination approach within the simulation. The results show that V2V-CC has several advantages over IP including removing a single point of failure, increased flexibility of coordination, a reduction in coordination time, and improved fault tolerance.
     pages: ''
     primary: true
     bibtex: "@mastersthesis{thompson2021thesis,\n  author    = {Robert J., II Thompson},\n  title     = {An Efficient Vehicle-to-Vehicle Charging Coordination Protocol Using Named Data Networking},\n  school    = {MS Thesis, Tennessee Technological University},\n  year      = {2021}\n}"
     related:
     - vehicle-to-vehicle-charging-coordination-over-information-centric
     - demo-in-vehicle-communication-using-named-data-networking
-    - ndn-bridges-in-hierarchical-in-vehicle-networks
+    - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
     - in-vehicle-networking-with-ndn
+    - ndn-bridges-in-hierarchical-in-vehicle-networks
   - key: liu2021designing
     title: 'Designing Hydra with Centralized versus Decentralized Control: A Comparative Study'
     authors:
@@ -1237,8 +1243,8 @@
     bibtex: "@inproceedings{liu2021designing,\n  author    = {Siqi Liu and Varun Patil and Tianyuan Yu and Alexander Afanasyev and Frank Alex Feltus and Susmit Shannigrahi and Lixia Zhang},\n  title     = {Designing Hydra with Centralized versus Decentralized Control: A Comparative Study},\n  booktitle = {Proceedings of the Interdisciplinary Workshop on (de) Centralization in the Internet},\n  year      = {2021},\n  pages     = {4--10},\n  doi       = {10.1145/3488663.3493690}\n}"
     related:
     - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
-    - hydra-a-federated-data-repository-over-ndn
     - a-federated-data-repository-using-named-data-networking
+    - hydra-a-federated-data-repository-over-ndn
     - ndn-sci-building-a-large-scientific-data-management-framework-using
   - key: papadopoulos2021name
     title: A Name-Based Secure Communications Architecture for Vehicular Networks
@@ -1263,7 +1269,7 @@
     - securing-automotive-architectures-with-named-data-networking
     - demo-in-vehicle-communication-using-named-data-networking
     - in-vehicle-networking-with-ndn
-    - what-s-in-a-name-naming-big-science-data-in-named-data-networking
+    - ndn-bridges-in-hierarchical-in-vehicle-networks
   - key: dasgupta2021hybrid
     title: 'A hybrid NDN-IP Architecture for Live Video Streaming: A QoE Analysis'
     authors:
@@ -1277,16 +1283,17 @@
     doi: 10.1109/ism52913.2021.00032
     link: https://doi.org/10.1109/ism52913.2021.00032
     arxiv: ''
-    abstract: ''
+    abstract: With live video streaming becoming accessible in various applications on all client platforms, it is imperative to create a seamless and efficient distribution system that is flexible enough to choose from multiple Internet architectures best suited for video streaming (live, on-demand, AR). In this paper, we highlight the benefits of such a hybrid system for live video streaming as well as present a detailed analysis with the goal to provide a high quality of experience (QoE) for the viewer. For our hybrid architecture, video streaming is supported simultaneously over TCP/IP and Named Data Networking (NDN)-based architecture via operating system and networking virtualization techniques to design a flexible system that utilizes the benefits of these varying internet architectures. Also, to relieve users from the burden of installing a new protocol stack (in the case of NDN) on their devices, we developed a lightweight solution in the form of a container that includes the network
+      stack as well as the streaming application. At the client, the required Internet architecture (TCP/IP versus NDN) can be selected in a transparent and adaptive manner. Based on a prototype we have designed and implemented maintaining efficient use of network resources, we demonstrate that in the case of live streaming, NDN achieves better QoE per client than IP and can also utilize higher than allocated bandwidth through in-network caching. Even without caching, our hybrid setup achieves better average bitrate over live video streaming services than its IP-only alternative. Furthermore, we present detailed analysis on ways adaptive video streaming with NDN can be further improved with respect to QoE.
     pages: 148–157
     primary: true
     bibtex: "@inproceedings{dasgupta2021hybrid,\n  author    = {Ishita Dasgupta and Susmit Shannigrahi and Michael Zink},\n  title     = {A hybrid NDN-IP Architecture for Live Video Streaming: A QoE Analysis},\n  booktitle = {2021 IEEE International Symposium on Multimedia (ISM)},\n  year      = {2021},\n  pages     = {148--157},\n  doi       = {10.1109/ism52913.2021.00032}\n}"
     related:
     - a-hybrid-ndn-ip-architecture-for-live-video-streaming-from-host-based
-    - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
     - abe-vvs-attribute-based-encrypted-volumetric-video-streaming
-    - securing-immersive-360-video-streams-through-attribute-based-selective
+    - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
     - securing-video-streams-through-attribute-based-encryption
+    - securing-immersive-360-video-streams-through-attribute-based-selective
   - key: 10.1145/3460417.3483374
     title: In-Vehicle Networking with NDN
     authors:
@@ -1308,8 +1315,8 @@
     - securing-automotive-architectures-with-named-data-networking
     - demo-in-vehicle-communication-using-named-data-networking
     - an-argument-for-ndn-bridges-in-hierarchical-in-vehicle-networks
-    - ndn-bridges-in-hierarchical-in-vehicle-networks
     - a-name-based-secure-communications-architecture-for-vehicular-networks
+    - ndn-bridges-in-hierarchical-in-vehicle-networks
   - key: '9475170'
     title: 'Networking and Computing in Biomechanical Research: Challenges and Directions'
     authors:
@@ -1333,7 +1340,6 @@
     related:
     - next-generation-networking-and-edge-computing-for-mixed-reality-real
     - cledge-a-hybrid-cloud-edge-computing-framework-over-information-centric
-    - from-entry-point-to-impact-a-survey-of-in-vehicle-cybersecurity-threats
   - key: '9525006'
     title: 'CLEDGE: A Hybrid Cloud-Edge Computing Framework over Information Centric Networking'
     authors:
@@ -1386,11 +1392,11 @@
     primary: true
     bibtex: "@article{10.3389/fdata.2021.582468,\n  author    = {Cameron Ogle and David Reddick and Coleman McKnight and Tyler Biggs and Rini Pauly and Stephen P. Ficklin and F. Alex Feltus and Susmit Shannigrahi},\n  title     = {Named Data Networking for Genomics Data Management and Integrated Workflows},\n  journal   = {Frontiers in Big Data},\n  year      = {2021},\n  volume    = {4},\n  pages     = {1},\n  doi       = {10.3389/fdata.2021.582468}\n}"
     related:
+    - ndn-tr68-utilizing-ndn-for-domain-science-applications-a-genomics
     - ndn-tr70-utilizing-ndn-dpdk-for-kubernetes-genomics-data-lake
-    - named-data-networking-for-content-delivery-network-workflows
-    - what-s-in-a-name-naming-big-science-data-in-named-data-networking
-    - next-generation-networking-and-edge-computing-for-mixed-reality-real
-    - hydra-a-federated-data-repository-over-ndn
+    - a-framework-for-location-independent-data-and-compute-for-data
+    - supporting-climate-research-using-named-data-networking
+    - a-federated-data-repository-using-named-data-networking
 - year: 2020
   entries:
   - key: '9335806'
@@ -1414,10 +1420,11 @@
     primary: true
     bibtex: "@inproceedings{9335806,\n  author    = {R. K. Thelagathoti and S. Mastorakis and A. Shah and H. Bedi and S. Shannigrahi},\n  title     = {Named Data Networking for Content Delivery Network Workflows},\n  booktitle = {2020 IEEE 9th International Conference on Cloud Networking (CloudNet)},\n  year      = {2020},\n  pages     = {1--7},\n  doi       = {10.1109/CloudNet51028.2020.9335806},\n  eprint    = {2010.12997},\n  archivePrefix = {arXiv}\n}"
     related:
-    - a-hybrid-ndn-ip-architecture-for-live-video-streaming-from-host-based
     - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
+    - a-hybrid-ndn-ip-architecture-for-live-video-streaming-from-host-based
     - named-data-networking-for-genomics-data-management-and-integrated
     - scari-a-strategic-caching-and-reservation-protocol-for-icn
+    - request-aggregation-caching-and-forwarding-strategies-for-improving
   - key: 10.1145/3405656.3418717
     title: What's in a Name? Naming Big Science Data in Named Data Networking
     authors:
@@ -1437,11 +1444,11 @@
     primary: true
     bibtex: "@inproceedings{10.1145/3405656.3418717,\n  author    = {Susmit Shannigrahi and Chengyu Fan and Craig Partridge},\n  title     = {What's in a Name? Naming Big Science Data in Named Data Networking},\n  booktitle = {Proceedings of the 7th ACM Conference on Information-Centric Networking},\n  year      = {2020},\n  publisher = {Association for Computing Machinery},\n  pages     = {12--23},\n  doi       = {10.1145/3405656.3418717}\n}"
     related:
+    - a-framework-for-location-independent-data-and-compute-for-data
     - ndn-construction-for-big-science-lessons-learned-from-establishing-a
     - named-data-networking-for-genomics-data-management-and-integrated
-    - hydra-a-federated-data-repository-over-ndn
     - discovering-in-network-caching-policies-in-ndn-networks-from-a
-    - a-name-based-secure-communications-architecture-for-vehicular-networks
+    - hydra-a-federated-data-repository-over-ndn
   - key: 10.1145/3411496.3421221
     title: 'Dynamic Address Validation Array (DAVA): A Moving Target Defense Protocol for CAN Bus'
     authors:
@@ -1505,8 +1512,8 @@
     - cledge-a-hybrid-cloud-edge-computing-framework-over-information-centric
     - secure-ai-driven-super-resolution-for-real-time-mixed-reality
     - networking-and-computing-in-biomechanical-research-challenges-and
+    - ndn-bridges-in-hierarchical-in-vehicle-networks
     - named-data-networking-for-genomics-data-management-and-integrated
-    - scaling-synthetic-network-traffic-generation-with-diffusion
   - key: lordache2020named
     title: Named Data Networking based File Access for XRootD
     authors:
@@ -1532,7 +1539,6 @@
     bibtex: "@article{lordache2020named,\n  author    = {Cǎtǎlin Iordache and Ran Liu and Justas Balcas and Raimondas Srivinskas and Yuanhao Wu and Chengyu Fan and Susmit Shannigrahi and Harvey Newman and Edmund Yeh},\n  title     = {Named Data Networking based File Access for XRootD},\n  journal   = {EPJ Web Conf.},\n  year      = {2020},\n  volume    = {245},\n  pages     = {04018},\n  doi       = {10.1051/epjconf/202024504018}\n}"
     related:
     - a-named-data-networking-based-fast-open-storage-system-plugin-for
-    - named-data-networking-in-climate-research-and-hep-applications
 - year: 2019
   entries:
   - key: yeh2019sandie
@@ -1562,8 +1568,6 @@
     bibtex: "@misc{yeh2019sandie,\n  author    = {Edmund Yeh and Ran Liu and Yuanhao Wu and Volkan Mutlu and Yuezhou Liu and Harvey Newman and Catalin Iordache and Raimondas Sirvinskas and Justas Balcas and Susmit Shannigrahi and others},\n  title     = {SANDIE: SDN-Assisted NDN for Data Intensive Experiments},\n  howpublished = {SC19 Network Research Exhibition (demo)},\n  year      = {2019}\n}"
     related:
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
-    - a-framework-for-location-independent-data-and-compute-for-data
 - year: 2018
   entries:
   - key: shannigrahi2018ndnsci
@@ -1586,10 +1590,10 @@
     bibtex: "@inproceedings{shannigrahi2018ndnsci,\n  author    = {Susmit Shannigrahi and Chengyu Fan and Christos Papadopoulos and Alex Feltus},\n  title     = {NDN-SCI for Managing Large Scale Genomics Data},\n  booktitle = {Proceedings of the 5th ACM Conference on Information-Centric Networking (ICN), poster},\n  year      = {2018},\n  pages     = {204--205},\n  doi       = {10.1145/3267955.3269022}\n}"
     related:
     - ndn-sci-building-a-large-scientific-data-management-framework-using
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
     - managing-scientific-data-with-named-data-networking
-    - ndn-construction-for-big-science-lessons-learned-from-establishing-a
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
+    - ndn-construction-for-big-science-lessons-learned-from-establishing-a
+    - case-study-of-attribute-based-access-control-for-genomics-data-using
   - key: Shannigrahi:2018:BID:3229574.3229575
     title: 'Bridging the ICN Deployment Gap with IPoC: An IP-over-ICN Protocol for 5G Networks'
     authors:
@@ -1610,10 +1614,10 @@
     bibtex: "@inproceedings{Shannigrahi:2018:BID:3229574.3229575,\n  author    = {Susmit Shannigrahi and Chengyu Fan and Greg White},\n  title     = {Bridging the ICN Deployment Gap with IPoC: An IP-over-ICN Protocol for 5G Networks},\n  booktitle = {Proceedings of the 2018 Workshop on Networking for Emerging Applications and Technologies},\n  year      = {2018},\n  publisher = {ACM},\n  pages     = {1--7},\n  doi       = {10.1145/3229574.3229575}\n}"
     related:
     - internet-protocol-tunneling-over-content-centric-mobile-networks
-    - scari-a-strategic-caching-and-reservation-protocol-for-icn
     - named-data-networking-for-content-delivery-network-workflows
+    - named-data-networking-strategies-for-improving-large-scientific-data
+    - scari-a-strategic-caching-and-reservation-protocol-for-icn
     - vehicle-to-vehicle-charging-coordination-over-information-centric
-    - science-dmz-networks-how-different-are-they-really
   - key: '8403576'
     title: Named Data Networking Strategies for Improving Large Scientific Data Transfers
     authors:
@@ -1627,15 +1631,17 @@
     doi: 10.1109/iccw.2018.8403576
     link: https://doi.org/10.1109/iccw.2018.8403576
     arxiv: ''
-    abstract: ''
+    abstract: Current scientific workflows such as Climate Science and High Energy Particle Physics (HEP), routinely generate and use large volumes of observed or simulated data. Users are often geographically dispersed and need to transfer large volumes of data over the network for replication, archiving, or local analysis. Scientific communities have built sophisticated applications and dedicated networks to facilitate such data transfers, and yet, users continue to experience failures, delay, and unpredictable transfer latency. Named Data Networking (NDN) is a new Internet architecture that provides a more flexible and intelligent network layer, suitable for large data transfers. In this work, we use a real scientific data flow to demonstrate NDN's flexibility and versatility that makes it a suitable choice for large-data workflows. We use deadline-based data transfers as our driving example since HEP communities widely use them and discuss several NDN forwarding strategies that can help
+      such flows. In addition to using typical forwarding strategies, we propose, at a high level, a bandwidth reservation protocol for NDN and an on-demand high-speed path creation mechanism. Using these as building blocks, we create a deadline-based data transfer protocol and show how NDN can simplify and improve scientific data distribution. Finally, we use a week-long HEP data log to evaluate our protocol analytically.
     pages: 1–6
     primary: true
     bibtex: "@inproceedings{8403576,\n  author    = {Susmit Shannigrahi and Chengyu Fan and Christos Papadopoulos},\n  title     = {Named Data Networking Strategies for Improving Large Scientific Data Transfers},\n  booktitle = {2018 IEEE International Conference on Communications Workshops (ICC Workshops)},\n  year      = {2018},\n  pages     = {1--6},\n  doi       = {10.1109/iccw.2018.8403576}\n}"
     related:
     - request-aggregation-caching-and-forwarding-strategies-for-improving
-    - ndn-sci-building-a-large-scientific-data-management-framework-using
     - managing-scientific-data-with-named-data-networking
-    - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
+    - ndn-sci-building-a-large-scientific-data-management-framework-using
+    - named-data-networking-in-climate-research-and-hep-applications
+    - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
   - key: '8540804'
     title: 'NDN Construction for Big Science: Lessons Learned from Establishing a Testbed'
     authors:
@@ -1658,11 +1664,11 @@
     primary: true
     bibtex: "@article{8540804,\n  author    = {H. Lim and A. Ni and D. Kim and Y. Ko and S. Shannigrahi and C. Papadopoulos},\n  title     = {NDN Construction for Big Science: Lessons Learned from Establishing a Testbed},\n  journal   = {IEEE Network},\n  year      = {2018},\n  pages     = {124--136},\n  doi       = {10.1109/MNET.2018.1800088}\n}"
     related:
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
+    - managing-scientific-data-with-named-data-networking
     - what-s-in-a-name-naming-big-science-data-in-named-data-networking
     - ndn-sci-for-managing-large-scale-genomics-data
-    - a-hybrid-ndn-ip-architecture-for-live-video-streaming-from-host-based
-    - named-data-networking-in-climate-research-and-hep-applications
+    - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
+    - request-aggregation-caching-and-forwarding-strategies-for-improving
   - key: journal
     title: NDN-SCI - Building a Large Scientific Data Management Framework using Named Data Networking(under review)
     authors:
@@ -1681,8 +1687,8 @@
     primary: true
     bibtex: "@article{journal,\n  author    = {Susmit Shannigrahi and Chengyu Fan and Christos Papadopoulos},\n  title     = {NDN-SCI - Building a Large Scientific Data Management Framework using Named Data Networking(under review)},\n  journal   = {IEEE Transactions on Computing Systems},\n  year      = {2018},\n  publisher = {IEEE},\n  pages     = {1-18}\n}"
     related:
-    - named-data-networking-strategies-for-improving-large-scientific-data
     - ndn-sci-for-managing-large-scale-genomics-data
+    - named-data-networking-strategies-for-improving-large-scientific-data
     - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
     - managing-scientific-data-with-named-data-networking
     - designing-hydra-with-centralized-versus-decentralized-control-a
@@ -1705,6 +1711,7 @@
     primary: true
     bibtex: "@inproceedings{Shannigrahi:scari,\n  author    = {Susmit Shannigrahi and Chengyu Fan and Christos Papadopoulos},\n  title     = {SCARI: A Strategic Caching and Reservation Protocol for ICN},\n  booktitle = {Proceedings of the Asian Internet Engineering Conference},\n  year      = {2018},\n  publisher = {ACM},\n  pages     = {1-8},\n  doi       = {10.1145/3289166.3289167}\n}"
     related:
+    - named-data-networking-strategies-for-improving-large-scientific-data
     - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
     - an-information-centric-framework-for-weather-sensing-data
     - named-data-networking-for-content-delivery-network-workflows
@@ -1723,7 +1730,7 @@
     doi: ''
     link: ''
     arxiv: ''
-    abstract: ''
+    abstract: This works talks about Traceroute for Named Data Networking. We discuss the issues and trace-offs for such an implementation.
     pages: ''
     primary: true
     bibtex: "@techreport{shannigrahi2017traceroute,\n  author    = {Susmit Shannigrahi and Dan Massey and Christos Papadopoulos},\n  title     = {Traceroute for Named Data Networking},\n  institution = {NDN Technical Report NDN-0055},\n  year      = {2017}\n}"
@@ -1741,13 +1748,12 @@
     doi: ''
     link: https://datatracker.ietf.org/doc/draft-white-icnrg-ipoc/
     arxiv: ''
-    abstract: ''
+    abstract: This document describes a protocol that enables tunneling of Internet Protocol traffic over a Content Centric Network (CCN) or a Named Data Network (NDN). The target use case for such a protocol is to provide an IP mobility plane for mobile networks that might otherwise use IP-over-IP tunneling, such as the GPRS Tunneling Protocol (GTP) used by the Evolved Packet Core in LTE networks (LTE-EPC). By leveraging the elegant, built-in support for mobility provided by CCN or NDN, this protocol achieves performance on par with LTE-EPC, equivalent efficiency, and substantially lower implementation and protocol complexity. Furthermore, the use of CCN/NDN for this purpose paves the way for the deployment of ICN native applications on the mobile network.
     pages: ''
     primary: true
     bibtex: "@misc{white2017ipoc,\n  author    = {Greg White and Susmit Shannigrahi and Chengyu Fan},\n  title     = {Internet Protocol Tunneling over Content Centric Mobile Networks},\n  howpublished = {IETF Internet-Draft draft-white-icnrg-ipoc-00},\n  year      = {2017}\n}"
     related:
     - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
-    - big-data-transmission-errors-and-the-internet
   - key: Shannigrahi:2017:RAC:3125719.3125722
     title: 'Request Aggregation, Caching, and Forwarding Strategies for Improving Large Climate Data Distribution with NDN: A Case Study'
     authors:
@@ -1761,16 +1767,17 @@
     doi: 10.1145/3125719.3125722
     link: http://DOI.acm.org/10.1145/3125719.3125722
     arxiv: ''
-    abstract: ''
+    abstract: Scientific domains such as Climate Science, High Energy Particle Physics (HEP) and others, routinely generate and manage petabytes of data, projected to rise into exabytes. The sheer volume and long life of the data stress IP networking and traditional content distribution networks mechanisms. Thus, each scientific domain typically designs, develops, implements, deploys and maintains its own data management and distribution system, often duplicating functionality. Supporting various incarnations of similar software is wasteful, prone to bugs, and results in an ecosystem of one-off solutions. In this paper, we present the first trace-driven study that investigates NDN in the context of a scientific application domain. Our contribution is threefold. First, we analyze a three-year climate data server log and characterize data access patterns to expose important variables such as cache size. Second, using an approximated topology derived from the log, we replay log requests in
+      real-time over an NDN simulator to evaluate how NDN improves traffic flows through aggregation and caching. Finally, we implement a simple, nearest-replica NDN forwarding strategy and evaluate how NDN can improve scientific content delivery.
     pages: 54–65
     primary: true
     bibtex: "@inproceedings{Shannigrahi:2017:RAC:3125719.3125722,\n  author    = {Susmit Shannigrahi and Chengyu Fan and Christos Papadopoulos},\n  title     = {Request Aggregation, Caching, and Forwarding Strategies for Improving Large Climate Data Distribution with NDN: A Case Study},\n  booktitle = {Proceedings of the 4th ACM Conference on Information-Centric Networking},\n  year      = {2017},\n  publisher = {ACM},\n  pages     = {54--65},\n  doi       = {10.1145/3125719.3125722}\n}"
     related:
     - named-data-networking-strategies-for-improving-large-scientific-data
+    - managing-scientific-data-with-named-data-networking
     - supporting-climate-research-using-named-data-networking
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
-    - named-data-networking-in-climate-research-and-hep-applications
+    - ndn-construction-for-big-science-lessons-learned-from-establishing-a
 - year: 2016
   entries:
   - key: afanasyev2016ndncomm
@@ -1812,14 +1819,17 @@
     doi: 10.1145/2832099.2832100
     link: http://doi.acm.org/10.1145/2832099.2832100
     arxiv: ''
-    abstract: ''
+    abstract: 'Many scientific domains, such as climate science and High Energy Physics (HEP), have data management requirements that are not well supported by the IP network architecture. Named Data Networking (NDN) is a new network architecture whose service model is better aligned with the needs of data-oriented applications. NDN provides features such as best-location retrieval, caching, load sharing, and transparent failover that would otherwise be painstakingly (re-)implemented by each application using point-to-point semantics in an IP network. We present the first scientific data management application designed and implemented on top of NDN. We use this application to manage climate and HEP data over a dedicated, high-performance, testbed. Our application has two main components: a UI for dataset discovery queries and a federation of synchronized name catalogs. We show how NDN primitives can be used to implement common data management operations such as publishing, search, efficient
+      retrieval, and publication access control.'
     pages: 1–7
     primary: true
     bibtex: "@inproceedings{Fan:2015:MSD:2832099.2832100,\n  author    = {Chengyu Fan and Susmit Shannigrahi and Steve DiBenedetto and Catherine Olschanowsky and Christos Papadopoulos and Harvey Newman},\n  title     = {Managing Scientific Data with Named Data Networking},\n  booktitle = {Proceedings of the Fifth International Workshop on Network-Aware Data Management},\n  year      = {2015},\n  publisher = {ACM},\n  pages     = {1--7},\n  doi       = {10.1145/2832099.2832100}\n}"
     related:
+    - request-aggregation-caching-and-forwarding-strategies-for-improving
     - ndn-sci-for-managing-large-scale-genomics-data
     - named-data-networking-strategies-for-improving-large-scientific-data
-    - ndn-sci-building-a-large-scientific-data-management-framework-using
+    - ndn-construction-for-big-science-lessons-learned-from-establishing-a
+    - named-data-networking-in-climate-research-and-hep-applications
   - key: 1742-6596-664-5-052033
     title: Named Data Networking in Climate Research and HEP Applications
     authors:
@@ -1847,11 +1857,11 @@
     primary: true
     bibtex: "@article{1742-6596-664-5-052033,\n  author    = {Susmit Shannigrahi and Christos Papadopoulos and Edmund Yeh and Harvey Newman and Artur Jerzy Barczyk and Ran Liu and Alex Sim and Azher Mughal and Inder Monga and Jean-Roch Vlimant and John Wu},\n  title     = {Named Data Networking in Climate Research and HEP Applications},\n  journal   = {Journal of Physics: Conference Series},\n  year      = {2015},\n  volume    = {664},\n  number    = {5},\n  pages     = {052033},\n  doi       = {10.1088/1742-6596/664/5/052033}\n}"
     related:
-    - supporting-climate-research-using-named-data-networking
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
-    - ndn-based-data-distribution-for-large-scale-data-intensive-science
+    - supporting-climate-research-using-named-data-networking
+    - managing-scientific-data-with-named-data-networking
+    - named-data-networking-strategies-for-improving-large-scientific-data
     - ndn-construction-for-big-science-lessons-learned-from-establishing-a
-    - named-data-networking-based-file-access-for-xrootd
 - year: 2014
   entries:
   - key: afanasyev2014nfd
@@ -1875,7 +1885,7 @@
     doi: ''
     link: ''
     arxiv: ''
-    abstract: ''
+    abstract: NDN Forwarding Daemon (NFD) is a network forwarder that implements the Named Data Networking (NDN) protocol. NFD is designed with modularity and extensibility in mind to enable easy experiments with new protocol features, algorithms, and applications for NDN. To help developers extend and improve NFD, this document explains NFD's internals including the overall design, major modules, their implementations, and their interactions.
     pages: ''
     primary: true
     bibtex: "@techreport{afanasyev2014nfd,\n  author    = {Alexander Afanasyev and Junxiao Shi and Beichuan Zhang and Lixia Zhang and Ilya Moiseenko and Yingdi Yu and Wentao Shang and Yanbiao Li and Spyridon Mastorakis and Yi Huang and others},\n  title     = {NFD Developer's Guide},\n  institution = {NDN Technical Report NDN-0021},\n  year      = {2014}\n}"
@@ -1893,14 +1903,17 @@
     doi: 10.1109/lanman.2014.7028640
     link: https://doi.org/10.1109/lanman.2014.7028640
     arxiv: ''
-    abstract: ''
+    abstract: Climate and other big data applications face substantial problems in terms of data storage, retrieval, sharing and management. While several community repositories and tools are available to help with climate data, these problems still persist and the community is actively looking for better solutions. In this project we apply NDN to support climate modeling applications. The information-centric nature of NDN, where content becomes a first class entity, simplifies many of the problems in this domain. NDN offers lightweight data publication, discovery and retrieval compared to IP-based solutions. However, introducing a new network architecture to a mature domain that routinely produces petabytes of datasets and a plethora of assorted tools to manipulate them, is a risky proposition. The advantages of NDN alone may not be sufficient to overcome the natural inertia. Our approach is to introduce NDN while carefully avoiding undue disruption to existing workflows. To that extent
+      we employ a user interface that employs familiar filesystem operations to publish, discover and retrieve data, integrated with domain-specific translators that automatically convert and publish datasets as NDN objects. We outline the advantages of NDN in this application domain and the challenges we faced during the adaptation. We believe this is the first exercise in applying NDN in an existing, large, mature application domain.
     pages: 1–6
     primary: true
     bibtex: "@inproceedings{7028640,\n  author    = {Catherine Olschanowsky and Susmit Shannigrahi and Christos Papadopoulos},\n  title     = {Supporting climate research using named data networking},\n  booktitle = {2014 IEEE 20th International Workshop on Local Metropolitan Area Networks (LANMAN)},\n  year      = {2014},\n  pages     = {1--6},\n  doi       = {10.1109/lanman.2014.7028640}\n}"
     related:
     - named-data-networking-in-climate-research-and-hep-applications
+    - named-data-networking-for-genomics-data-management-and-integrated
+    - managing-scientific-data-with-named-data-networking
+    - a-federated-data-repository-using-named-data-networking
     - request-aggregation-caching-and-forwarding-strategies-for-improving
-    - ndn-construction-for-big-science-lessons-learned-from-establishing-a
 - year: 2010
   entries:
   - key: ray2010fast
@@ -1915,7 +1928,8 @@
     doi: 10.1007/978-3-642-11322-2_45
     link: https://doi.org/10.1007/978-3-642-11322-2_45
     arxiv: ''
-    abstract: ''
+    abstract: A Modified Border Gateway Protocol (MBGP) has been proposed towards achieving faster BGP convergence in the Internet following link/router/network failures. MBGP adopts the overall strategy of distributed fault detection-cum-identification, fault notification and rediscovery-cum-readvertisement of valid routes. In the assumed simplified model of the Internet, the sole MBGP router in each autonomous system (AS) identifies any failed component using the novel concept of special neighbors and notifies the identity of the failed component to all the MBGP routers in the Internet. Six new messages, including a query-response message pair and four permanent withdrawal messages, have been proposed in MBGP, without changing the BGP message format. The path exploration problem is significantly reduced because some failures cause no path exploration, the others do but only in a small number of nearby routers and, finally, no invalid messages are ever exchanged. Simulation studies have
+      demonstrated significantly faster convergence of MBGP over BGP.
     pages: 473–484
     primary: true
     bibtex: "@inproceedings{ray2010fast,\n  author    = {Swapan Kumar Ray and Susmit Shannigrahi},\n  title     = {Fast BGP Convergence Following Link/Router Failure},\n  booktitle = {International Conference on Distributed Computing and Networking (ICDCN), LNCS},\n  year      = {2010},\n  pages     = {473--484},\n  doi       = {10.1007/978-3-642-11322-2_45}\n}"
@@ -1932,7 +1946,8 @@
     doi: 10.1007/978-3-642-11322-2_45
     link: https://doi.org/10.1007/978-3-642-11322-2_45
     arxiv: ''
-    abstract: ''
+    abstract: A Modified Border Gateway Protocol (MBGP) has been proposed towards achieving faster BGP convergence in the Internet following link/router/network failures. MBGP adopts the overall strategy of distributed fault detection-cum-identification, fault notification and rediscovery-cum-readvertisement of valid routes. In the assumed simplified model of the Internet, the sole MBGP router in each autonomous system (AS) identifies any failed component using the novel concept of special neighbors and notifies the identity of the failed component to all the MBGP routers in the Internet. Six new messages, including a query-response message pair and four permanent withdrawal messages, have been proposed in MBGP, without changing the BGP message format. The path exploration problem is significantly reduced because some failures cause no path exploration, the others do but only in a small number of nearby routers and, finally, no invalid messages are ever exchanged. Simulation studies have
+      demonstrated significantly faster convergence of MBGP over BGP.
     pages: 473–484
     primary: false
     bibtex: "@inproceedings{10.1007/978-3-642-11322-2,\n  author    = {Swapan Kumar Ray and Susmit Shannigrahi},\n  title     = {Fast BGP Convergence Following Link/Router Failure},\n  booktitle = {Distributed Computing and Networking},\n  year      = {2010},\n  publisher = {Springer Berlin Heidelberg},\n  pages     = {473--484},\n  doi       = {10.1007/978-3-642-11322-2_45}\n}"
@@ -1962,21 +1977,16 @@
     - J. Shi
     venue: IEEE
     year: null
-    slug: ndn-based-data-distribution-for-large-scale-data-intensive-science
+    slug: n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
     type: inproceedings
-    doi: ''
-    link: ''
+    doi: 10.1145/3517212.3558087
+    link: https://doi.org/10.1145/3517212.3558087
     arxiv: ''
-    abstract: ''
+    abstract: To meet unprecedented challenges faced by the world's largest data- and network-intensive science programs, we design and implement a new, highly efficient and field-tested data distribution, caching, access and analysis system for the Large Hadron Collider (LHC) high energy physics (HEP) network and other major science programs. We develop a hierarchical Named Data Networking (NDN) naming scheme for HEP data, implement new consumer and producer applications to interface with the high-performance NDN-DPDK forwarder, and build on recently developed high-throughput NDN caching and forwarding methods. We integrate NDN systems concepts and algorithms with the mainstream data distribution, processing, and management system of the Compact Muon Solenoid (CMS) experiment. We design and prototype stable, high-performance virtual LANs (VLANs) over a continental-scale wide area network testbed. In extensive experiments, our proposed integrated system, named NDN for Data-Intensive Science
+      Experiments (N-DISE), is shown to deliver LHC data over the wide area network (WAN) testbed at throughputs exceeding 31 Gbps between Caltech and StarLight, with dramatically reduced download time.
     pages: ''
-    primary: true
-    bibtex: "@inproceedings{NDISE,\n  author    = {E. Yeh and H. Newman and L. Zhang and J. Cong and S. Shannigrahi and Y. Wu and C. Iordache and V. Mutlu and S. Timilsina and S. Song and M. Lo and R. Liu and C. Fan and R. Sirvinskas and J. Balcas and Y. Liu and D. Pesavento and L. Benmohamed and J. Shi},\n  title     = {NDN-based Data Distribution for Large-Scale Data-Intensive Science},\n  booktitle = {IEEE},\n  publisher = {ACM ICN}\n}"
-    related:
-    - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
-    - a-framework-for-location-independent-data-and-compute-for-data
-    - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
-    - ndn-sci-for-managing-large-scale-genomics-data
-    - lidc-a-location-independent-multi-cluster-computing-framework-for-data
+    primary: false
+    bibtex: "@inproceedings{NDISE,\n  author    = {E. Yeh and H. Newman and L. Zhang and J. Cong and S. Shannigrahi and Y. Wu and C. Iordache and V. Mutlu and S. Timilsina and S. Song and M. Lo and R. Liu and C. Fan and R. Sirvinskas and J. Balcas and Y. Liu and D. Pesavento and L. Benmohamed and J. Shi},\n  title     = {NDN-based Data Distribution for Large-Scale Data-Intensive Science},\n  booktitle = {IEEE},\n  publisher = {ACM ICN},\n  doi       = {10.1145/3517212.3558087}\n}"
   - key: VNC
     title: A Name-Based Secure Communications Architecture for Vehicular Networks
     authors:
