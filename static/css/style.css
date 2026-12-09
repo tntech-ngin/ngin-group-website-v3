@@ -354,7 +354,7 @@ body {
 }
 .footer-title { font-size: 13px; color: #fff; font-weight: 600; margin-bottom: 3px; }
 .footer p { font-size: 12px; color: rgba(255,255,255,0.55); }
-.footer-links { display: flex; gap: 20px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .footer-links a { font-size: 12px; color: rgba(255,255,255,0.55); }
 .footer-links a:hover { color: var(--orange); }
 
@@ -525,3 +525,11 @@ body {
 .service-list .news-line-title a:hover { color:var(--orange-dark); }
 
 .pub-title a:hover { color: var(--orange-dark); text-decoration: underline; }
+
+/* ─── News feed (home + /news/) ───────────────────────────── */
+.tag-award { background: #EAF3DE; color: #27500A; }
+.news-line .tag { min-width: 84px; text-align: center; flex-shrink: 0; }
+.news-line-date { max-width: 32%; text-align: right; white-space: normal; }
+.news-year { font-size: 18px; font-weight: 700; color: var(--navy); margin: 2rem 0 0; }
+@media (max-width: 768px) { .news-line-date { max-width: none; text-align: left; } }
+.tag-graduation { background: #F0EDFB; color: #3C2F89; }
