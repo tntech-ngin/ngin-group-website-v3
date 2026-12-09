@@ -13,6 +13,8 @@ focus: "Network-aware scheduling for data-intensive scientific workloads"
 expertise:
   - "Network-Aware Scheduling"
   - "Data-Intensive Scientific Workloads"
+previous:
+  - {category: "ms", years: "2021–2023"}
 ---
 
 PhD student in the NGIN Lab. Research focus on network-aware scheduling for data-intensive scientific workloads.

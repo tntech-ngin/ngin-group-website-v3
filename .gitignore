@@ -3,3 +3,14 @@ resources
 .hugo_build.lock
 scripts/.venv
 .claude/settings.local.json
+
+# CV build output
+cv/generated/
+cv/*.pdf
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.fls
+cv/*.fdb_latexmk
+cv/*.bbl
+cv/*.blg

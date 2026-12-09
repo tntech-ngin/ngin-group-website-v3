@@ -14,6 +14,8 @@ thesis_title: "Design of an NDN-Based Data Distribution Infrastructure for Genom
 thesis_url: ""
 now_at: ""
 expertise: []
+previous:
+  - {category: "ms", years: "2019–2021"}
 ---
 
 Former PhD student in the NGIN Lab. Previously completed a Master's degree in the lab (2019–2021) before continuing on to the PhD program.

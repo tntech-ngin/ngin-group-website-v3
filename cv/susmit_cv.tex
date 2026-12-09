@@ -1,0 +1,157 @@
+\documentclass[11pt, letterpaper]{article}
+
+\usepackage{lastpage}
+\usepackage{bibentry}
+\usepackage{etaremune}
+\usepackage{longtable}
+
+\usepackage{textcomp}
+\renewcommand{\rmdefault}{ugm}
+\renewcommand{\sfdefault}{phv}
+
+\usepackage[letterpaper,left=1.75in,right=1.2in,top=1.2in,bottom=1in]{geometry}
+
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+
+\def\myemail{sshannigrahi@tntech.edu}
+\def\myweb{https://susm.it}
+\def\groupweb{https://tntech-ngin.net}
+
+\def\numphd{2}
+\def\nummasters{5}
+\def\numundergraduate{2}
+\def\numstudents{32}
+
+\PassOptionsToPackage{hyphens}{url}\usepackage{url,fancyhdr}
+\PassOptionsToPackage{hyphens}{url}
+\renewcommand\UrlFont{\color{blue}\rmfamily}
+
+\usepackage[usenames,dvipsnames]{color}
+
+\usepackage[usenames,dvipsnames]{color}
+
+\usepackage{natbib}
+\usepackage{bibentry}
+
+\usepackage[breaklinks]{hyperref}
+\hypersetup{colorlinks=true, linkcolor=Blue, citecolor=Black, filecolor=Blue, urlcolor=Blue, unicode=true}
+
+\usepackage{titlesec}
+
+\usepackage{amssymb}
+\setlength{\marginparwidth}{4.2in}
+\setlength{\titlewidth}{2.2in}
+
+\titleformat{\section}[leftmargin]
+{\normalfont
+\fontsize{12}{15}
+\sffamily\bfseries\filleft}
+{}{0pt}{\color{BrickRed}}
+\titlespacing{\section}
+{1.0in}{1.5ex}{1pc}
+\titleformat{\subsection}
+{\normalfont \bf}
+{}{0pt}{}
+\titlespacing{\subsection}
+{0em}{-1.2em}{0em}
+
+\newenvironment{cvlist}{
+\begin{list}{}{\leftmargin=3.0em \itemindent=-3.0em}
+  \setlength{\itemsep}{2pt}
+  \setlength{\parskip}{0em}
+  \setlength{\parsep}{0em}
+  \setlength{\parindent}{-1em}}
+{\vspace{0em}
+\end{list}}
+
+\setlength{\parindent}{0em}
+
+\begin{document}
+
+  \nobibliography{generated/susmit_cv}
+  \bibliographystyle{alpha}
+
+\noindent{\Large {\textsc{\textbf{Susmit Shannigrahi}}}}
+
+\medskip
+
+\pagestyle{fancy}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead{}
+\fancyfoot{}
+
+\fancyfoot[RO,RE]{\thepage/\pageref{LastPage}}
+
+\begin{minipage}[t]{3in}
+ \flushleft {\footnotesize
+   Computer Science Department,\\
+   Tennessee Technological University,\\
+   Room 331, Bruner Hall\\
+   Cookeville, TN 38505}
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.0in}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{2in}
+  \flushright \footnotesize Phone: X6259 \\
+  Email: \href{mailto:sshannigrahi@tntech.edu}{sshannigrahi@tntech.edu} \\
+  Group Website: \href{\groupweb}{\groupweb}\\
+  Updated: \today\\
+
+\end{minipage}
+
+\vspace{2em}
+
+\section{Research Interests}
+    Networks, Intelligent Cyberinfrastructure at scale, Distributed Systems, Large Scale Content Delivery, AI/ML for Networks and Systems
+
+\vspace{1em}
+\input{appointments}
+\vspace{-1em}
+\input{education}
+\vspace{0em}
+\input{generated/grants}
+\vspace{1em}
+\input{research-experiences}
+\vspace{1em}
+\input{generated/publications}
+\vspace{1em}
+\input{generated/teaching}
+\vspace{1em}
+\input{generated/software}
+\vspace{1em}
+\input{infrastructure}
+\vspace{1em}
+\input{thesis}
+\vspace{1em}
+\input{tech_reports_whitepapers}
+\vspace{1em}
+\input{generated/presentations}
+\vspace{1em}
+\input{generated/invited_talks}
+\vspace{1em}
+\input{generated/panels_workshops}
+
+\vspace{1em}
+\input{generated/service}
+
+\vspace{1em}
+\input{generated/reviews}
+
+\vspace{1em}
+\input{generated/students}
+\vspace{1em}
+
+\input{generated/awards}
+\vspace{1em}
+\input{news}
+\vspace{1em}
+\input{other_activities}
+\vspace{1em}
+
+\end{document}
+
+}

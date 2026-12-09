@@ -146,10 +146,10 @@
     <h2 class="partners-title">Funding agencies &amp; collaborators</h2>
     <p class="partners-sub">NGIN Lab's research is supported by federal and state funding and carried out in collaboration with partner institutions across the country.</p>
 
-    {{ if .Site.Data.partners.funders }}
+    {{ if hugo.Data.partners.funders }}
     <div class="partners-group-label">Funding Agencies</div>
     <div class="partners-row">
-      {{ range .Site.Data.partners.funders }}
+      {{ range hugo.Data.partners.funders }}
       {{ if .url }}
       <a href="{{ .url }}" class="partner-card" target="_blank" rel="noopener">
         {{ if .logo }}<img src="{{ (printf "images/partners/%s" .logo) | relURL }}" alt="{{ .name }}">{{ else }}<span class="partner-placeholder">{{ .abbr }}</span>{{ end }}
@@ -165,10 +165,10 @@
     </div>
     {{ end }}
 
-    {{ if .Site.Data.partners.collaborators }}
+    {{ if hugo.Data.partners.collaborators }}
     <div class="partners-group-label">Collaborators</div>
     <div class="partners-row">
-      {{ range .Site.Data.partners.collaborators }}
+      {{ range hugo.Data.partners.collaborators }}
       {{ if .url }}
       <a href="{{ .url }}" class="partner-card" target="_blank" rel="noopener">
         {{ if .logo }}<img src="{{ (printf "images/partners/%s" .logo) | relURL }}" alt="{{ .name }}">{{ else }}<span class="partner-placeholder">{{ .abbr }}</span>{{ end }}

@@ -289,7 +289,7 @@
     related:
     - lidc-a-location-independent-multi-cluster-computing-framework-for-data
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
-  - key: wang2025psmoa
+  - key: wang2025psmoa_ccnc
     title: 'PSMOA: Policy Support for Data Replication'
     authors:
     - Xi Wang
@@ -304,7 +304,7 @@
     abstract: In this work, we introduce PSMOA, a novel Policy Support Multi-objective Optimization Algorithm designed for decentralized data replication. PSMOA combines the Non-dominated Sorting Genetic Algorithm III (NSGA-III) with Entropy Weighted TOPSIS to dynamically assign weights to objectives based on system policies. The algorithm focuses on optimizing replication time, cost, popularity, and load balancing. Our simulations demonstrate that PSMOA outperforms NSGA-II and NSGA-III by achieving solutions with both lower replication costs and faster replication times, all while adhering to varying policy requirements. The results illustrate PSMOA's effectiveness in optimizing data replication within complex, multi-organizational environments.
     pages: 1–2
     primary: true
-    bibtex: "@inproceedings{wang2025psmoa,\n  author    = {Xi Wang and Susmit Shannigrahi},\n  title     = {PSMOA: Policy Support for Data Replication},\n  booktitle = {2025 IEEE 22nd Consumer Communications & Networking Conference (CCNC)},\n  year      = {2025},\n  pages     = {1--2},\n  doi       = {10.1109/ccnc54725.2025.10976214}\n}"
+    bibtex: "@inproceedings{wang2025psmoa_ccnc,\n  author    = {Xi Wang and Susmit Shannigrahi},\n  title     = {PSMOA: Policy Support for Data Replication},\n  booktitle = {2025 IEEE 22nd Consumer Communications & Networking Conference (CCNC)},\n  year      = {2025},\n  pages     = {1--2},\n  doi       = {10.1109/ccnc54725.2025.10976214}\n}"
     related:
     - psmoa-policy-support-multi-objective-optimization-algorithm-for
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
@@ -416,7 +416,7 @@
     title: 'Secure the Stream, Not the Hosts: Attribute-Based Encryption for DRM Enabled Video Streaming'
     authors:
     - Mohammad Waquas Usmani
-    - Susmitl Shannigrahi
+    - Susmit Shannigrahi
     - Michael Zink
     venue: IEEE MMSys
     year: 2025
@@ -429,7 +429,7 @@
       integrated ABE into a DASH-based streaming client, performed Attribute-based video content encryption, and distributed them through intermediate caches. We also evaluate the performance of ABEVS by deploying a video distribution system in CloudLab. Evaluation results show that our approach significantly reduces the computational load on caches while minimally affecting the cache hit rate and video quality (VMAF) compared to standard HTTPS-based streaming.
     pages: 190–200
     primary: true
-    bibtex: "@inproceedings{usmani2025secure,\n  author    = {Mohammad Waquas Usmani and Susmitl Shannigrahi and Michael Zink},\n  title     = {Secure the Stream, Not the Hosts: Attribute-Based Encryption for DRM Enabled Video Streaming},\n  booktitle = {IEEE MMSys},\n  year      = {2025},\n  pages     = {190--200},\n  doi       = {10.1145/3712676.3714450}\n}"
+    bibtex: "@inproceedings{usmani2025secure,\n  author    = {Mohammad Waquas Usmani and Susmit Shannigrahi and Michael Zink},\n  title     = {Secure the Stream, Not the Hosts: Attribute-Based Encryption for DRM Enabled Video Streaming},\n  booktitle = {IEEE MMSys},\n  year      = {2025},\n  pages     = {190--200},\n  doi       = {10.1145/3712676.3714450}\n}"
     related:
     - securing-video-streams-through-attribute-based-encryption
     - abe-vvs-attribute-based-encrypted-volumetric-video-streaming
@@ -562,7 +562,7 @@
     - Alexander Afanasyev
     - Frank Feltus
     - Lixia Zhang
-    - others
+    - Susmit Shannigrahi
     venue: 2024 International Conference on Computing, Networking and Communications (ICNC)
     year: 2024
     slug: hydra-a-scalable-decentralized-p2p-storage-federation-for-large
@@ -574,7 +574,7 @@
       and reliable data publication capabilities. Hydra enables collaborating organizations to create a loosely interconnected and federated storage overlay atop community provided storage servers. The Hydra overlay is entirely decentralized. Hydra enables secure publication and access to data from anywhere and ensures automatic replication of published data, enhancing availability and reliability. Hydra also makes replication decisions without a central controller while accommodating local policies. Hydra embodies a significant stride toward next-generation scientific data management, fostering a decentralized, reliable, and accessible system that fits the changing landscape of scientific collaborations.
     pages: 810–816
     primary: true
-    bibtex: "@inproceedings{presley2024hydra,\n  author    = {Justin Presley and Xi Wang and Xusheng Ai and Tianyuan Yu and Tymothy Brandel and Proyash Podder and Varun Patil and Alexander Afanasyev and Frank Feltus and Lixia Zhang and others},\n  title     = {Hydra: A Scalable Decentralized P2P Storage Federation for Large Scientific Datasets},\n  booktitle = {2024 International Conference on Computing, Networking and Communications (ICNC)},\n  year      = {2024},\n  pages     = {810--816},\n  doi       = {10.1109/icnc59896.2024.10556269}\n}"
+    bibtex: "@inproceedings{presley2024hydra,\n  author    = {Justin Presley and Xi Wang and Xusheng Ai and Tianyuan Yu and Tymothy Brandel and Proyash Podder and Varun Patil and Alexander Afanasyev and Frank Feltus and Lixia Zhang and Susmit Shannigrahi},\n  title     = {Hydra: A Scalable Decentralized P2P Storage Federation for Large Scientific Datasets},\n  booktitle = {2024 International Conference on Computing, Networking and Communications (ICNC)},\n  year      = {2024},\n  pages     = {810--816},\n  doi       = {10.1109/icnc59896.2024.10556269}\n}"
     related:
     - hydra-a-federated-data-repository-over-ndn
     - a-federated-data-repository-using-named-data-networking
@@ -1678,7 +1678,7 @@
     slug: scari-a-strategic-caching-and-reservation-protocol-for-icn
     type: inproceedings
     doi: 10.1145/3289166.3289167
-    link: http://doi.acm.org/10.1145/3125719.3125722
+    link: https://doi.org/10.1145/3289166.3289167
     arxiv: ''
     abstract: In the last decade, the Internet service model has shifted from sharing resources to distributing content. Certain applications such as large science data, CDNs, VoIP and multimedia applications transfer a significant amount of data over the Internet in a time-constrained manner that requires guaranteed in-network resources. The networking community often achieves this by creating point-to-point guaranteed bandwidth paths. However, the current resource reservation solutions are end-to-end and often initiated by users without the knowledge of the underlying network conditions. As a result, the data flowing through these reserved tunnels are not reusable, and in-network resources are not optimally utilized. On the contrary, Information-Centric Networking architectures such as NDN[16] has several properties that can facilitate resource reservations more intelligently. In this work, we present Strategic Caching And Reservation in ICN (SCARI), a protocol for reserving resources
       on ICN networks. Similar to RSVP[17] in IP networks, SCARI acts as a signaling mechanism before the actual data transfer. In this work, we focus explicitly on scientific dataflows and not on other types of traffic such as real-time audio/video. We show that SCARI reduces network resource consumption by aggregating reservations and strategically caching content in the network.

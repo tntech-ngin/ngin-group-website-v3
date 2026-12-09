@@ -9,7 +9,7 @@
     {{ if .Content }}<div class="page-content" style="margin-bottom:2rem">{{ .Content }}</div>{{ end }}
 
     <div class="software-grid">
-      {{ range .Site.Data.software }}
+      {{ range hugo.Data.software }}
       <div class="software-card" id="{{ .name | urlize }}">
         <div class="software-card-header">
           <h2><a href="{{ .url }}">{{ .name }}</a></h2>
@@ -27,7 +27,7 @@
     </div>
 
     {{ $list := slice }}
-    {{ range .Site.Data.software }}
+    {{ range hugo.Data.software }}
       {{ $s := dict "@type" "SoftwareSourceCode" "name" .name "description" .description }}
       {{ if in .url "github.com" }}{{ $s = merge $s (dict "codeRepository" .url) }}{{ else }}{{ $s = merge $s (dict "url" (absURL .url)) }}{{ end }}
       {{ $list = $list | append (dict "@type" "ListItem" "position" (add (len $list) 1) "item" $s) }}

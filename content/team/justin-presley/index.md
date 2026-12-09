@@ -14,6 +14,8 @@ thesis_title: ""
 thesis_url: ""
 now_at: ""
 expertise: []
+previous:
+  - {category: "undergraduate", years: "2019–2021"}
 ---
 
 Former Master's student in the NGIN Lab. Previously an undergraduate researcher in the lab (2019–2021).
