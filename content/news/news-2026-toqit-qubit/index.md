@@ -17,4 +17,4 @@ Muhammad Ismail leads the project, and Dr. Susmit Shannigrahi is a Co-PI. The Te
 
 NGIN Lab will lead fiber engineering and deployment coordination for the regional quantum network.
 
-The full abstract is on the [TOQIT project page](/project/toqit/).
+More about the testbed is on the [TOQIT project page](/project/toqit/).
