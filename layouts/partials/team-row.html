@@ -1,0 +1,11 @@
+{{/* One student without a photo, shown as a list row. Context: dict "p" page "degree" label "alumni" bool */}}
+{{ $p := .p }}
+<li class="team-row">
+  <a href="{{ $p.RelPermalink }}" class="team-row-name">{{ $p.Params.name | default $p.Title }}</a>
+  <span class="team-row-meta">{{ .degree }}{{ with $p.Params.years }} · {{ . }}{{ end }}</span>
+  {{ with $p.Params.focus }}<div class="team-row-focus">{{ . }}</div>{{ end }}
+  {{ if .alumni }}
+    {{ with $p.Params.thesis_title }}<div class="team-row-thesis">Thesis: {{ if $p.Params.thesis_url }}<a href="{{ $p.Params.thesis_url }}" target="_blank" rel="noopener">{{ . }}</a>{{ else }}{{ . }}{{ end }}</div>{{ end }}
+    {{ with $p.Params.now_at }}<div class="team-row-now">Now: {{ . }}</div>{{ end }}
+  {{ end }}
+</li>
