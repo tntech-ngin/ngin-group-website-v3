@@ -13,6 +13,7 @@
 #   page:     optional site page for this item (service entries link their title to it)
 #   news:     optional news post about this item
 #   notes:    optional one-liner
+#   news_title: grants: title used in the news feed; the short amount is added in front
 #   venue:    papers: short venue name shown in the news feed (e.g. IEEE NOMS 2025)
 #   quartile: papers: journal SJR quartile, set only for Q1 journals
 
@@ -20,6 +21,7 @@
   category: research
   type: grant
   title: 'TNECD QUBIT: Tennessee Open Quantum Innovation Testbed (TOQIT)'
+  news_title: "TNECD QUBIT Grant: Tennessee Open Quantum Innovation Testbed (TOQIT)"
   role: Co-PI
   notes: $5,700,000
   link: /project/toqit/
@@ -28,6 +30,7 @@
   category: research
   type: grant
   title: 'Launch Tennessee Proof-of-Concept: Agentic-SecureStream3D'
+  news_title: "Launch Tennessee Proof-of-Concept Grant: Agentic-SecureStream3D"
   role: PI
   notes: $15,000
   link: /project/securestream3d/
@@ -120,6 +123,7 @@
   category: research
   type: grant
   title: 'NSF MRI Track 1 #2511818: Multi-Accelerator Architecture for Advanced Scalable Computing Research'
+  news_title: "NSF MRI Grant: Multi-Accelerator Architecture for Advanced Scalable Computing Research"
   notes: $900,000, 2026–2029
   link: /project/mri-multi-accelerator/
   news: /news/news-2026-mri-grant/
@@ -133,6 +137,7 @@
   category: research
   type: grant
   title: 'EPA #982000: Improving Water Quality in the Gulf of America Watershed'
+  news_title: "EPA Grant: Improving Water Quality in the Gulf of America Watershed"
   notes: $993,953, 2025–
   link: /project/epa-982000/
   news: /news/news-2026-epa-water-quality/
@@ -236,12 +241,14 @@
   category: research
   type: grant
   title: 'NSF CC* #2430341: TREN, Building a Tennessee Research and Education Network'
+  news_title: "NSF CC* Grant: TREN, Building a Tennessee Research and Education Network"
   notes: $200,000, 2024–2026
   link: /project/tren/
 - date: '2024-09'
   category: research
   type: grant
   title: 'USGS: Low-Cost Camera-Based Turbidity Sensor'
+  news_title: "USGS Grant: Low-Cost Camera-Based Turbidity Sensor"
   notes: $34,954, 2024–2025
   link: /project/turbidity-sensor/
 - date: '2024'
@@ -478,6 +485,7 @@
   category: research
   type: grant
   title: 'NSF CC* Integration-Large #2126148: Hydra, Secure Distributed Storage for Big Science'
+  news_title: "NSF CC* Grant: Hydra, Secure Distributed Storage for Big Science"
   notes: $997,221
   link: /project/hydra/
 - date: '2021'
@@ -563,6 +571,7 @@
   category: research
   type: grant
   title: 'NSF CCRI Planning #2016714: LLRIS'
+  news_title: "NSF CCRI Planning Grant: LLRIS"
   notes: $132,200; TNTech share $14,994, 2020–2022
   link: /project/llris/
 - date: '2020'
@@ -575,18 +584,21 @@
   category: research
   type: grant
   title: 'NSF CC* Integration-Large #2019012: N-DISE'
+  news_title: "NSF CC* Grant: N-DISE"
   notes: $1,025,000; TNTech share $115,500
   link: /project/n-dise/
 - date: '2020-08'
   category: research
   type: grant
   title: 'NSF CC* Integration Small #2019163: Error Free File Transfer for Big Science (hipFT)'
+  news_title: "NSF CC* Grant: Error Free File Transfer for Big Science (hipFT)"
   notes: $470,431; TNTech share $162,416
   link: /project/hipft/
 - date: '2020-07'
   category: research
   type: grant
   title: 'NSF CC* Networking Infrastructure #2018373: Science DMZ and 10Gbps Connection to Internet2'
+  news_title: "NSF CC* Grant: Science DMZ and 10Gbps Connection to Internet2"
   notes: $292,322 incl. REU supplement, 2020–2024
   link: /project/science-dmz/
 - date: '2020'
@@ -994,6 +1006,7 @@
   category: teaching
   type: grant
   title: Tennessee Board of Regents Open Educational Resources Grant (CSC 4200/5200)
+  news_title: "Tennessee Board of Regents OER Grant (CSC 4200/5200)"
   notes: $17,381
   link: /news/news-2024-oer-grant/
   news: /news/news-2024-oer-grant/
@@ -1501,6 +1514,7 @@
   category: 'service'
   type: 'grant'
   title: 'NSF CyberCorps Scholarship for Service (Renewal) #2043324'
+  news_title: "NSF CyberCorps Scholarship for Service Grant (Renewal), Senior Personnel"
   role: 'Senior Personnel'
   notes: '$4,443,669, 2021–2026'
   link: '/grants/'
@@ -1508,6 +1522,7 @@
   category: 'teaching'
   type: 'grant'
   title: 'Computer Science Hub Outreach for P-12/K-12 Students and Teachers (State of Tennessee via Battelle Education)'
+  news_title: "State of Tennessee Grant: Computer Science Hub Outreach for P-12/K-12 Students and Teachers"
   role: 'Co-PI'
   notes: '$50,000, 2022–2023'
   link: '/grants/'
@@ -1515,6 +1530,7 @@
   category: 'teaching'
   type: 'grant'
   title: 'Networking Teaching Laboratory Improvement (Tennessee Tech)'
+  news_title: "Tennessee Tech Grant: Networking Teaching Laboratory Improvement"
   role: 'PI'
   notes: '$5,000'
   link: '/grants/'
@@ -1522,6 +1538,7 @@
   category: 'teaching'
   type: 'grant'
   title: 'Open Edge-Cloud Teaching Lab (OECTL) (Tennessee Tech)'
+  news_title: "Tennessee Tech Grant: Open Edge-Cloud Teaching Lab (OECTL)"
   role: 'PI'
   notes: '$79,750'
   link: '/grants/'
@@ -1529,6 +1546,7 @@
   category: 'research'
   type: 'grant'
   title: 'Faculty Research Grant: Integrating Cloud Resources into Genomics Workflow using Next-generation Networking (Tennessee Tech)'
+  news_title: "Tennessee Tech Faculty Research Grant: Integrating Cloud Resources into Genomics Workflows"
   role: 'PI'
   notes: '$10,000'
   link: '/grants/'
@@ -1536,6 +1554,7 @@
   category: 'research'
   type: 'grant'
   title: 'Google Cloud Research Credits'
+  news_title: "Google Cloud Research Credits"
   role: 'PI'
   notes: '$5,000, 2020–2023'
   link: '/grants/'
