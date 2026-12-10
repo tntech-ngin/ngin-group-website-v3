@@ -1,6 +1,7 @@
 {{ $d := .date }}
 {{ $when := $d }}
 {{ if ge (len $d) 7 }}{{ $when = time.Format "Jan 2006" (printf "%s-01" (substr $d 0 7)) }}{{ end }}
+{{ with .when }}{{ $when = . }}{{ end }}
 {{ $meta := $when }}
 {{ with .notes }}{{ $meta = printf "%s · %s" . $when }}{{ end }}
 {{ if .url }}<a href="{{ .url | relURL }}" class="news-line"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}>{{ else }}<div class="news-line">{{ end }}

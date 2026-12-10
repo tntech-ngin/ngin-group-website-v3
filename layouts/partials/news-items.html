@@ -20,7 +20,27 @@
     {{ with .news }}{{ $linked = $linked | append . }}{{ end }}
     {{ if and (eq .type "media") .link }}{{ $linked = $linked | append .link }}{{ end }}
     {{ $label := index $labels $tag }}{{ if eq .type "report" }}{{ $label = "Report" }}{{ else if eq .type "thesis" }}{{ $label = "Thesis" }}{{ else if eq .type "review panel" }}{{ $label = "Review panel" }}{{ end }}
-    {{ $items = $items | append (dict "date" $d "title" .title "tag" $tag "label" $label "url" $url "notes" (.notes | default "")) }}
+    {{/* Right-hand column: grants show the award amount in short form, papers
+         their short venue (plus quartile for Q1 journals), service the event year. */}}
+    {{ $notes := .notes | default "" }}
+    {{ $when := .when | default "" }}
+    {{ if eq .type "grant" }}
+      {{ with findRE `\$[0-9,]+` $notes 1 }}
+        {{ $n := float (replaceRE `[$,]` "" (index . 0)) }}
+        {{ if ge $n 1000000 }}{{ $notes = replace (printf "$%.1fM" (div $n 1000000.0)) ".0M" "M" }}
+        {{ else if ge $n 1000 }}{{ $notes = printf "$%.0fK" (math.Round (div $n 1000.0)) }}
+        {{ else }}{{ $notes = index . 0 }}{{ end }}
+      {{ end }}
+    {{ else if .venue }}
+      {{ $notes = .venue }}{{ with .quartile }}{{ $notes = printf "%s (%s)" $notes . }}{{ end }}
+    {{ end }}
+    {{ if and (eq $tag "service") (not $when) }}
+      {{ $y := substr $d 0 4 }}
+      {{ with findRE `20[0-9]{2}` .title 1 }}{{ $y = index . 0 }}{{ end }}
+      {{ $when = $y }}
+      {{ with .end }}{{ if ne (string .) $y }}{{ $when = printf "%s–%v" $y . }}{{ end }}{{ end }}
+    {{ end }}
+    {{ $items = $items | append (dict "date" $d "title" .title "tag" $tag "label" $label "url" $url "notes" $notes "when" $when) }}
   {{ end }}
 {{ end }}
 {{ range where site.RegularPages "Section" "news" }}

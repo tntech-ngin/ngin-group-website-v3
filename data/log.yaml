@@ -13,6 +13,8 @@
 #   page:     optional site page for this item (service entries link their title to it)
 #   news:     optional news post about this item
 #   notes:    optional one-liner
+#   venue:    papers: short venue name shown in the news feed (e.g. IEEE NOMS 2025)
+#   quartile: papers: journal SJR quartile, set only for Q1 journals
 
 - date: '2026-12-09'
   category: research
@@ -36,6 +38,8 @@
   title: 'From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions'
   role: accepted
   notes: Vehicular Communications (Elsevier), review article
+  venue: Vehicular Communications
+  quartile: Q1
   link: /publication/
   page: /publication/from-entry-point-to-impact-a-survey-of-in-vehicle-cybersecurity-threats/
   news: /news/news-2026-vehcom-survey/
@@ -45,6 +49,8 @@
   title: Securing Video Streams Through Attribute-Based Encryption
   role: accepted
   notes: ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)
+  venue: ACM TOMM
+  quartile: Q1
   link: /publication/
   page: /publication/securing-video-streams-through-attribute-based-encryption/
   news: /news/news-2026-tomm-video-abe/
@@ -68,6 +74,8 @@
   title: 'Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery'
   role: accepted
   notes: 'Future Generation Computer Systems (Elsevier), VSI: Distributed Intelligence for NDM'
+  venue: Future Generation Computer Systems
+  quartile: Q1
   link: /publication/
   page: /publication/multimodal-deep-learning-for-flood-detection-integrating-water-level/
   news: /news/news-2026-fgcs-flood/
@@ -84,6 +92,7 @@
   title: Scaling Synthetic Network Traffic Generation with Diffusion Transformers
   role: accepted
   notes: 2026 IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS)
+  venue: IEEE ANTS 2026
   link: /publication/
   page: /publication/scaling-synthetic-network-traffic-generation-with-diffusion/
   news: /news/news-2026-ants/
@@ -93,6 +102,7 @@
   title: Secure Point Cloud Streaming with Learning-Based Super-Resolution
   role: accepted
   notes: International Journal of Semantic Computing
+  venue: International Journal of Semantic Computing
   link: /publication/
   page: /publication/secure-point-cloud-streaming-with-learning-based-super-resolution/
   news: /news/news-2026-pointcloud-sr/
@@ -102,6 +112,7 @@
   title: Learning-Based Reconstruction Attacks on Coordinate-Obfuscated Point Clouds
   role: accepted
   notes: 2nd Workshop on Enhancing Security, Privacy, and Trust in Extended Reality (XR) Systems (XR Security 2026)
+  venue: XR Security 2026 Workshop
   link: /publication/
   page: /publication/learning-based-reconstruction-attacks-on-coordinate-obfuscated-point/
   news: /news/news-2026-xrsecurity/
@@ -136,6 +147,7 @@
   type: paper
   title: 'Secure the Stream, Not the Hosts: Attribute-Based Encryption for DRM Enabled Video Streaming'
   notes: IEEE MMSys
+  venue: ACM MMSys 2025
   link: /publication/
   page: /publication/secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm/
   news: /news/news-2025-mmsys/
@@ -144,6 +156,7 @@
   type: paper
   title: 'AquaCam: An ML-enhanced Low-Cost, Deploy-Anywhere Water Level Detection Sensor'
   notes: IEEE PerCom
+  venue: IEEE PerCom 2025
   link: /publication/
   page: /publication/aquacam-an-ml-enhanced-low-cost-deploy-anywhere-water-level-detection/
   news: /news/news-2025-percom/
@@ -158,6 +171,7 @@
   type: paper
   title: 'PSMOA: Policy Support Multi-Objective Optimization Algorithm for Decentralized Data Replication'
   notes: IEEE ICC 2025
+  venue: IEEE ICC 2025
   link: /publication/
   page: /publication/psmoa-policy-support-multi-objective-optimization-algorithm-for/
 - date: '2025'
@@ -165,6 +179,7 @@
   type: paper
   title: 'Learning to Schedule: A Supervised Learning Framework for Network-Aware Scheduling of Data-Intensive Workloads'
   notes: Proceedings of the SC'25 Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis
+  venue: SC25 Workshops
   link: /publication/
   page: /publication/learning-to-schedule-a-supervised-learning-framework-for-network-aware/
 - date: '2025'
@@ -172,6 +187,7 @@
   type: paper
   title: 'PSMOA: Policy Support for Data Replication'
   notes: 2025 IEEE 22nd Consumer Communications & Networking Conference (CCNC)
+  venue: IEEE CCNC 2025
   link: /publication/
   page: /publication/psmoa-policy-support-for-data-replication/
 - date: '2025'
@@ -179,6 +195,7 @@
   type: preprint
   title: Securing Immersive 360 Video Streams through Attribute-Based Selective Encryption
   notes: ArXiV
+  venue: arXiv
   link: /publication/
   page: /publication/securing-immersive-360-video-streams-through-attribute-based-selective/
 - date: '2025'
@@ -186,6 +203,7 @@
   type: paper
   title: MDTP–An Adaptive Multi-Source Data Transfer Protocol
   notes: IEEE ICCCN
+  venue: IEEE ICCCN 2025
   link: /publication/
   page: /publication/mdtpan-adaptive-multi-source-data-transfer-protocol/
 - date: '2025'
@@ -193,6 +211,7 @@
   type: paper
   title: Lightweight DRM for Volumetric Point Clouds through Attribute-Based Selective Coordinate Encryption
   notes: Proceedings of the XRSecurity 2025 Workshop, Co-located with ACM MobiHoc 2025
+  venue: XR Security 2025 Workshop (with ACM MobiHoc)
   link: /publication/
   page: /publication/lightweight-drm-for-volumetric-point-clouds-through-attribute-based/
 - date: '2024-12-30'
@@ -200,6 +219,7 @@
   type: paper
   title: Looking for Errors TCP Misses
   notes: IEEE NOMS
+  venue: IEEE NOMS 2025
   link: /publication/
   page: /publication/looking-for-errors-tcp-misses/
   news: /news/news-2025-noms/
@@ -208,6 +228,7 @@
   type: paper
   title: 'LIDC: A Location Independent Multi-Cluster Computing Framework for Data Intensive Science'
   notes: INDIS Workshop, Supercomputing 2024
+  venue: INDIS Workshop, SC24
   link: /publication/
   page: /publication/lidc-a-location-independent-multi-cluster-computing-framework-for-data/
   news: /news/news-2024-indis/
@@ -234,6 +255,7 @@
   type: paper
   title: A Named Data Networking Based Fast Open Storage System Plugin for XRootD
   notes: EPJ Web of Conferences
+  venue: EPJ Web of Conferences
   link: /publication/
   page: /publication/a-named-data-networking-based-fast-open-storage-system-plugin-for/
 - date: '2024'
@@ -247,6 +269,7 @@
   type: paper
   title: 'Hydra: A Scalable Decentralized P2P Storage Federation for Large Scientific Datasets'
   notes: 2024 International Conference on Computing, Networking and Communications (ICNC)
+  venue: ICNC 2024
   link: /publication/
   page: /publication/hydra-a-scalable-decentralized-p2p-storage-federation-for-large/
 - date: '2023-07-11'
@@ -312,6 +335,7 @@
   type: paper
   title: An Argument for NDN Bridges in Hierarchical In-Vehicle Networks
   notes: IEEE VNC
+  venue: IEEE VNC 2023
   link: /publication/
   page: /publication/an-argument-for-ndn-bridges-in-hierarchical-in-vehicle-networks/
 - date: '2023'
@@ -319,6 +343,7 @@
   type: paper
   title: Software-Defined Network-Based Proactive Routing Strategy in Smart Power Grids Using Graph Neural Network and Reinforcement Learning
   notes: e-Prime-Advances in Electrical Engineering, Electronics and Energy
+  venue: e-Prime (Elsevier)
   link: /publication/
   page: /publication/software-defined-network-based-proactive-routing-strategy-in-smart/
 - date: '2023'
@@ -326,6 +351,7 @@
   type: paper
   title: 'GNSGA: A Decentralized Data Replication Algorithm for Big Science Data'
   notes: 2023 IFIP Networking Conference (IFIP Networking)
+  venue: IFIP Networking 2023
   link: /publication/
   page: /publication/gnsga-a-decentralized-data-replication-algorithm-for-big-science-data/
 - date: '2023'
@@ -333,6 +359,7 @@
   type: paper
   title: Big Data, Transmission Errors, and the Internet
   notes: 2023 53rd Annual IEEE/IFIP International Conference on Dependable Systems and Networks-Supplemental Volume (DSN-S)
+  venue: IEEE/IFIP DSN 2023 (Supplemental)
   link: /publication/
   page: /publication/big-data-transmission-errors-and-the-internet/
 - date: '2023'
@@ -340,6 +367,7 @@
   type: paper
   title: Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed
   notes: ACM Conference on Information-Centric Networking (ACM ICN ’23)
+  venue: ACM ICN 2023
   link: /publication/
   page: /publication/capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed/
 - date: '2023'
@@ -375,6 +403,7 @@
   type: preprint
   title: Hydra – A Federated Data Repository over NDN
   notes: arXiv
+  venue: arXiv
   link: /publication/
   page: /publication/hydra-a-federated-data-repository-over-ndn/
 - date: '2022'
@@ -382,6 +411,7 @@
   type: paper
   title: Vehicle-to-Vehicle Charging Coordination over Information Centric Networking
   notes: 2022 IEEE 47th Conference on Local Computer Networks (LCN)
+  venue: IEEE LCN 2022
   link: /publication/
   page: /publication/vehicle-to-vehicle-charging-coordination-over-information-centric/
 - date: '2022'
@@ -389,6 +419,7 @@
   type: paper
   title: Securing Automotive Architectures with Named Data Networking
   notes: 2022 IEEE 25th International Conference on Intelligent Transportation Systems (ITSC)
+  venue: IEEE ITSC 2022
   link: /publication/
   page: /publication/securing-automotive-architectures-with-named-data-networking/
 - date: '2022'
@@ -396,6 +427,7 @@
   type: paper
   title: 'N-DISE: NDN-Based Data Distribution for Large-Scale Data-Intensive Science'
   notes: Proceedings of the 9th ACM Conference on Information-Centric Networking
+  venue: ACM ICN 2022
   link: /publication/
   page: /publication/n-dise-ndn-based-data-distribution-for-large-scale-data-intensive/
 - date: '2022'
@@ -403,6 +435,7 @@
   type: paper
   title: Graph Neural Network Based Prediction of Data Traffic in Cyber-Physical Smart Power Grids
   notes: IEEE SmartGridComm'22
+  venue: IEEE SmartGridComm 2022
   link: /publication/
   page: /publication/graph-neural-network-based-prediction-of-data-traffic-in-cyber-physical/
 - date: '2022'
@@ -410,6 +443,7 @@
   type: paper
   title: Software-Defined Routing Strategy Based on Reinforcement Learning in Smart Power Grid
   notes: SoutheastCon 2022
+  venue: IEEE SoutheastCon 2022
   link: /publication/
   page: /publication/software-defined-routing-strategy-based-on-reinforcement-learning-in/
 - date: '2022'
@@ -417,6 +451,7 @@
   type: paper
   title: 'A Hybrid NDN-IP Architecture for Live Video Streaming: From Host-Based to Content-Based Delivery to Improve QoE'
   notes: International Journal of Semantic Computing
+  venue: International Journal of Semantic Computing
   link: /publication/
   page: /publication/a-hybrid-ndn-ip-architecture-for-live-video-streaming-from-host-based/
 - date: '2022'
@@ -424,6 +459,7 @@
   type: paper
   title: 'WiP: AABAC-Automated Attribute Based Access Control for Genomics Data'
   notes: Proceedings of the 27th ACM on Symposium on Access Control Models and Technologies
+  venue: ACM SACMAT 2022
   link: /publication/
   page: /publication/wip-aabac-automated-attribute-based-access-control-for-genomics-data/
 - date: '2022'
@@ -431,6 +467,7 @@
   type: paper
   title: An Information Centric Framework for Weather Sensing Data
   notes: 2022 IEEE International Conference on Communications Workshops (ICC Workshops)
+  venue: IEEE ICC Workshops 2022
   link: /publication/
   page: /publication/an-information-centric-framework-for-weather-sensing-data/
 - date: '2022'
@@ -460,6 +497,7 @@
   type: paper
   title: 'Designing Hydra with Centralized versus Decentralized Control: A Comparative Study'
   notes: Proceedings of the Interdisciplinary Workshop on (de) Centralization in the Internet
+  venue: (de)Centralization in the Internet Workshop 2021
   link: /publication/
   page: /publication/designing-hydra-with-centralized-versus-decentralized-control-a/
 - date: '2021'
@@ -467,6 +505,7 @@
   type: paper
   title: A Name-Based Secure Communications Architecture for Vehicular Networks
   notes: 2021 IEEE Vehicular Networking Conference (VNC)
+  venue: IEEE VNC 2021
   link: /publication/
   page: /publication/a-name-based-secure-communications-architecture-for-vehicular-networks/
 - date: '2021'
@@ -474,6 +513,7 @@
   type: paper
   title: 'A hybrid NDN-IP Architecture for Live Video Streaming: A QoE Analysis'
   notes: 2021 IEEE International Symposium on Multimedia (ISM)
+  venue: IEEE ISM 2021
   link: /publication/
   page: /publication/a-hybrid-ndn-ip-architecture-for-live-video-streaming-a-qoe-analysis/
 - date: '2021'
@@ -481,6 +521,7 @@
   type: paper
   title: In-Vehicle Networking with NDN
   notes: Proceedings of the 8th ACM Conference on Information-Centric Networking
+  venue: ACM ICN 2021
   link: /publication/
   page: /publication/in-vehicle-networking-with-ndn/
 - date: '2021'
@@ -488,6 +529,8 @@
   type: paper
   title: 'Networking and Computing in Biomechanical Research: Challenges and Directions'
   notes: IEEE Communications Magazine
+  venue: IEEE Communications Magazine
+  quartile: Q1
   link: /publication/
   page: /publication/networking-and-computing-in-biomechanical-research-challenges-and/
 - date: '2021'
@@ -495,6 +538,7 @@
   type: paper
   title: 'CLEDGE: A Hybrid Cloud-Edge Computing Framework over Information Centric Networking'
   notes: 2021 IEEE 46th Conference on Local Computer Networks (LCN)
+  venue: IEEE LCN 2021
   link: /publication/
   page: /publication/cledge-a-hybrid-cloud-edge-computing-framework-over-information-centric/
 - date: '2021'
@@ -502,6 +546,7 @@
   type: paper
   title: Named Data Networking for Genomics Data Management and Integrated Workflows
   notes: Frontiers in Big Data
+  venue: Frontiers in Big Data
   link: /publication/
   page: /publication/named-data-networking-for-genomics-data-management-and-integrated/
 - date: '2021'
@@ -549,6 +594,7 @@
   type: paper
   title: Named Data Networking for Content Delivery Network Workflows
   notes: 2020 IEEE 9th International Conference on Cloud Networking (CloudNet)
+  venue: IEEE CloudNet 2020
   link: /publication/
   page: /publication/named-data-networking-for-content-delivery-network-workflows/
 - date: '2020'
@@ -556,6 +602,7 @@
   type: paper
   title: What's in a Name? Naming Big Science Data in Named Data Networking
   notes: Proceedings of the 7th ACM Conference on Information-Centric Networking
+  venue: ACM ICN 2020
   link: /publication/
   page: /publication/what-s-in-a-name-naming-big-science-data-in-named-data-networking/
 - date: '2020'
@@ -563,6 +610,7 @@
   type: paper
   title: 'Dynamic Address Validation Array (DAVA): A Moving Target Defense Protocol for CAN Bus'
   notes: Proceedings of the 7th ACM Workshop on Moving Target Defense
+  venue: ACM MTD Workshop 2020
   link: /publication/
   page: /publication/dynamic-address-validation-array-dava-a-moving-target-defense-protocol/
 - date: '2020'
@@ -570,6 +618,7 @@
   type: paper
   title: Discovering In-Network Caching Policies in NDN Networks from a Measurement Perspective
   notes: Proceedings of the 7th ACM Conference on Information-Centric Networking
+  venue: ACM ICN 2020
   link: /publication/
   page: /publication/discovering-in-network-caching-policies-in-ndn-networks-from-a/
 - date: '2020'
@@ -577,6 +626,7 @@
   type: paper
   title: Next-Generation Networking and Edge Computing for Mixed Reality Real-Time Interactive Systems
   notes: 2020 IEEE International Conference on Communications Workshops (ICC Workshops)
+  venue: IEEE ICC Workshops 2020
   link: /publication/
   page: /publication/next-generation-networking-and-edge-computing-for-mixed-reality-real/
 - date: '2020'
@@ -584,6 +634,7 @@
   type: paper
   title: Named Data Networking based File Access for XRootD
   notes: EPJ Web Conf.
+  venue: EPJ Web of Conferences
   link: /publication/
   page: /publication/named-data-networking-based-file-access-for-xrootd/
 - date: '2019'
@@ -1066,6 +1117,7 @@
   category: service
   type: PC
   title: IEEE INFOCOM 2027 TPC Meeting
+  when: Nov 2026
   role: TPC member
   notes: Yeshiva University Beren Campus, New York City
   link: https://infocom2027.ieee-infocom.org/ieee-infocom-2027-tpc-meeting-program-and-logistics
@@ -1505,6 +1557,7 @@
   type: 'paper'
   title: 'Beyond Siloed Systems: Network State Embeddings for Autonomous Networking'
   notes: '2026 35th International Conference on Computer Communications and Networks (ICCCN)'
+  venue: IEEE ICCCN 2026
   page: '/publication/beyond-siloed-systems-network-state-embeddings-for-autonomous/'
 - date: '2026'
   category: 'research'
@@ -1517,12 +1570,14 @@
   type: 'paper'
   title: 'Secure AI-Driven Super-Resolution for Real-Time Mixed Reality Applications'
   notes: '2025 IEEE International Symposium on Multimedia (ISM)'
+  venue: IEEE ISM 2025
   page: '/publication/secure-ai-driven-super-resolution-for-real-time-mixed-reality/'
 - date: '2025'
   category: 'research'
   type: 'paper'
   title: 'Brewing Interest in Engineering and Computer Science: A Hands-On Coffee Roasting and Brewing Lab for High School Outreach'
   notes: '2025 ASEE Annual Conference & Exposition'
+  venue: ASEE 2025
   page: '/publication/brewing-interest-in-engineering-and-computer-science-a-hands-on-coffee/'
 - date: '2023'
   category: 'research'
@@ -1547,12 +1602,14 @@
   type: 'paper'
   title: 'Case Study of Attribute Based Access Control for Genomics Data Using Named Data Networking'
   notes: '2022 IEEE 19th Annual Consumer Communications & Networking Conference (CCNC)'
+  venue: IEEE CCNC 2022
   page: '/publication/case-study-of-attribute-based-access-control-for-genomics-data-using/'
 - date: '2022'
   category: 'research'
   type: 'paper'
   title: 'Demo: In-Vehicle Communication Using Named Data Networking'
   notes: 'Fourth International Workshop on Automotive and Autonomous Vehicle Security (AutoSec), co-located with NDSS 2022'
+  venue: AutoSec 2022 (with NDSS)
   page: '/publication/demo-in-vehicle-communication-using-named-data-networking/'
 - date: '2022'
   category: 'research'
