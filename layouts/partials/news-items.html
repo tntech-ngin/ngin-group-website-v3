@@ -20,7 +20,7 @@
     {{ with .news }}{{ $linked = $linked | append . }}{{ end }}
     {{ if and (eq .type "media") .link }}{{ $linked = $linked | append .link }}{{ end }}
     {{ $label := index $labels $tag }}{{ if eq .type "report" }}{{ $label = "Report" }}{{ else if eq .type "thesis" }}{{ $label = "Thesis" }}{{ else if eq .type "review panel" }}{{ $label = "Review panel" }}{{ end }}
-    {{ $items = $items | append (dict "date" $d "title" .title "tag" $tag "label" $label "url" $url "notes" (.notes | default "")) }}
+    {{ $items = $items | append (dict "date" $d "title" (.headline | default .title) "tag" $tag "label" $label "url" $url "notes" (.notes | default "")) }}
   {{ end }}
 {{ end }}
 {{ range where site.RegularPages "Section" "news" }}
