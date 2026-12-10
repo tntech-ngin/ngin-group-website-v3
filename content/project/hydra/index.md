@@ -9,7 +9,6 @@ tags:
   - "NSF"
 summary: "A framework for building a loose federation of scientific data repositories over Named Data Networking."
 status: "completed"
-external_link: "http://www.hydra-repo.io"
 funder: "NSF CC* #2126148"
 amount: "$997,221"
 featured: true
@@ -17,6 +16,14 @@ collaborators:
   - "UCLA"
   - "FIU"
   - "Clemson University"
+papers:
+  - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
+  - hydra-a-federated-data-repository-over-ndn
+  - designing-hydra-with-centralized-versus-decentralized-control-a
+  - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
+  - psmoa-policy-support-multi-objective-optimization-algorithm-for
+  - psmoa-policy-support-for-data-replication
+  - a-federated-data-repository-using-named-data-networking
 ---
 
 Big science communities — genomics, climate, high-energy physics, weather sensing — store data across centralized and ad-hoc repositories, each with different publication and access standards. Researchers waste enormous time locating, authenticating, and transferring data across incompatible systems.

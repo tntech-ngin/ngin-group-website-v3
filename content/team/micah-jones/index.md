@@ -11,6 +11,8 @@ status: "current"
 years: "2025–"
 focus: "In-vehicle cybersecurity"
 expertise: []
+previous:
+  - {category: "undergraduate", years: "2023–", reu: true}
 ---
 
 MS student in the NGIN Lab. Previously an undergraduate NSF REU researcher in the lab (2023–).

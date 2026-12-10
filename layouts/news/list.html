@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div class="page-wrap">
+  <div class="page-inner">
+    <header class="page-header">
+      <div class="eyebrow">Latest</div>
+      <h1>{{ .Title }}</h1>
+    </header>
+    {{ $year := "" }}
+    {{ range partial "news-items.html" . }}
+      {{ $y := substr .date 0 4 }}
+      {{ if ne $y $year }}
+        {{ if $year }}</div>{{ end }}
+        <h2 class="news-year">{{ $y }}</h2>
+        <div class="news-line-list">
+        {{ $year = $y }}
+      {{ end }}
+      {{ partial "news-line.html" . }}
+    {{ end }}
+    {{ if $year }}</div>{{ end }}
+  </div>
+</div>
+{{ end }}

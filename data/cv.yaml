@@ -1,0 +1,26 @@
+# Settings used only by the CV (scripts/build_cv.py).
+
+# Courses marked with (*) as new preparations: "<semester> <course code>"
+new_preps:
+  - "Fall 2019 CSC4200/5200"
+  - "Spring 2020 CSC7970"
+  - "Fall 2021 CSC6730"
+  - "Fall 2022 CSC2310"
+  - "Fall 2022 CSC6910"
+
+# Conference papers whose BibTeX type is @article (citation keys)
+conference:
+  - usmani2025securing
+  - abdollah2025mdtp
+  - lordache2020named
+  - "1742-6596-664-5-052033"
+
+# When one paper has two bibliography entries, the one to cite (citation keys)
+prefer:
+  - "9843207"
+  - "10.1109/ICCWorkshops53468.2022.9882164"
+  - "10.1007/978-3-642-11322-2"
+  - usmani2025securing
+
+# Bibliography entries to leave out of the CV (citation keys)
+skip: []

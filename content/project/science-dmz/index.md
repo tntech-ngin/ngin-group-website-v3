@@ -11,6 +11,8 @@ status: "completed"
 funder: "NSF CC* #2018373"
 amount: "$292,322"
 collaborators: []
+papers:
+  - science-dmz-networks-how-different-are-they-really
 ---
 
 Data-intensive research traffic — large scientific datasets, distributed computing jobs, big-science collaborations — performs poorly and unpredictably when it competes with routine campus network traffic and passes through general-purpose security appliances built for web browsing, not high-throughput science flows.
@@ -25,3 +27,5 @@ Key outcomes:
 **Funding:** NSF CC* Networking Infrastructure #2018373 — *Creation of a Science DMZ and 10Gbps Connection to Internet2 for Tennessee Tech University* ($292,322, including REU supplement, 2020–2024)
 
 **Team:** Susmit Shannigrahi (PI)
+
+**Dataset:** [Science DMZ network measurements](/datasets/science-dmz-measurements/)

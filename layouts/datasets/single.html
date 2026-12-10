@@ -1,0 +1,26 @@
+{{ define "main" }}
+<article class="page-wrap">
+  <div class="page-inner">
+    <header class="page-header">
+      <div class="eyebrow"><a href="{{ "/datasets/" | relURL }}">Datasets</a></div>
+      <h1>{{ .Title }}</h1>
+    </header>
+    <div class="page-content">
+      {{ .Content }}
+    </div>
+  </div>
+</article>
+
+<style>
+  .page-content table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+  .page-content td, .page-content th { padding: 0.4rem 0.75rem 0.4rem 0; border-bottom: 1px solid #e5e5e5; text-align: left; vertical-align: top; }
+  .page-content thead { display: none; }
+  .page-content blockquote { border-left: 3px solid var(--orange-dark); padding-left: 1rem; margin: 0 0 1rem; }
+  .page-content pre { overflow-x: auto; padding: 1rem; font-size: 13px; line-height: 1.5; margin-bottom: 1rem; border-radius: 6px; }
+  .page-content ul { padding-left: 1.25rem; margin-bottom: 1rem; }
+</style>
+
+{{ with .Resources.GetMatch "dataset.json" }}
+<script type="application/ld+json">{{ .Content | safeJS }}</script>
+{{ end }}
+{{ end }}

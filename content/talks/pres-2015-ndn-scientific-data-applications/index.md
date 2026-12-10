@@ -6,6 +6,8 @@ venue: "Online Seminar"
 summary: "Online Seminar, 2015"
 coauthors:
   - "Chengyu Fan"
+projects:
+  - "ndn"
 ---
 
 Presented with Chengyu Fan as an online seminar, 2015.

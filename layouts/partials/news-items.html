@@ -1,0 +1,31 @@
+{{/* Builds the news feed: data/log.yaml from 2019 on (papers, talks, grants,
+     awards, service roles) plus any news post the log does not point to.
+     Returns a slice of dicts sorted newest first. */}}
+{{ $tags := dict
+  "paper" "publication" "preprint" "publication" "grant" "grant" "award" "award"
+  "invited talk" "invited-talk" "presentation" "presentation" "media" "media"
+  "workshop" "event" "PC" "service" "chair" "service" "editorial" "service"
+  "panel" "service" "review panel" "service" "report" "publication"
+  "thesis" "publication" "milestone" "milestone" "graduation" "graduation" }}
+{{ $labels := dict
+  "publication" "Paper" "grant" "Grant" "award" "Award" "invited-talk" "Invited talk"
+  "presentation" "Talk" "media" "Media" "event" "Workshop" "service" "Service" "milestone" "Milestone" "graduation" "Graduation" }}
+{{ $items := slice }}
+{{ $linked := slice }}
+{{ range hugo.Data.log }}
+  {{ $d := string .date }}
+  {{ $tag := index $tags .type }}
+  {{ if and $tag (ge $d "2019") }}
+    {{ $url := .news | default .page | default .link | default "" }}
+    {{ with .news }}{{ $linked = $linked | append . }}{{ end }}
+    {{ if and (eq .type "media") .link }}{{ $linked = $linked | append .link }}{{ end }}
+    {{ $label := index $labels $tag }}{{ if eq .type "report" }}{{ $label = "Report" }}{{ else if eq .type "thesis" }}{{ $label = "Thesis" }}{{ else if eq .type "review panel" }}{{ $label = "Review panel" }}{{ end }}
+    {{ $items = $items | append (dict "date" $d "title" .title "tag" $tag "label" $label "url" $url "notes" (.notes | default "")) }}
+  {{ end }}
+{{ end }}
+{{ range where site.RegularPages "Section" "news" }}
+  {{ if not (in $linked .RelPermalink) }}
+    {{ $items = $items | append (dict "date" (.Date.Format "2006-01-02") "title" .Title "tag" (.Params.tag | default "news") "label" (humanize (.Params.tag | default "news")) "url" .RelPermalink "notes" "") }}
+  {{ end }}
+{{ end }}
+{{ return sort $items "date" "desc" }}

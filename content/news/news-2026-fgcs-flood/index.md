@@ -3,6 +3,8 @@ title: "Paper Accepted in Future Generation Computer Systems"
 date: 2026-10-06
 tag: "publication"
 summary: "Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery."
+projects:
+  - "flood-detection"
 ---
 
 Our paper **"Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery"** has been accepted for publication in *Future Generation Computer Systems* (Elsevier), in the special issue on Distributed Intelligence for Natural Disaster Management.

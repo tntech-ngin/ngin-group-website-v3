@@ -3,6 +3,8 @@ title: "Paper Accepted in a Q1 Journal: Vehicular Communications"
 date: 2026-11-24
 tag: "publication"
 summary: "From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions."
+projects:
+  - "vehicular-security"
 ---
 
 Our paper **"From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions"** has been accepted for publication in *Vehicular Communications* (Elsevier), a Q1 journal.

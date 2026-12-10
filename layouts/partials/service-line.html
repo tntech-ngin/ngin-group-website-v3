@@ -1,0 +1,18 @@
+{{ $d := string .date }}
+{{ $when := "" }}
+{{ with .when }}{{ $when = . }}
+{{ else }}
+  {{ if eq (len $d) 10 }}{{ $when = time.Format "Jan 2006" $d }}
+  {{ else if eq (len $d) 7 }}{{ $when = time.Format "Jan 2006" (printf "%s-01" $d) }}
+  {{ else }}{{ $when = $d }}{{ end }}
+{{ end }}
+{{ with .end }}{{ $when = printf "%s–%v" $when . }}{{ end }}
+{{ $href := .page }}
+<div class="news-line">
+  <span class="news-line-title">
+    {{ if $href }}<a href="{{ $href | relURL }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}
+    {{ with .notes }}<span class="log-notes">— {{ . }}</span>{{ end }}
+  </span>
+  <span class="news-line-date">{{ .type }}{{ with $when }} · {{ . }}{{ end }}</span>
+  {{ with .news }}<a href="{{ . | relURL }}" class="news-line-more">News →</a>{{ else }}{{ with $.link }}{{ if hasPrefix . "/news/" }}<a href="{{ . | relURL }}" class="news-line-more">News →</a>{{ else if not (hasPrefix . "/") }}<a href="{{ . }}" target="_blank" rel="noopener" class="news-line-more">Details →</a>{{ end }}{{ end }}{{ end }}
+</div>

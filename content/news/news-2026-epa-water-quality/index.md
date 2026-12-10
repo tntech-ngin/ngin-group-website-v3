@@ -3,6 +3,8 @@ title: "Another Exciting Grant: Building an Autonomous Water Control System for 
 date: 2026-08-04
 tag: "grant"
 summary: "An EPA-funded, machine-learning-based water control system that decides on its own when to hold and release floodplain water to maximize nutrient retention."
+projects:
+  - "epa-982000"
 ---
 
 As part of our EPA-funded project on water quality in the Gulf of America watershed, we're building a **smart, machine-learning-based autonomous water control system** for floodplain wetlands.

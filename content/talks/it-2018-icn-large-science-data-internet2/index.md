@@ -6,6 +6,8 @@ venue: "Profiles in Partnership, Internet2 Technology Exchange, Orlando, Florida
 summary: "Internet2 Technology Exchange, Orlando, Florida, 2018"
 coauthors:
   - "Mike Shepherd (Cisco)"
+projects:
+  - "ndn"
 ---
 
 Invited talk with Mike Shepherd (Cisco) at Internet2 Technology Exchange, Orlando, Florida, 2018.

@@ -1,0 +1,35 @@
+{{ define "main" }}
+<div class="page-wrap">
+  <div class="page-inner">
+    <header class="page-header">
+      <div class="eyebrow">Service</div>
+      <h1>{{ .Title }}</h1>
+    </header>
+    {{ .Content }}
+
+    {{ $all := where hugo.Data.log "category" "service" }}
+    {{ $dated := sort (where $all "date" "!=" "") "date" "desc" }}
+    {{ $undated := where $all "date" "" }}
+    {{ $year := "none" }}
+    {{ range $dated }}
+      {{ $d := string .date }}
+      {{ $y := substr $d 0 4 }}
+      {{ if ne $y $year }}
+        {{ if ne $year "none" }}</div>{{ end }}
+        <h2 class="log-year">{{ $y }}</h2>
+        <div class="news-line-list service-list">
+        {{ $year = $y }}
+      {{ end }}
+      {{ partial "service-line.html" . }}
+    {{ end }}
+    {{ if ne $year "none" }}</div>{{ end }}
+
+    {{ with $undated }}
+    <h2 class="log-year">Memberships and reviewing</h2>
+    <div class="news-line-list service-list">
+      {{ range . }}{{ partial "service-line.html" . }}{{ end }}
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

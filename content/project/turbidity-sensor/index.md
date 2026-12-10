@@ -10,6 +10,8 @@ status: "completed"
 funder: "USGS"
 amount: "$34,954"
 collaborators: []
+papers:
+  - aquacam-an-ml-enhanced-low-cost-deploy-anywhere-water-level-detection
 ---
 
 Water quality monitoring — including turbidity, a key indicator of sediment and pollutant load — typically requires expensive, purpose-built instrumentation that limits deployment density, especially in under-resourced watersheds.

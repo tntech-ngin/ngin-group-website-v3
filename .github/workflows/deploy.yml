@@ -21,6 +21,8 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      cv_built: ${{ steps.cv.outputs.built }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -43,6 +45,34 @@ jobs:
           scripts/.venv/bin/pip install --quiet -r scripts/requirements.txt
           scripts/.venv/bin/python scripts/build_publications.py
 
+      # A CV that does not compile must not block the site: the PDF already
+      # online is kept, and the cv-check job below marks the run as failed.
+      - name: Generate CV sections
+        id: cvdata
+        continue-on-error: true
+        run: scripts/.venv/bin/python scripts/build_cv.py
+
+      - name: Compile CV
+        id: cvpdf
+        if: steps.cvdata.outcome == 'success'
+        continue-on-error: true
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: cv
+          root_file: susmit_cv.tex
+
+      - name: Put the CV on the site
+        id: cv
+        run: |
+          pdf=static/cv/susmit-shannigrahi-cv.pdf
+          if [ "${{ steps.cvpdf.outcome }}" = success ]; then
+            cp cv/susmit_cv.pdf "$pdf"
+            echo "built=true" >> "$GITHUB_OUTPUT"
+          else
+            curl -fsSL -o "$RUNNER_TEMP/cv.pdf" https://tntech-ngin.net/cv/susmit-shannigrahi-cv.pdf && cp "$RUNNER_TEMP/cv.pdf" "$pdf" || true
+            echo "built=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Build
         run: hugo --gc --minify
 
@@ -64,3 +94,13 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  cv-check:
+    needs: [build, deploy]
+    if: needs.build.outputs.cv_built != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Report the CV failure
+        run: |
+          echo "::error::The CV did not build, so the previous PDF is still online. See the CV steps in the build job."
+          exit 1

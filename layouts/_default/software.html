@@ -9,19 +9,30 @@
     {{ if .Content }}<div class="page-content" style="margin-bottom:2rem">{{ .Content }}</div>{{ end }}
 
     <div class="software-grid">
-      {{ range .Site.Data.software }}
-      <a href="{{ .url }}" target="_blank" rel="noopener" class="software-card">
+      {{ range hugo.Data.software }}
+      <div class="software-card" id="{{ .name | urlize }}">
         <div class="software-card-header">
-          <h2>{{ .name }}</h2>
+          <h2><a href="{{ .url }}">{{ .name }}</a></h2>
           {{ with .funder }}<span class="software-funder">{{ . }}</span>{{ end }}
         </div>
-        <p class="software-desc">{{ .description }}</p>
-        <span class="software-link">
-          {{ if in .url "github.com" }}{{ partial "icon.html" "github" }}View on GitHub{{ else }}Visit site{{ end }} →
-        </span>
-      </a>
+        <p class="software-desc">{{ .description }}{{ with .details }} {{ . }}{{ end }}</p>
+        <p class="software-links">
+          <a href="{{ .url }}" class="software-link">{{ if in .url "github.com" }}{{ partial "icon.html" "github" }}{{ .name }} on GitHub{{ else if hasPrefix .url "/datasets/" }}Dataset{{ else if hasPrefix .url "/" }}About {{ .name }}{{ else }}Visit site{{ end }} →</a>
+          {{ range .code }}<a href="{{ .url }}" class="software-link">{{ partial "icon.html" "github" }}{{ .label }} →</a>{{ end }}
+          {{ with .project }}<a href="{{ . }}" class="software-link">Project page →</a>{{ end }}
+          {{ with .paper }}{{ with site.GetPage (printf "/publication/%s" .) }}<a href="{{ .RelPermalink }}" class="software-link">Paper →</a>{{ else }}{{ errorf "unknown paper %q in software.yaml" . }}{{ end }}{{ end }}
+        </p>
+      </div>
       {{ end }}
     </div>
+
+    {{ $list := slice }}
+    {{ range hugo.Data.software }}
+      {{ $s := dict "@type" "SoftwareSourceCode" "name" .name "description" .description }}
+      {{ if in .url "github.com" }}{{ $s = merge $s (dict "codeRepository" .url) }}{{ else }}{{ $s = merge $s (dict "url" (absURL .url)) }}{{ end }}
+      {{ $list = $list | append (dict "@type" "ListItem" "position" (add (len $list) 1) "item" $s) }}
+    {{ end }}
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ItemList" "name" "NGIN Lab software" "itemListElement" $list | jsonify | safeJS }}</script>
   </div>
 </div>
 {{ end }}

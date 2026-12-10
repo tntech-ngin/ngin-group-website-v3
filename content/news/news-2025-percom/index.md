@@ -3,6 +3,9 @@ title: "Paper Accepted at IEEE PerCom 2025"
 date: 2025-01-11
 tag: "publication"
 summary: "AquaCam: An ML-Enhanced Low-Cost, Deploy-Anywhere Water Level Detection Sensor."
+projects:
+  - "turbidity-sensor"
+  - "flood-detection"
 ---
 
 Our paper **"AquaCam: An ML-Enhanced Low-Cost, Deploy-Anywhere Water Level Detection Sensor"** has been accepted at IEEE PerCom 2025.

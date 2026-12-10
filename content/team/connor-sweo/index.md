@@ -12,6 +12,7 @@ years: "2020–2022"
 focus: ""
 now_at: ""
 expertise: []
+reu: true
 ---
 
 Former undergraduate NSF REU researcher in the NGIN Lab.

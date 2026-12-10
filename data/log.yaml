@@ -10,8 +10,26 @@
 #   end:      optional end year or "present", for ongoing roles
 #   role:     optional, e.g. attendee, presenter, PI, instructor
 #   link:     optional URL (public site page or external)
+#   page:     optional site page for this item (service entries link their title to it)
+#   news:     optional news post about this item
 #   notes:    optional one-liner
 
+- date: '2026-12-09'
+  category: research
+  type: grant
+  title: 'TNECD QUBIT: Tennessee Open Quantum Innovation Testbed (TOQIT)'
+  role: Co-PI
+  notes: $5,700,000
+  link: /project/toqit/
+  news: /news/news-2026-toqit-qubit/
+- date: '2026-11-30'
+  category: research
+  type: grant
+  title: 'Launch Tennessee Proof-of-Concept: Agentic-SecureStream3D'
+  role: PI
+  notes: $15,000
+  link: /project/securestream3d/
+  news: /news/news-2026-launchtn-poc/
 - date: '2026-11-24'
   category: research
   type: paper
@@ -19,6 +37,8 @@
   role: accepted
   notes: Vehicular Communications (Elsevier), review article
   link: /publication/
+  page: /publication/from-entry-point-to-impact-a-survey-of-in-vehicle-cybersecurity-threats/
+  news: /news/news-2026-vehcom-survey/
 - date: '2026-11-17'
   category: research
   type: paper
@@ -26,6 +46,8 @@
   role: accepted
   notes: ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)
   link: /publication/
+  page: /publication/securing-video-streams-through-attribute-based-encryption/
+  news: /news/news-2026-tomm-video-abe/
 - date: '2026-12-17'
   category: research
   type: presentation
@@ -47,6 +69,8 @@
   role: accepted
   notes: 'Future Generation Computer Systems (Elsevier), VSI: Distributed Intelligence for NDM'
   link: /publication/
+  page: /publication/multimodal-deep-learning-for-flood-detection-integrating-water-level/
+  news: /news/news-2026-fgcs-flood/
 - date: '2026-09-29'
   category: research
   type: workshop
@@ -61,6 +85,8 @@
   role: accepted
   notes: 2026 IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS)
   link: /publication/
+  page: /publication/scaling-synthetic-network-traffic-generation-with-diffusion/
+  news: /news/news-2026-ants/
 - date: '2026-08-14'
   category: research
   type: paper
@@ -68,6 +94,8 @@
   role: accepted
   notes: International Journal of Semantic Computing
   link: /publication/
+  page: /publication/secure-point-cloud-streaming-with-learning-based-super-resolution/
+  news: /news/news-2026-pointcloud-sr/
 - date: '2026-08-04'
   category: research
   type: paper
@@ -75,12 +103,15 @@
   role: accepted
   notes: 2nd Workshop on Enhancing Security, Privacy, and Trust in Extended Reality (XR) Systems (XR Security 2026)
   link: /publication/
+  page: /publication/learning-based-reconstruction-attacks-on-coordinate-obfuscated-point/
+  news: /news/news-2026-xrsecurity/
 - date: '2026-07-29'
   category: research
   type: grant
   title: 'NSF MRI Track 1 #2511818: Multi-Accelerator Architecture for Advanced Scalable Computing Research'
   notes: $900,000, 2026–2029
   link: /project/mri-multi-accelerator/
+  news: /news/news-2026-mri-grant/
 - date: '2026-07-23'
   category: research
   type: invited talk
@@ -93,6 +124,7 @@
   title: 'EPA #982000: Improving Water Quality in the Gulf of America Watershed'
   notes: $993,953, 2025–
   link: /project/epa-982000/
+  news: /news/news-2026-epa-water-quality/
 - date: '2025'
   category: research
   type: invited talk
@@ -105,12 +137,16 @@
   title: 'Secure the Stream, Not the Hosts: Attribute-Based Encryption for DRM Enabled Video Streaming'
   notes: IEEE MMSys
   link: /publication/
+  page: /publication/secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm/
+  news: /news/news-2025-mmsys/
 - date: '2025-01-11'
   category: research
   type: paper
   title: 'AquaCam: An ML-enhanced Low-Cost, Deploy-Anywhere Water Level Detection Sensor'
   notes: IEEE PerCom
   link: /publication/
+  page: /publication/aquacam-an-ml-enhanced-low-cost-deploy-anywhere-water-level-detection/
+  news: /news/news-2025-percom/
 - date: '2025'
   category: research
   type: presentation
@@ -123,48 +159,58 @@
   title: 'PSMOA: Policy Support Multi-Objective Optimization Algorithm for Decentralized Data Replication'
   notes: IEEE ICC 2025
   link: /publication/
+  page: /publication/psmoa-policy-support-multi-objective-optimization-algorithm-for/
 - date: '2025'
   category: research
   type: paper
   title: 'Learning to Schedule: A Supervised Learning Framework for Network-Aware Scheduling of Data-Intensive Workloads'
   notes: Proceedings of the SC'25 Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis
   link: /publication/
+  page: /publication/learning-to-schedule-a-supervised-learning-framework-for-network-aware/
 - date: '2025'
   category: research
   type: paper
   title: 'PSMOA: Policy Support for Data Replication'
   notes: 2025 IEEE 22nd Consumer Communications & Networking Conference (CCNC)
   link: /publication/
+  page: /publication/psmoa-policy-support-for-data-replication/
 - date: '2025'
   category: research
   type: preprint
   title: Securing Immersive 360 Video Streams through Attribute-Based Selective Encryption
   notes: ArXiV
   link: /publication/
+  page: /publication/securing-immersive-360-video-streams-through-attribute-based-selective/
 - date: '2025'
   category: research
   type: paper
   title: MDTP–An Adaptive Multi-Source Data Transfer Protocol
   notes: IEEE ICCCN
   link: /publication/
+  page: /publication/mdtpan-adaptive-multi-source-data-transfer-protocol/
 - date: '2025'
   category: research
   type: paper
   title: Lightweight DRM for Volumetric Point Clouds through Attribute-Based Selective Coordinate Encryption
   notes: Proceedings of the XRSecurity 2025 Workshop, Co-located with ACM MobiHoc 2025
   link: /publication/
+  page: /publication/lightweight-drm-for-volumetric-point-clouds-through-attribute-based/
 - date: '2024-12-30'
   category: research
   type: paper
   title: Looking for Errors TCP Misses
   notes: IEEE NOMS
   link: /publication/
+  page: /publication/looking-for-errors-tcp-misses/
+  news: /news/news-2025-noms/
 - date: '2024-12-01'
   category: research
   type: paper
   title: 'LIDC: A Location Independent Multi-Cluster Computing Framework for Data Intensive Science'
   notes: INDIS Workshop, Supercomputing 2024
   link: /publication/
+  page: /publication/lidc-a-location-independent-multi-cluster-computing-framework-for-data/
+  news: /news/news-2024-indis/
 - date: '2024-09'
   category: research
   type: grant
@@ -189,17 +235,20 @@
   title: A Named Data Networking Based Fast Open Storage System Plugin for XRootD
   notes: EPJ Web of Conferences
   link: /publication/
+  page: /publication/a-named-data-networking-based-fast-open-storage-system-plugin-for/
 - date: '2024'
   category: research
   type: paper
   title: 'Science DMZ Networks: How Different are They Really?'
   link: /publication/
+  page: /publication/science-dmz-networks-how-different-are-they-really/
 - date: '2024'
   category: research
   type: paper
   title: 'Hydra: A Scalable Decentralized P2P Storage Federation for Large Scientific Datasets'
   notes: 2024 International Conference on Computing, Networking and Communications (ICNC)
   link: /publication/
+  page: /publication/hydra-a-scalable-decentralized-p2p-storage-federation-for-large/
 - date: '2023-07-11'
   category: research
   type: media
@@ -264,30 +313,35 @@
   title: An Argument for NDN Bridges in Hierarchical In-Vehicle Networks
   notes: IEEE VNC
   link: /publication/
+  page: /publication/an-argument-for-ndn-bridges-in-hierarchical-in-vehicle-networks/
 - date: '2023'
   category: research
   type: paper
   title: Software-Defined Network-Based Proactive Routing Strategy in Smart Power Grids Using Graph Neural Network and Reinforcement Learning
   notes: e-Prime-Advances in Electrical Engineering, Electronics and Energy
   link: /publication/
+  page: /publication/software-defined-network-based-proactive-routing-strategy-in-smart/
 - date: '2023'
   category: research
   type: paper
   title: 'GNSGA: A Decentralized Data Replication Algorithm for Big Science Data'
   notes: 2023 IFIP Networking Conference (IFIP Networking)
   link: /publication/
+  page: /publication/gnsga-a-decentralized-data-replication-algorithm-for-big-science-data/
 - date: '2023'
   category: research
   type: paper
   title: Big Data, Transmission Errors, and the Internet
   notes: 2023 53rd Annual IEEE/IFIP International Conference on Dependable Systems and Networks-Supplemental Volume (DSN-S)
   link: /publication/
+  page: /publication/big-data-transmission-errors-and-the-internet/
 - date: '2023'
   category: research
   type: paper
   title: Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed
   notes: ACM Conference on Information-Centric Networking (ACM ICN ’23)
   link: /publication/
+  page: /publication/capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed/
 - date: '2023'
   category: research
   type: award
@@ -322,54 +376,63 @@
   title: Hydra – A Federated Data Repository over NDN
   notes: arXiv
   link: /publication/
+  page: /publication/hydra-a-federated-data-repository-over-ndn/
 - date: '2022'
   category: research
   type: paper
   title: Vehicle-to-Vehicle Charging Coordination over Information Centric Networking
   notes: 2022 IEEE 47th Conference on Local Computer Networks (LCN)
   link: /publication/
+  page: /publication/vehicle-to-vehicle-charging-coordination-over-information-centric/
 - date: '2022'
   category: research
   type: paper
   title: Securing Automotive Architectures with Named Data Networking
   notes: 2022 IEEE 25th International Conference on Intelligent Transportation Systems (ITSC)
   link: /publication/
+  page: /publication/securing-automotive-architectures-with-named-data-networking/
 - date: '2022'
   category: research
   type: paper
   title: 'N-DISE: NDN-Based Data Distribution for Large-Scale Data-Intensive Science'
   notes: Proceedings of the 9th ACM Conference on Information-Centric Networking
   link: /publication/
+  page: /publication/n-dise-ndn-based-data-distribution-for-large-scale-data-intensive/
 - date: '2022'
   category: research
   type: paper
   title: Graph Neural Network Based Prediction of Data Traffic in Cyber-Physical Smart Power Grids
   notes: IEEE SmartGridComm'22
   link: /publication/
+  page: /publication/graph-neural-network-based-prediction-of-data-traffic-in-cyber-physical/
 - date: '2022'
   category: research
   type: paper
   title: Software-Defined Routing Strategy Based on Reinforcement Learning in Smart Power Grid
   notes: SoutheastCon 2022
   link: /publication/
+  page: /publication/software-defined-routing-strategy-based-on-reinforcement-learning-in/
 - date: '2022'
   category: research
   type: paper
   title: 'A Hybrid NDN-IP Architecture for Live Video Streaming: From Host-Based to Content-Based Delivery to Improve QoE'
   notes: International Journal of Semantic Computing
   link: /publication/
+  page: /publication/a-hybrid-ndn-ip-architecture-for-live-video-streaming-from-host-based/
 - date: '2022'
   category: research
   type: paper
   title: 'WiP: AABAC-Automated Attribute Based Access Control for Genomics Data'
   notes: Proceedings of the 27th ACM on Symposium on Access Control Models and Technologies
   link: /publication/
+  page: /publication/wip-aabac-automated-attribute-based-access-control-for-genomics-data/
 - date: '2022'
   category: research
   type: paper
   title: An Information Centric Framework for Weather Sensing Data
   notes: 2022 IEEE International Conference on Communications Workshops (ICC Workshops)
   link: /publication/
+  page: /publication/an-information-centric-framework-for-weather-sensing-data/
 - date: '2022'
   category: research
   type: award
@@ -398,42 +461,49 @@
   title: 'Designing Hydra with Centralized versus Decentralized Control: A Comparative Study'
   notes: Proceedings of the Interdisciplinary Workshop on (de) Centralization in the Internet
   link: /publication/
+  page: /publication/designing-hydra-with-centralized-versus-decentralized-control-a/
 - date: '2021'
   category: research
   type: paper
   title: A Name-Based Secure Communications Architecture for Vehicular Networks
   notes: 2021 IEEE Vehicular Networking Conference (VNC)
   link: /publication/
+  page: /publication/a-name-based-secure-communications-architecture-for-vehicular-networks/
 - date: '2021'
   category: research
   type: paper
   title: 'A hybrid NDN-IP Architecture for Live Video Streaming: A QoE Analysis'
   notes: 2021 IEEE International Symposium on Multimedia (ISM)
   link: /publication/
+  page: /publication/a-hybrid-ndn-ip-architecture-for-live-video-streaming-a-qoe-analysis/
 - date: '2021'
   category: research
   type: paper
   title: In-Vehicle Networking with NDN
   notes: Proceedings of the 8th ACM Conference on Information-Centric Networking
   link: /publication/
+  page: /publication/in-vehicle-networking-with-ndn/
 - date: '2021'
   category: research
   type: paper
   title: 'Networking and Computing in Biomechanical Research: Challenges and Directions'
   notes: IEEE Communications Magazine
   link: /publication/
+  page: /publication/networking-and-computing-in-biomechanical-research-challenges-and/
 - date: '2021'
   category: research
   type: paper
   title: 'CLEDGE: A Hybrid Cloud-Edge Computing Framework over Information Centric Networking'
   notes: 2021 IEEE 46th Conference on Local Computer Networks (LCN)
   link: /publication/
+  page: /publication/cledge-a-hybrid-cloud-edge-computing-framework-over-information-centric/
 - date: '2021'
   category: research
   type: paper
   title: Named Data Networking for Genomics Data Management and Integrated Workflows
   notes: Frontiers in Big Data
   link: /publication/
+  page: /publication/named-data-networking-for-genomics-data-management-and-integrated/
 - date: '2021'
   category: research
   type: award
@@ -480,36 +550,42 @@
   title: Named Data Networking for Content Delivery Network Workflows
   notes: 2020 IEEE 9th International Conference on Cloud Networking (CloudNet)
   link: /publication/
+  page: /publication/named-data-networking-for-content-delivery-network-workflows/
 - date: '2020'
   category: research
   type: paper
   title: What's in a Name? Naming Big Science Data in Named Data Networking
   notes: Proceedings of the 7th ACM Conference on Information-Centric Networking
   link: /publication/
+  page: /publication/what-s-in-a-name-naming-big-science-data-in-named-data-networking/
 - date: '2020'
   category: research
   type: paper
   title: 'Dynamic Address Validation Array (DAVA): A Moving Target Defense Protocol for CAN Bus'
   notes: Proceedings of the 7th ACM Workshop on Moving Target Defense
   link: /publication/
+  page: /publication/dynamic-address-validation-array-dava-a-moving-target-defense-protocol/
 - date: '2020'
   category: research
   type: paper
   title: Discovering In-Network Caching Policies in NDN Networks from a Measurement Perspective
   notes: Proceedings of the 7th ACM Conference on Information-Centric Networking
   link: /publication/
+  page: /publication/discovering-in-network-caching-policies-in-ndn-networks-from-a/
 - date: '2020'
   category: research
   type: paper
   title: Next-Generation Networking and Edge Computing for Mixed Reality Real-Time Interactive Systems
   notes: 2020 IEEE International Conference on Communications Workshops (ICC Workshops)
   link: /publication/
+  page: /publication/next-generation-networking-and-edge-computing-for-mixed-reality-real/
 - date: '2020'
   category: research
   type: paper
   title: Named Data Networking based File Access for XRootD
   notes: EPJ Web Conf.
   link: /publication/
+  page: /publication/named-data-networking-based-file-access-for-xrootd/
 - date: '2019'
   category: research
   type: invited talk
@@ -618,18 +694,21 @@
   title: 'Bridging the ICN Deployment Gap with IPoC: An IP-over-ICN Protocol for 5G Networks'
   notes: Proceedings of the 2018 Workshop on Networking for Emerging Applications and Technologies
   link: /publication/
+  page: /publication/bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for/
 - date: '2018'
   category: research
   type: paper
   title: Named Data Networking Strategies for Improving Large Scientific Data Transfers
   notes: 2018 IEEE International Conference on Communications Workshops (ICC Workshops)
   link: /publication/
+  page: /publication/named-data-networking-strategies-for-improving-large-scientific-data/
 - date: '2018'
   category: research
   type: paper
   title: 'NDN Construction for Big Science: Lessons Learned from Establishing a Testbed'
   notes: IEEE Network
   link: /publication/
+  page: /publication/ndn-construction-for-big-science-lessons-learned-from-establishing-a/
 - date: '2018'
   category: research
   type: paper
@@ -642,6 +721,7 @@
   title: 'SCARI: A Strategic Caching and Reservation Protocol for ICN'
   notes: Proceedings of the Asian Internet Engineering Conference
   link: /publication/
+  page: /publication/scari-a-strategic-caching-and-reservation-protocol-for-icn/
 - date: '2017'
   category: research
   type: presentation
@@ -672,6 +752,7 @@
   title: 'Request Aggregation, Caching, and Forwarding Strategies for Improving Large Climate Data Distribution with NDN: A Case Study'
   notes: Proceedings of the 4th ACM Conference on Information-Centric Networking
   link: /publication/
+  page: /publication/request-aggregation-caching-and-forwarding-strategies-for-improving/
 - date: '2016'
   category: research
   type: presentation
@@ -722,12 +803,14 @@
   title: Managing Scientific Data with Named Data Networking
   notes: Proceedings of the Fifth International Workshop on Network-Aware Data Management
   link: /publication/
+  page: /publication/managing-scientific-data-with-named-data-networking/
 - date: '2015'
   category: research
   type: paper
   title: Named Data Networking in Climate Research and HEP Applications
   notes: 'Journal of Physics: Conference Series'
   link: /publication/
+  page: /publication/named-data-networking-in-climate-research-and-hep-applications/
 - date: '2015'
   category: research
   type: award
@@ -760,6 +843,7 @@
   title: Supporting climate research using named data networking
   notes: 2014 IEEE 20th International Workshop on Local Metropolitan Area Networks (LANMAN)
   link: /publication/
+  page: /publication/supporting-climate-research-using-named-data-networking/
 - date: '2014'
   category: research
   type: workshop
@@ -804,6 +888,7 @@
   title: Fast BGP Convergence Following Link/Router Failure
   notes: Distributed Computing and Networking
   link: /publication/
+  page: /publication/fast-bgp-convergence-following-link-router-failure/
 - date: '2009'
   category: research
   type: presentation
@@ -816,6 +901,7 @@
   title: NDN-based Data Distribution for Large-Scale Data-Intensive Science
   notes: IEEE
   link: /publication/
+  page: /publication/n-dise-ndn-based-data-distribution-for-large-scale-data-intensive/
 - date: '2025-08'
   category: teaching
   type: course
@@ -987,22 +1073,31 @@
   category: service
   type: PC
   title: Technical Program Committee Member, IEEE VNC 2027
+  page: /service/vnc-2027-tpc/
+  news: /news/news-2026-vnc-2027-tpc/
 - date: '2026-09-11'
   category: service
   type: PC
   title: Technical Program Committee Member, IEEE NetSoft 2027
+  page: /service/netsoft-2027-tpc/
+  news: /news/news-2026-netsoft-2027-tpc/
 - date: '2026-08-17'
   category: service
   type: PC
   title: Technical Program Committee Member, ICDCN 2027
+  page: /service/icdcn-2027-tpc/
+  news: /news/news-2026-ism-icdcn-pc/
 - date: '2026-08-17'
   category: service
   type: PC
   title: Program Committee Member, IEEE ISM 2026
+  page: /service/ism-2026-pc/
+  news: /news/news-2026-ism-icdcn-pc/
 - date: '2026-07-21'
   category: service
   type: review
   title: Peer Reviewer, IEEE/ACM Transactions on Networking
+  page: /service/ton-review-2026/
 - date: '2026'
   category: service
   type: chair
@@ -1015,7 +1110,7 @@
 - date: '2026'
   category: service
   type: PC
-  title: IEEE VNC, Montréal, Canada
+  title: 'TPC Member, IEEE VNC, Montréal, Canada'
 - date: '2025'
   category: service
   type: chair
@@ -1023,11 +1118,11 @@
 - date: '2025'
   category: service
   type: PC
-  title: IEEE ISM '25, Naples, Italy
+  title: 'TPC Member, IEEE ISM ''25, Naples, Italy'
 - date: '2025'
   category: service
   type: PC
-  title: IEEE INFOCOM, London, UK
+  title: 'TPC Member, IEEE INFOCOM, London, UK'
 - date: '2025'
   category: service
   type: university
@@ -1041,11 +1136,11 @@
 - date: '2024'
   category: service
   type: PC
-  title: IEEE ISM '24, Tokyo, Japan
+  title: 'TPC Member, IEEE ISM ''24, Tokyo, Japan'
 - date: '2024'
   category: service
   type: PC
-  title: 2nd Workshop on Metaverse-based Networking, Computing and Security (MetaNCS), IEEE ICC, Denver
+  title: 'TPC Member, 2nd Workshop on Metaverse-based Networking, Computing and Security (MetaNCS), IEEE ICC, Denver'
 - date: '2023'
   category: service
   type: chair
@@ -1057,19 +1152,19 @@
 - date: '2023'
   category: service
   type: PC
-  title: IEEE ISM, Laguna Hills, California
+  title: 'TPC Member, IEEE ISM, Laguna Hills, California'
 - date: '2023'
   category: service
   type: PC
-  title: ACM ICN, Reykjavik
+  title: 'TPC Member, ACM ICN, Reykjavik'
 - date: '2023'
   category: service
   type: PC
-  title: IEEE JCC, San Francisco
+  title: 'TPC Member, IEEE JCC, San Francisco'
 - date: '2023'
   category: service
   type: PC
-  title: IEEE ISM, Naples, Italy
+  title: 'TPC Member, IEEE ISM, Naples, Italy'
 - date: '2023'
   category: service
   type: university
@@ -1091,11 +1186,11 @@
 - date: '2022'
   category: service
   type: PC
-  title: HotICN
+  title: 'TPC Member, HotICN'
 - date: '2022'
   category: service
   type: PC
-  title: ACM ICN
+  title: 'TPC Member, ACM ICN'
 - date: '2022'
   category: service
   type: university
@@ -1105,11 +1200,6 @@
   category: service
   type: university
   title: CS Faculty Search Committee
-- date: '2021'
-  category: service
-  type: review panel
-  title: National Science Foundation Review Panels
-  end: '2026'
 - date: '2021'
   category: service
   type: chair
@@ -1139,7 +1229,7 @@
 - date: '2021'
   category: service
   type: PC
-  title: Demos and Posters track, ACM ICN
+  title: 'TPC Member, Demos and Posters track, ACM ICN'
 - date: '2021'
   category: service
   type: workshop
@@ -1168,7 +1258,7 @@
 - date: '2020'
   category: service
   type: PC
-  title: Workshop on Information-Centric Networking Solutions for Real-World Applications (ICN-SRA)
+  title: 'TPC Member, Workshop on Information-Centric Networking Solutions for Real-World Applications (ICN-SRA)'
 - date: '2020'
   category: service
   type: university
@@ -1186,15 +1276,15 @@
 - date: '2019'
   category: service
   type: PC
-  title: Third International Conference on Smart Technologies in Data Science and Communication (SMART-DSC)
+  title: 'TPC Member, Third International Conference on Smart Technologies in Data Science and Communication (SMART-DSC)'
 - date: '2019'
   category: service
   type: PC
-  title: 1st ACM CoNEXT Workshop on Emerging in-Network Computing Paradigms (ENCP)
+  title: 'TPC Member, 1st ACM CoNEXT Workshop on Emerging in-Network Computing Paradigms (ENCP)'
 - date: '2019'
   category: service
   type: PC
-  title: Demos and Posters track, ACM ICN
+  title: 'TPC Member, Demos and Posters track, ACM ICN'
 - date: '2018'
   category: service
   type: panel
@@ -1202,11 +1292,11 @@
 - date: '2017'
   category: service
   type: PC
-  title: '"NOM: Named-Oriented Mobility" workshop, INFOCOM'
+  title: 'TPC Member, "NOM: Named-Oriented Mobility" workshop, INFOCOM'
 - date: '2017'
   category: service
   type: PC
-  title: Demos and Posters track, ACM ICN
+  title: 'TPC Member, Demos and Posters track, ACM ICN'
 - date: '2017'
   category: service
   type: workshop
@@ -1235,3 +1325,312 @@
   category: service
   type: review
   title: Reviewer, Computer Networks (Elsevier)
+
+# Added from the CV repository (service.tex, reviews.tex, panels_workshops.tex, other_activities.tex)
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE/ACM Transactions on Networking'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, ACM ICN'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IFIP Networking'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, INFOCOM NOM Workshop'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE ICNP'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE INFOCOM'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, ACM SIGCOMM Computer Communication Review'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE ComSoc journals'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, Future Generation Computer Systems (Elsevier)'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE Transactions on Services Computing'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, Caching for Communication Systems and Networks'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE Transactions on Education'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, MDPI journals'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, IEEE Internet of Things Journal'
+- date: ''
+  category: service
+  type: review
+  title: 'Reviewer, Vehicular Communications (Elsevier)'
+- date: '2019'
+  category: service
+  type: workshop
+  role: participant
+  title: 'NSF NeTS-ECI Workshop on emerging challenges and research opportunities in networking, Alexandria, VA'
+- date: '2016'
+  category: service
+  type: workshop
+  role: participant
+  title: 'NSF Graduate Data Science Workshop, University of Washington, Seattle, WA'
+- date: '2015'
+  category: service
+  type: workshop
+  role: participant
+  title: 'NSF Graduate Data Science Workshop on Data Enabled Science and Engineering, University of Washington, Seattle, WA'
+- date: '2014'
+  category: service
+  type: workshop
+  role: participant
+  title: 'Operating Innovative Networks: next-generation campus infrastructure for data-intensive science, LBNL, Berkeley, CA'
+- date: '2009'
+  category: service
+  type: community
+  title: 'Steering Committee Member, Fedora Ambassadors, The Fedora Project'
+  end: '2011'
+- date: '2009'
+  category: service
+  type: community
+  title: 'Founder and contributor, Fedora Medical Special Interest Group'
+  end: '2012'
+- date: '2007'
+  category: service
+  type: community
+  title: 'Fedora Mirror Manager, WBUT, Kolkata, India'
+  end: '2009'
+- date: '2005'
+  category: service
+  type: community
+  title: 'Fedora Ambassador, mentor, and Fedora Freemedia leader, The Fedora Project'
+  end: '2010'
+- date: '2019-08'
+  category: 'research'
+  type: 'milestone'
+  title: 'PhD in Computer Science, Colorado State University'
+  notes: 'Dissertation: The Future of Networking is the Future of Large Data'
+  link: '/team/susmit/'
+- date: '2019-08'
+  category: 'research'
+  type: 'milestone'
+  title: 'Joined Tennessee Tech as Assistant Professor of Computer Science'
+  link: '/team/susmit/'
+- date: '2025-08'
+  category: 'research'
+  type: 'milestone'
+  title: 'Promoted to Associate Professor and named Graduate Director, Computer Science, Tennessee Tech'
+  link: '/team/susmit/'
+- date: '2021-08'
+  category: 'service'
+  type: 'grant'
+  title: 'NSF CyberCorps Scholarship for Service (Renewal) #2043324'
+  role: 'Senior Personnel'
+  notes: '$4,443,669, 2021–2026'
+  link: '/grants/'
+- date: '2022-06'
+  category: 'teaching'
+  type: 'grant'
+  title: 'Computer Science Hub Outreach for P-12/K-12 Students and Teachers (State of Tennessee via Battelle Education)'
+  role: 'Co-PI'
+  notes: '$50,000, 2022–2023'
+  link: '/grants/'
+- date: '2020-07'
+  category: 'teaching'
+  type: 'grant'
+  title: 'Networking Teaching Laboratory Improvement (Tennessee Tech)'
+  role: 'PI'
+  notes: '$5,000'
+  link: '/grants/'
+- date: '2021-08'
+  category: 'teaching'
+  type: 'grant'
+  title: 'Open Edge-Cloud Teaching Lab (OECTL) (Tennessee Tech)'
+  role: 'PI'
+  notes: '$79,750'
+  link: '/grants/'
+- date: '2020-07'
+  category: 'research'
+  type: 'grant'
+  title: 'Faculty Research Grant: Integrating Cloud Resources into Genomics Workflow using Next-generation Networking (Tennessee Tech)'
+  role: 'PI'
+  notes: '$10,000'
+  link: '/grants/'
+- date: '2020-08'
+  category: 'research'
+  type: 'grant'
+  title: 'Google Cloud Research Credits'
+  role: 'PI'
+  notes: '$5,000, 2020–2023'
+  link: '/grants/'
+- date: '2022'
+  category: 'research'
+  type: 'report'
+  title: 'Fast Named Data Networking Based Open Storage System Plugin for XRootD'
+  notes: 'Extended abstract, ACAT 2022'
+- date: '2020'
+  category: 'research'
+  type: 'report'
+  title: 'An SDN/NDN Integrated Big Data Ecosystem for Big Science'
+  notes: 'Whitepaper, Huge-data Workshop, Chicago'
+- date: '2020'
+  category: 'research'
+  type: 'report'
+  title: 'When Clouds Make Science Workflows Foggier'
+  notes: 'Whitepaper, FABRIC Community Visioning Workshop, Chicago'
+- date: '2026'
+  category: 'research'
+  type: 'paper'
+  title: 'Beyond Siloed Systems: Network State Embeddings for Autonomous Networking'
+  notes: '2026 35th International Conference on Computer Communications and Networks (ICCCN)'
+  page: '/publication/beyond-siloed-systems-network-state-embeddings-for-autonomous/'
+- date: '2026'
+  category: 'research'
+  type: 'report'
+  title: 'ABE-VVS: Attribute-Based Encrypted Volumetric Video Streaming'
+  notes: 'arXiv preprint arXiv:2601.08987'
+  page: '/publication/abe-vvs-attribute-based-encrypted-volumetric-video-streaming/'
+- date: '2025'
+  category: 'research'
+  type: 'paper'
+  title: 'Secure AI-Driven Super-Resolution for Real-Time Mixed Reality Applications'
+  notes: '2025 IEEE International Symposium on Multimedia (ISM)'
+  page: '/publication/secure-ai-driven-super-resolution-for-real-time-mixed-reality/'
+- date: '2025'
+  category: 'research'
+  type: 'paper'
+  title: 'Brewing Interest in Engineering and Computer Science: A Hands-On Coffee Roasting and Brewing Lab for High School Outreach'
+  notes: '2025 ASEE Annual Conference & Exposition'
+  page: '/publication/brewing-interest-in-engineering-and-computer-science-a-hands-on-coffee/'
+- date: '2023'
+  category: 'research'
+  type: 'thesis'
+  title: 'NDN Bridges in Hierarchical In-Vehicle Networks'
+  notes: 'MS Thesis, Tennessee Technological University'
+  page: '/publication/ndn-bridges-in-hierarchical-in-vehicle-networks/'
+- date: '2023'
+  category: 'research'
+  type: 'thesis'
+  title: 'A Federated Data Repository Using Named Data Networking'
+  notes: 'MS Thesis, Tennessee Technological University'
+  page: '/publication/a-federated-data-repository-using-named-data-networking/'
+- date: '2023'
+  category: 'research'
+  type: 'thesis'
+  title: 'A Framework for Location Independent Data and Compute for Data Intensive Science'
+  notes: 'MS Thesis, Tennessee Technological University'
+  page: '/publication/a-framework-for-location-independent-data-and-compute-for-data/'
+- date: '2022'
+  category: 'research'
+  type: 'paper'
+  title: 'Case Study of Attribute Based Access Control for Genomics Data Using Named Data Networking'
+  notes: '2022 IEEE 19th Annual Consumer Communications & Networking Conference (CCNC)'
+  page: '/publication/case-study-of-attribute-based-access-control-for-genomics-data-using/'
+- date: '2022'
+  category: 'research'
+  type: 'paper'
+  title: 'Demo: In-Vehicle Communication Using Named Data Networking'
+  notes: 'Fourth International Workshop on Automotive and Autonomous Vehicle Security (AutoSec), co-located with NDSS 2022'
+  page: '/publication/demo-in-vehicle-communication-using-named-data-networking/'
+- date: '2022'
+  category: 'research'
+  type: 'report'
+  title: 'NDN-TR70: Utilizing NDN-DPDK for Kubernetes Genomics Data Lake'
+  notes: 'NDN Technical Report NDN-0070, arXiv:2210.10251'
+  page: '/publication/ndn-tr70-utilizing-ndn-dpdk-for-kubernetes-genomics-data-lake/'
+- date: '2021'
+  category: 'research'
+  type: 'report'
+  title: 'NDN-TR68: Utilizing NDN for Domain Science Applications, a Genomics Example'
+  notes: 'NDN Technical Report NDN-0068'
+  page: '/publication/ndn-tr68-utilizing-ndn-for-domain-science-applications-a-genomics/'
+- date: '2021'
+  category: 'research'
+  type: 'thesis'
+  title: 'Design of an NDN-Based Data Distribution Infrastructure for Genomics Data Secured With a Novel Ledger Access System Founded on Attribute-Based Encryption'
+  notes: 'MS Thesis, Tennessee Technological University'
+  page: '/publication/design-of-an-ndn-based-data-distribution-infrastructure-for-genomics/'
+- date: '2021'
+  category: 'research'
+  type: 'thesis'
+  title: 'An Efficient Vehicle-to-Vehicle Charging Coordination Protocol Using Named Data Networking'
+  notes: 'MS Thesis, Tennessee Technological University'
+  page: '/publication/an-efficient-vehicle-to-vehicle-charging-coordination-protocol-using/'
+- date: '2019'
+  category: 'research'
+  type: 'paper'
+  title: 'SANDIE: SDN-Assisted NDN for Data Intensive Experiments'
+  notes: 'SC19 Network Research Exhibition (demo)'
+  page: '/publication/sandie-sdn-assisted-ndn-for-data-intensive-experiments/'
+- date: '2021'
+  category: 'service'
+  type: 'review panel'
+  title: 'National Science Foundation Review Panels'
+- date: '2022'
+  category: 'service'
+  type: 'review panel'
+  title: 'National Science Foundation Review Panels'
+- date: '2023'
+  category: 'service'
+  type: 'review panel'
+  title: 'National Science Foundation Review Panels'
+- date: '2024'
+  category: 'service'
+  type: 'review panel'
+  title: 'National Science Foundation Review Panels'
+- date: '2025'
+  category: 'service'
+  type: 'review panel'
+  title: 'National Science Foundation Review Panels'
+- date: '2026'
+  category: 'service'
+  type: 'review panel'
+  title: 'National Science Foundation Review Panels'
+- date: '2021'
+  category: 'teaching'
+  type: 'graduation'
+  title: 'MS graduates: Alex Marti, Richard G. Brown, Robert Thompson, David Reddick'
+  link: '/team/'
+- date: '2023'
+  category: 'teaching'
+  type: 'graduation'
+  title: 'MS graduates: Justin Presley, Zachariah Threet, Sankalpa Timilsina, Tymothy Brandel, Paul Oscai'
+  link: '/team/'
+- date: '2024'
+  category: 'teaching'
+  type: 'graduation'
+  title: 'MS graduate: Jacob Latham'
+  link: '/team/'
+- date: '2025'
+  category: 'teaching'
+  type: 'graduation'
+  title: 'MS graduate: Jestus Lazer'
+  link: '/team/'
+- date: '2025'
+  category: 'teaching'
+  type: 'graduation'
+  title: 'PhD graduate: Xi Wang'
+  notes: 'Decentralized data replication for big science (GNSGA, PSMOA)'
+  link: '/team/xi-wang/'

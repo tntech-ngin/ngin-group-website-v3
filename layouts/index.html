@@ -71,16 +71,7 @@
       <a href="{{ "/news/" | relURL }}" class="see-all">See all →</a>
     </div>
     <div class="news-line-list">
-      {{ $news := where .Site.RegularPages "Section" "news" }}
-      {{ $talks := where .Site.RegularPages "Section" "talks" }}
-      {{ range first 15 ($news | union $talks).ByDate.Reverse }}
-      <a href="{{ .RelPermalink }}" class="news-line">
-        {{ if .Params.tag }}<span class="tag tag-{{ .Params.tag }}">{{ .Params.tag | humanize }}</span>{{ end }}
-        <span class="news-line-title">{{ .Title }}</span>
-        <span class="news-line-date">{{ .Date.Format "Jan 2006" }}</span>
-        <span class="news-line-more">Read more →</span>
-      </a>
-      {{ end }}
+      {{ range first 15 (partial "news-items.html" .) }}{{ partial "news-line.html" . }}{{ end }}
     </div>
   </div>
 </section>
@@ -99,10 +90,7 @@
     </div>
     <div class="news-grid">
       {{ range first 3 $featured }}
-      {{ $href := .RelPermalink }}
-      {{ $external := false }}
-      {{ with .Params.external_link }}{{ $href = . }}{{ $external = true }}{{ end }}
-      <a href="{{ $href }}" class="news-card"{{ if $external }} target="_blank" rel="noopener"{{ end }}>
+      <a href="{{ .RelPermalink }}" class="news-card">
         <img src="https://picsum.photos/seed/{{ .File.ContentBaseName }}/800/500" alt="{{ .Title }}" class="news-card-img">
         <div class="news-card-body">
           {{ with .Params.funder }}<span class="tag tag-publication">{{ . }}</span>{{ end }}
@@ -158,10 +146,10 @@
     <h2 class="partners-title">Funding agencies &amp; collaborators</h2>
     <p class="partners-sub">NGIN Lab's research is supported by federal and state funding and carried out in collaboration with partner institutions across the country.</p>
 
-    {{ if .Site.Data.partners.funders }}
+    {{ if hugo.Data.partners.funders }}
     <div class="partners-group-label">Funding Agencies</div>
     <div class="partners-row">
-      {{ range .Site.Data.partners.funders }}
+      {{ range hugo.Data.partners.funders }}
       {{ if .url }}
       <a href="{{ .url }}" class="partner-card" target="_blank" rel="noopener">
         {{ if .logo }}<img src="{{ (printf "images/partners/%s" .logo) | relURL }}" alt="{{ .name }}">{{ else }}<span class="partner-placeholder">{{ .abbr }}</span>{{ end }}
@@ -177,10 +165,10 @@
     </div>
     {{ end }}
 
-    {{ if .Site.Data.partners.collaborators }}
+    {{ if hugo.Data.partners.collaborators }}
     <div class="partners-group-label">Collaborators</div>
     <div class="partners-row">
-      {{ range .Site.Data.partners.collaborators }}
+      {{ range hugo.Data.partners.collaborators }}
       {{ if .url }}
       <a href="{{ .url }}" class="partner-card" target="_blank" rel="noopener">
         {{ if .logo }}<img src="{{ (printf "images/partners/%s" .logo) | relURL }}" alt="{{ .name }}">{{ else }}<span class="partner-placeholder">{{ .abbr }}</span>{{ end }}

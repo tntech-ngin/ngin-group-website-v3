@@ -23,8 +23,9 @@ funders:
     logo: "cisco-logo.svg"
     url: "https://www.cisco.com"
 
-  - name: "QUBIT"
-    abbr: "QUBIT"
+  - name: "Tennessee Department of Economic and Community Development (QUBIT)"
+    abbr: "TNECD QUBIT"
+    url: "https://tnecd.com"
 
   - name: "Tennessee Board of Regents"
     abbr: "TBR"
@@ -35,6 +36,11 @@ funders:
     abbr: "Battelle"
     logo: "battelle-logo.png"
     url: "https://education.battelle.org"
+
+  - name: "Launch Tennessee"
+    abbr: "LaunchTN"
+    logo: "launchtn-logo.png"
+    url: "https://launchtn.org"
 
 collaborators:
   - name: "Tennessee Technological University"

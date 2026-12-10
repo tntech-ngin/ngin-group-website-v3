@@ -14,6 +14,8 @@ thesis_title: "An Efficient Vehicle-to-Everything Charging Coordination Protocol
 thesis_url: ""
 now_at: "The US Navy"
 expertise: []
+previous:
+  - {category: "undergraduate", years: "2019"}
 ---
 
 Former Master's student in the NGIN Lab.

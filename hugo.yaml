@@ -2,6 +2,8 @@ baseURL: "https://tntech-ngin.net"
 title: "NGIN Lab"
 defaultContentLanguage: "en"
 paginate: 10
+taxonomies:
+  tag: "tags"
 buildFuture: true
 
 params:
@@ -17,6 +19,8 @@ params:
       url: "/grants/"
     - name: "Software"
       url: "/software/"
+    - name: "Datasets"
+      url: "/datasets/"
     - name: "Publications"
       url: "/publication/"
     - name: "Honors"

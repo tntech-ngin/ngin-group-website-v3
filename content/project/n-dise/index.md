@@ -17,6 +17,11 @@ collaborators:
   - "Northeastern University"
   - "Caltech"
   - "UCLA"
+papers:
+  - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
+  - a-named-data-networking-based-fast-open-storage-system-plugin-for
+  - named-data-networking-based-file-access-for-xrootd
+  - sandie-sdn-assisted-ndn-for-data-intensive-experiments
 ---
 
 The Large Hadron Collider (LHC) at CERN generates petabytes of collision data annually that must be distributed to hundreds of physics institutes worldwide for analysis. Current TCP/IP-based systems require complex software-defined networking overlays and dedicated infrastructure to manage this scale.

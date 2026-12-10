@@ -14,6 +14,8 @@ thesis_title: ""
 thesis_url: ""
 now_at: "Sandia National Laboratories"
 expertise: []
+previous:
+  - {category: "undergraduate", years: "2019–2020"}
 ---
 
 Former Master's student in the NGIN Lab. Previously an undergraduate researcher in the lab (2019–2020).

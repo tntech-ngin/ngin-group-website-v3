@@ -7,6 +7,8 @@ summary: "3rd FABRIC Community Workshop, 2021"
 coauthors:
   - "Alex Feltus"
   - "Alex Afanasyev"
+projects:
+  - "hydra"
 ---
 
 Invited talk with Alex Feltus and Alex Afanasyev at the 3rd FABRIC Community Workshop, 2021.

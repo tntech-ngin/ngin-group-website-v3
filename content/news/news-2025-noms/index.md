@@ -3,6 +3,8 @@ title: "Paper Accepted at IEEE NOMS 2025"
 date: 2024-12-30
 tag: "publication"
 summary: "Looking for Errors TCP Misses — quantifying the real-world risk of undetected transmission errors."
+projects:
+  - "hipft"
 ---
 
 Our paper **"Looking for Errors TCP Misses"** has been accepted at IEEE NOMS 2025.

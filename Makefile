@@ -1,7 +1,7 @@
 VENV := scripts/.venv
 PYTHON := $(VENV)/bin/python
 
-.PHONY: venv publications serve build deploy
+.PHONY: venv publications cv serve build deploy
 
 venv:
 	@test -d $(VENV) || python3 -m venv $(VENV)
@@ -9,6 +9,12 @@ venv:
 
 publications: venv
 	@$(PYTHON) scripts/build_publications.py
+
+# Writes cv/susmit_cv.pdf. Needs a local TeX installation; the live PDF is built by GitHub Actions.
+cv: publications
+	@$(PYTHON) scripts/build_cv.py
+	cd cv && pdflatex -interaction=nonstopmode -halt-on-error susmit_cv && bibtex susmit_cv \
+		&& pdflatex -interaction=nonstopmode -halt-on-error susmit_cv && pdflatex -interaction=nonstopmode -halt-on-error susmit_cv
 
 serve: publications
 	hugo server -D

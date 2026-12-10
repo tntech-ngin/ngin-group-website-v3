@@ -1,7 +1,4 @@
-{{ $href := .RelPermalink }}
-{{ $external := false }}
-{{ with .Params.external_link }}{{ $href = . }}{{ $external = true }}{{ end }}
-<a href="{{ $href }}" class="project-card"{{ if $external }} target="_blank" rel="noopener"{{ end }}>
+<a href="{{ .RelPermalink }}" class="project-card">
   <div class="project-card-img">
     <img src="https://picsum.photos/seed/{{ .File.ContentBaseName }}/900/450" alt="{{ .Title }}">
   </div>
@@ -28,6 +25,6 @@
       </div>
       {{ end }}
     </div>
-    <span class="project-card-link">{{ if $external }}Visit project site →{{ else }}Read more →{{ end }}</span>
+    <span class="project-card-link">Read more →</span>
   </div>
 </a>

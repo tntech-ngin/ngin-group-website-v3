@@ -1,13 +1,22 @@
 # External funding. Rendered at /grants/ (layout: grants).
+# cv_dates (optional): dates with months, shown on the CV instead of years. kind: teaching groups it as a teaching/service grant on the CV.
 # status: active | completed | other (internal grants, gifts, credits, senior personnel). amount is the total award; share is the TNTech portion when different.
 
 - status: active
   title: "Tennessee Open Quantum Innovation Testbed (TOQIT): An Open-Access Photonic Quantum Ecosystem for Networking, Computing, and Sensing"
-  funder: "QUBIT"
+  funder: "TNECD QUBIT"
   role: "Co-PI"
-  amount: "up to $5,700,000"
+  amount: "$5,700,000"
   years: "2027–2029"
   project: /project/toqit/
+
+- status: active
+  title: "Agentic-SecureStream3D: Bandwidth-Efficient, Low-Latency, Secure Streaming of 3D Point Cloud Content using AI Agents"
+  funder: "Launch Tennessee Proof-of-Concept (POC)"
+  role: "PI"
+  amount: "$15,000"
+  years: "2026–"
+  project: /project/securestream3d/
 
 - status: active
   title: "Acquisition of a Multi-Accelerator Architecture for Advanced Scalable Computing Research"
@@ -37,6 +46,7 @@
   years: "2024–2026"
   project: /project/tren/
   award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2430341"
+  cv_dates: "Sept. 2024 – Aug. 2026"
 
 - status: completed
   title: "Prototyping a Secure Distributed Storage Infrastructure for Accelerating Big Science (Hydra)"
@@ -55,6 +65,7 @@
   amount: "$34,954"
   years: "2024–2025"
   project: /project/turbidity-sensor/
+  cv_dates: "Sept. 2024 – Aug. 2025"
 
 - status: completed
   title: "Open Educational Resources for Computer Networks (CSC 4200/5200)"
@@ -63,6 +74,8 @@
   amount: "$17,381"
   years: "2024"
   project: /news/news-2024-oer-grant/
+  cv_dates: "June 2024 – June 2025"
+  kind: teaching
 
 - status: completed
   title: "N-DISE: NDN for Data Intensive Science Experiments"
@@ -74,6 +87,7 @@
   years: "2020–2025"
   project: /project/n-dise/
   award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2019012"
+  cv_dates: "September 2020 – August 2025"
 
 - status: completed
   title: "Error Free File Transfer for Big Science (hipFT)"
@@ -85,6 +99,7 @@
   years: "2020–2025"
   project: /project/hipft/
   award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2019163"
+  cv_dates: "August 2020 – July 2025"
 
 - status: completed
   title: "Creation of a Science DMZ and 10Gbps Connection to Internet2 for Tennessee Tech University"
@@ -95,6 +110,7 @@
   years: "2020–2024"
   project: /project/science-dmz/
   award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2018373"
+  cv_dates: "July 2020 – June 2024"
 
 - status: completed
   title: "Low-Latency for Augmented Reality Interactive Systems (LLARIS)"
@@ -106,6 +122,7 @@
   years: "2020–2022"
   project: /project/llris/
   award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2016714"
+  cv_dates: "October 2020 – March 2022"
 
 - status: completed
   title: "Computer Science Hub Outreach for P-12/K-12 Students and Teachers"
@@ -113,6 +130,7 @@
   role: "Co-PI"
   amount: "$50,000"
   years: "2022–2023"
+  cv_dates: "June 2022 – June 2023"
 
 - status: other
   title: "CyberCorps Scholarship for Service (Renewal): An Enhanced and Integrated Scholar Experience in Cybersecurity"
@@ -122,6 +140,8 @@
   amount: "$4,443,669"
   years: "2021–2026"
   award_url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2043324"
+  cv_dates: "August 2021 – July 2026"
+  kind: teaching
 
 - status: other
   title: "Open Edge-Cloud Teaching Lab (OECTL)"
@@ -129,6 +149,7 @@
   role: "PI"
   amount: "$79,750"
   years: "2021"
+  cv_dates: "August 2021"
 
 - status: other
   title: "Integrating Cloud Resources into Genomics Workflow using Next-generation Networking (Faculty Research Grant)"
@@ -136,6 +157,7 @@
   role: "PI"
   amount: "$10,000"
   years: "2020–2021"
+  cv_dates: "July 2020 – June 2021"
 
 - status: other
   title: "Networking Teaching Laboratory Improvement"
@@ -143,6 +165,7 @@
   role: "PI"
   amount: "$5,000"
   years: "2020"
+  cv_dates: "July 2020"
 
 - status: other
   title: "x86 node for hICN testbed (equipment gift)"
@@ -155,6 +178,7 @@
   role: "PI"
   amount: "$5,000"
   years: "2020–2023"
+  cv_dates: "August 2020 – July 2023"
 
 - status: other
   title: "Google Cloud Platform Education Grant (cloud credits for teaching)"

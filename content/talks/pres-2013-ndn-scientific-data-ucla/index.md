@@ -6,6 +6,8 @@ venue: "UCLA, CA"
 summary: "UCLA, CA, 2013"
 coauthors:
   - "Steve DiBenedetto"
+projects:
+  - "ndn"
 ---
 
 Presented with Steve DiBenedetto, UCLA, CA, 2013.

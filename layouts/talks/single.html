@@ -1,0 +1,47 @@
+{{ define "main" }}
+<article class="page-wrap">
+  <div class="page-inner">
+    <header class="page-header">
+      <div class="eyebrow"><a href="{{ "/talks/" | relURL }}">Talks</a></div>
+      <h1>{{ .Title }}</h1>
+      <p class="page-date">{{ if eq .Params.tag "invited-talk" }}Invited talk{{ else }}Presentation{{ end }}{{ with .Params.venue }} · {{ . }}{{ end }} · {{ .Date.Format "2006" }}</p>
+    </header>
+    <div class="page-content">
+      {{ .Content }}
+    </div>
+
+    {{ with .Params.paper }}{{ with site.GetPage (printf "/publication/%s" .) }}
+    <div class="page-related">
+      <div class="page-related-label">Paper</div>
+      <ul class="page-related-list"><li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li></ul>
+      {{ with .Params.paper.abstract }}<p class="page-related-meta">{{ truncate 320 . }}</p>{{ end }}
+    </div>
+    {{ else }}{{ errorf "unknown paper %q in %s" . $.File.Path }}{{ end }}{{ end }}
+
+    {{ with .Params.projects }}
+    <div class="page-related">
+      <div class="page-related-label">Related project{{ if gt (len .) 1 }}s{{ end }} and papers</div>
+      <ul class="page-related-list">
+        {{ $shown := slice $.Params.paper }}
+        {{ range . }}{{ with site.GetPage (printf "/project/%s" .) }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="page-related-meta">Project</span></li>
+        {{ end }}{{ end }}
+        {{ range . }}{{ with site.GetPage (printf "/project/%s" .) }}
+          {{ range first 3 (.Params.papers | default slice) }}
+            {{ if not (in $shown .) }}{{ $shown = $shown | append . }}
+              {{ with site.GetPage (printf "/publication/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="page-related-meta">{{ .Params.paper.year }}</span></li>{{ end }}
+            {{ end }}
+          {{ end }}
+        {{ end }}{{ end }}
+      </ul>
+    </div>
+    {{ end }}
+
+    <div class="page-pager">
+      {{ with .NextInSection }}<a href="{{ .RelPermalink }}" class="page-pager-prev">← {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+      <a href="{{ "/talks/" | relURL }}" class="page-pager-up">All talks</a>
+      {{ with .PrevInSection }}<a href="{{ .RelPermalink }}" class="page-pager-next">{{ .Title }} →</a>{{ else }}<span></span>{{ end }}
+    </div>
+  </div>
+</article>
+{{ end }}

@@ -1,19 +1,20 @@
 ---
-title: "Tennessee Tech Selected for a $5.7M QUBIT Grant to Build the Tennessee Open Quantum Innovation Testbed"
-date: 2026-12-01
-draft: true  # EMBARGOED: remove this line and set the date once the announcement is public
+title: "Tennessee Tech Awarded $5.7M QUBIT Grant to Build the Tennessee Open Quantum Innovation Testbed"
+seo_title: "Tennessee Tech awarded $5.7M QUBIT quantum grant for TOQIT"
+description: "Tennessee Tech received $5.7M from Tennessee's QUBIT program to build TOQIT, an open photonic quantum testbed for networking, computing, and sensing."
+date: 2026-12-09
 tag: "grant"
 projects:
   - "toqit"
-summary: "Tennessee Tech has been selected for a QUBIT grant of up to $5.7 million to build TOQIT, an open-access photonic quantum testbed for networking, computing, and sensing."
+summary: "Tennessee Tech received $5.7 million from the state's QUBIT program to build TOQIT, an open-access photonic quantum testbed for networking, computing, and sensing."
 ---
 
-Tennessee Technological University has been selected for a **QUBIT grant of up to $5.7 million** to support the **Tennessee Open Quantum Innovation Testbed (TOQIT)**. The award is contingent on agreement on the final project scope and budget and execution of a grant contract.
+The Tennessee Department of Economic and Community Development (TNECD) has [awarded $43 million to four institutions](https://tnecd.com/news/tennessee-awards-43-million-to-strengthen-its-role-as-a-national-quantum-hub/) through its QUBIT (Quantum Utilization, Buildout, Infrastructure and Technology) program. Tennessee Tech received **$5.7 million** to build the **Tennessee Open Quantum Innovation Testbed (TOQIT)** in Cookeville.
 
-Dr. Susmit Shannigrahi is a co-Principal Investigator on the project, with PI Muhammad Ismail and a Tennessee Tech team including Anthony Skjellum, Mohamed Shaban, Nezih Pala, and Matthew Billings. David Hyde (Vanderbilt University) and Haocun Yu (University of Tennessee Knoxville) are also on the team. Partners include the University of Tennessee Knoxville, Vanderbilt University, Qunnect, ORCA Computing, and Single Quantum.
+TOQIT is an open-access photonic quantum facility that combines a regional quantum network, distributed and hybrid classical-quantum computing, and quantum sensing. Researchers, industry, startups, and educators across Tennessee will be able to use it remotely. It builds on Tennessee Tech's NIST-funded Cookeville–Crossville quantum network and the NSF-funded [multi-accelerator HPC cluster](/project/mri-multi-accelerator/).
 
-TOQIT will be an open-access photonic quantum facility at Tennessee Tech that combines a regional quantum network, hybrid classical-quantum computing, and quantum sensing, with remote access for researchers, industry, startups, and educators across the state. It builds on Tennessee Tech's NIST-funded Cookeville-Crossville quantum network and the NSF-funded [multi-accelerator HPC cluster](/project/mri-multi-accelerator/).
+Muhammad Ismail leads the project, and Dr. Susmit Shannigrahi is a Co-PI. The Tennessee Tech team also includes Anthony Skjellum, Mohamed Shaban, Nezih Pala, and Matthew Billings, with David Hyde (Vanderbilt University) and Haocun Yu (University of Tennessee Knoxville). Partners include the University of Tennessee Knoxville, Vanderbilt University, Qunnect, ORCA Computing, and Single Quantum.
 
 NGIN Lab will lead fiber engineering and deployment coordination for the regional quantum network.
 
-More details are on the [TOQIT project page](/project/toqit/).
+The full abstract is on the [TOQIT project page](/project/toqit/).

@@ -9,6 +9,8 @@ coauthors:
   - "Steve DiBenedetto"
   - "Catherine Olschanowsky"
   - "Christos Papadopoulos"
+projects:
+  - "ndn"
 ---
 
 Presented with Chengyu Fan, Steve DiBenedetto, Catherine Olschanowsky, and Christos Papadopoulos, Denver, CO, 2015.
