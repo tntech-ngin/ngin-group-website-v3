@@ -33,7 +33,7 @@ The testbed starts from equipment and grants Tennessee Tech already has: a two-n
 
 The intended users are startups and companies that need to validate a product, researchers preparing larger federal proposals, and students at universities and community colleges who need hands-on time with quantum hardware. Partners include the University of Tennessee Knoxville, Vanderbilt University, Qunnect, ORCA Computing, and Single Quantum, with support from several other universities and national laboratories.
 
-NGIN Lab will lead the network build-out and integration for the regional quantum network. This draws on the lab's work planning statewide fiber routes and building the [Tennessee Research and Education Network (TREN)](/project/tren/).
+NGIN Lab leads the fiber engineering and deployment for the regional quantum network. This draws on the lab's work planning statewide fiber routes and building the [Tennessee Research and Education Network (TREN)](/project/tren/).
 
 ## Team
 
