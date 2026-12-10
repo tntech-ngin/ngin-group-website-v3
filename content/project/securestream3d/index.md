@@ -15,6 +15,8 @@ papers:
   - learning-based-reconstruction-attacks-on-coordinate-obfuscated-point
   - lightweight-drm-for-volumetric-point-clouds-through-attribute-based
   - abe-vvs-attribute-based-encrypted-volumetric-video-streaming
+cover: "cover.png"
+cover_fit: "contain"
 ---
 
 3D point clouds are used for immersive AR/VR content. They are large, so they are hard to stream with low delay, and encrypting all of the data adds more cost.

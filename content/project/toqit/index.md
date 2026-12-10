@@ -12,6 +12,10 @@ summary: "An open-access photonic quantum testbed at Tennessee Tech that brings 
 status: "active"
 funder: "TNECD QUBIT"
 amount: "$5,700,000"
+cover: "cover.jpg"
+cover_fit: "cover"
+cover_credit: "NASA/JPL-Caltech, public domain, via Wikimedia Commons"
+cover_credit_url: "https://commons.wikimedia.org/wiki/File:DSOC%27s_Superconducting_Nanowire_Single_Photon_Detector_PIA26141.jpg"
 ---
 
 The Tennessee Open Quantum Innovation Testbed (TOQIT) is an open-access photonic quantum facility at Tennessee Tech in Cookeville. It brings quantum networking, distributed quantum computing, hybrid classical-quantum computing, and quantum sensing together in one shared environment. Researchers, companies, startups, government agencies, national laboratories, and schools across Tennessee can use it through cloud access, wherever they are located.

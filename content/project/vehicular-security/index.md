@@ -18,6 +18,10 @@ papers:
   - dynamic-address-validation-array-dava-a-moving-target-defense-protocol
   - in-vehicle-networking-with-ndn
   - demo-in-vehicle-communication-using-named-data-networking
+cover: "cover.jpg"
+cover_fit: "cover"
+cover_credit: "US Department of Transportation, public domain, via Wikimedia Commons"
+cover_credit_url: "https://commons.wikimedia.org/wiki/File:ITS_image_V2V_communication_on_freeways_will_help_to_prevent_crashes.jpg"
 ---
 
 Modern vehicles are increasingly connected — to each other, to roadside infrastructure, and to the cloud — while running hundreds of electronic control units (ECUs) communicating over the Controller Area Network (CAN bus). This creates a large and largely unprotected attack surface: CAN bus has no built-in authentication or encryption, and a compromised ECU can issue commands to brakes, steering, and engine systems.

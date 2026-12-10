@@ -6,6 +6,12 @@
       <h1>{{ .Title }}</h1>
       {{ if .Date }}<p class="page-date">{{ .Date.Format "January 2, 2006" }}</p>{{ end }}
     </header>
+    {{ if and (eq .Section "project") .Params.cover (not .Params.cover_hide_on_page) }}
+    <figure class="project-cover{{ if eq .Params.cover_fit "contain" }} project-cover--contain{{ end }}">
+      <img src="{{ .RelPermalink }}{{ .Params.cover }}" alt="{{ .Title }}">
+      {{ with .Params.cover_credit }}<figcaption>Image: {{ if $.Params.cover_credit_url }}<a href="{{ $.Params.cover_credit_url }}" target="_blank" rel="noopener">{{ . }}</a>{{ else }}{{ . }}{{ end }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
     <div class="page-content">
       {{ .Content }}
     </div>

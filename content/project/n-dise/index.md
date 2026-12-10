@@ -22,6 +22,10 @@ papers:
   - a-named-data-networking-based-fast-open-storage-system-plugin-for
   - named-data-networking-based-file-access-for-xrootd
   - sandie-sdn-assisted-ndn-for-data-intensive-experiments
+cover: "cover.jpg"
+cover_fit: "cover"
+cover_credit: "Simon Waldherr, CC BY-SA 4.0, via Wikimedia Commons"
+cover_credit_url: "https://commons.wikimedia.org/wiki/File:CERN_LHC_CMS_02.jpg"
 ---
 
 The Large Hadron Collider (LHC) at CERN generates petabytes of collision data annually that must be distributed to hundreds of physics institutes worldwide for analysis. Current TCP/IP-based systems require complex software-defined networking overlays and dedicated infrastructure to manage this scale.

@@ -11,6 +11,11 @@ summary: "A six-node cluster combining APUs, DPUs, and FPGAs to study how hetero
 status: "active"
 funder: "NSF MRI #2511818"
 amount: "$900,000"
+cover: "cover.jpg"
+cover_fit: "cover"
+cover_position: "center 40%"
+cover_credit: "Abigor, CC BY-SA 3.0, via Wikimedia Commons"
+cover_credit_url: "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg"
 ---
 
 This project acquires an advanced computing instrument at Tennessee Tech that brings together three complementary classes of accelerator technology, Accelerated Processing Units (APUs), Data Processing Units (DPUs), and Field-Programmable Gate Arrays (FPGAs), in a single, fully networked six-node cluster.

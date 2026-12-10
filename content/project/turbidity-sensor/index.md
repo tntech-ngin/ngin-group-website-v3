@@ -12,6 +12,10 @@ amount: "$34,954"
 collaborators: []
 papers:
   - aquacam-an-ml-enhanced-low-cost-deploy-anywhere-water-level-detection
+cover: "cover.jpg"
+cover_fit: "cover"
+cover_credit: "US EPA, public domain, via Wikimedia Commons"
+cover_credit_url: "https://commons.wikimedia.org/wiki/File:Murky_water,_checking_turbidity._(4606483974).jpg"
 ---
 
 Water quality monitoring — including turbidity, a key indicator of sediment and pollutant load — typically requires expensive, purpose-built instrumentation that limits deployment density, especially in under-resourced watersheds.

@@ -14,6 +14,8 @@ amount: "$200,000"
 featured: true
 collaborators:
   - "Partner institutions across Tennessee"
+cover: "cover.svg"
+cover_fit: "contain"
 ---
 
 Tennessee lacks a statewide research and education network (REN) connecting its universities to each other and to national backbones such as Internet2. Researchers at Tennessee Tech, UTK, MTSU, and other institutions rely on commodity Internet paths for data-intensive scientific collaboration, creating bottlenecks for genomics, climate modeling, and other big-data disciplines.

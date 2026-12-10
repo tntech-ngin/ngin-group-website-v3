@@ -12,6 +12,9 @@ status: "active"
 funder: "EPA #982000"
 amount: "$993,953"
 collaborators: []
+cover: "cover.jpg"
+cover_fit: "contain"
+cover_hide_on_page: true
 ---
 
 Floodplain hydrology is a major driver of nutrient cycling in agricultural watersheds. How long flood water stays on a floodplain strongly affects how much nitrogen and phosphorus it retains, through denitrification, biotic uptake, and sedimentation. Water control structures such as flashboard risers and screw gates are the standard tool for managing that retention, but today they require someone to physically visit the site, visually assess conditions, and manually adjust the gate, work that's slow, subjective, and hard to scale across a watershed.

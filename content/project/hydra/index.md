@@ -24,6 +24,8 @@ papers:
   - psmoa-policy-support-multi-objective-optimization-algorithm-for
   - psmoa-policy-support-for-data-replication
   - a-federated-data-repository-using-named-data-networking
+cover: "cover.png"
+cover_fit: "contain"
 ---
 
 Big science communities — genomics, climate, high-energy physics, weather sensing — store data across centralized and ad-hoc repositories, each with different publication and access standards. Researchers waste enormous time locating, authenticating, and transferring data across incompatible systems.

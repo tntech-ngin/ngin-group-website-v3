@@ -12,6 +12,9 @@ collaborators: []
 papers:
   - multimodal-deep-learning-for-flood-detection-integrating-water-level
   - aquacam-an-ml-enhanced-low-cost-deploy-anywhere-water-level-detection
+cover: "cover.jpg"
+cover_fit: "cover"
+cover_position: "center 60%"
 ---
 
 Flood monitoring usually depends on expensive, purpose-built instruments, which limits how many sites can be watched. This project builds low-cost sensing and machine learning systems that detect and forecast floods in real time.

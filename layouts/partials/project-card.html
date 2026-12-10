@@ -1,7 +1,9 @@
 <a href="{{ .RelPermalink }}" class="project-card">
-  <div class="project-card-img">
-    <img src="https://picsum.photos/seed/{{ .File.ContentBaseName }}/900/450" alt="{{ .Title }}">
+  {{ with .Params.cover }}
+  <div class="project-card-img{{ if eq $.Params.cover_fit "contain" }} project-card-img--contain{{ end }}">
+    <img src="{{ $.RelPermalink }}{{ . }}" alt="{{ $.Title }}" loading="lazy"{{ with $.Params.cover_position }} style="object-position:{{ . | safeCSS }}"{{ end }}>
   </div>
+  {{ end }}
   <div class="project-card-body">
     <h2>{{ .Title }}</h2>
     {{ if .Params.summary }}<p class="project-summary">{{ .Params.summary }}</p>{{ end }}

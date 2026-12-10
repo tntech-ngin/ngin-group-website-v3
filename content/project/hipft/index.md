@@ -15,6 +15,10 @@ collaborators:
 papers:
   - looking-for-errors-tcp-misses
   - big-data-transmission-errors-and-the-internet
+cover: "cover.jpg"
+cover_fit: "cover"
+cover_credit: "BalticServers.com, CC BY-SA 3.0, via Wikimedia Commons"
+cover_credit_url: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 ---
 
 Large-scale scientific data transfers over the Internet are routinely corrupted by undetected bit errors — a problem invisible to TCP/IP, which provides no end-to-end data integrity guarantees beyond the link layer. For genomics, climate, and high-energy physics datasets, even rare corruption events can silently invalidate months of computation.

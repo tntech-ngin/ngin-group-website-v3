@@ -22,6 +22,10 @@ papers:
   - what-s-in-a-name-naming-big-science-data-in-named-data-networking
   - supporting-climate-research-using-named-data-networking
   - nfd-developer-s-guide
+cover: "cover.png"
+cover_fit: "contain"
+cover_credit: "NDN Consortium, CC BY-SA 3.0, via Wikimedia Commons"
+cover_credit_url: "https://commons.wikimedia.org/wiki/File:NDN_Packets.png"
 ---
 
 The current Internet was designed to connect computers — hosts — and everything is addressed by location (IP address). As the Internet has evolved into a content delivery system, this host-centric model creates inefficiencies: the same popular content is downloaded repeatedly from origin servers, security is bolted on rather than built in, and mobility requires complex workarounds.

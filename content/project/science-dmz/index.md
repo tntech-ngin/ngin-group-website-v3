@@ -13,6 +13,8 @@ amount: "$292,322"
 collaborators: []
 papers:
   - science-dmz-networks-how-different-are-they-really
+cover: "cover.png"
+cover_fit: "contain"
 ---
 
 Data-intensive research traffic — large scientific datasets, distributed computing jobs, big-science collaborations — performs poorly and unpredictably when it competes with routine campus network traffic and passes through general-purpose security appliances built for web browsing, not high-throughput science flows.

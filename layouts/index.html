@@ -91,7 +91,7 @@
     <div class="news-grid">
       {{ range first 3 $featured }}
       <a href="{{ .RelPermalink }}" class="news-card">
-        <img src="https://picsum.photos/seed/{{ .File.ContentBaseName }}/800/500" alt="{{ .Title }}" class="news-card-img">
+        {{ with .Params.cover }}<img src="{{ $.RelPermalink }}{{ . }}" alt="{{ $.Title }}" class="news-card-img{{ if eq $.Params.cover_fit "contain" }} news-card-img--contain{{ end }}" loading="lazy"{{ with $.Params.cover_position }} style="object-position:{{ . | safeCSS }}"{{ end }}>{{ end }}
         <div class="news-card-body">
           {{ with .Params.funder }}<span class="tag tag-publication">{{ . }}</span>{{ end }}
           <h3>{{ .Title }}</h3>
