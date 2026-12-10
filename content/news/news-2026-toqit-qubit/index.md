@@ -11,9 +11,9 @@ summary: "Tennessee Tech received $5.7 million from the state's QUBIT program to
 
 ## What
 
-Tennessee Tech received **$5.7 million** from the state's QUBIT (Quantum Utilization, Buildout, Infrastructure and Technology) program to build the **Tennessee Open Quantum Innovation Testbed (TOQIT)** in Cookeville. The Tennessee Department of Economic and Community Development (TNECD) [announced $43 million in QUBIT awards to four institutions](https://tnecd.com/news/tennessee-awards-43-million-to-strengthen-its-role-as-a-national-quantum-hub/) on December 9, 2026, selected from nearly $75 million in requests.
+Tennessee Tech received $5.7M from [TNECD's QUBIT program](https://tnecd.com/news/tennessee-awards-43-million-to-strengthen-its-role-as-a-national-quantum-hub/).
 
-TOQIT is a 3-year project (2027–2029) that puts quantum networking, quantum computing, and quantum sensing on one shared photonic platform. It includes:
+The Tennessee Open Quantum Innovation Testbed (TOQIT) is a 3-year project (2027–2029) that puts quantum networking, quantum computing, and quantum sensing on one shared photonic platform. It includes:
 
 - a regional quantum network of **3 entanglement nodes**, two in Cookeville and one at Tennessee Tech's Crossville facility, connected over regional fiber;
 - a photonic quantum processor connected to the lab's [multi-accelerator HPC cluster](/project/mri-multi-accelerator/);
