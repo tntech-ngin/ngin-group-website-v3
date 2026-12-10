@@ -15,6 +15,6 @@ TOQIT is an open-access photonic quantum facility that combines a regional quant
 
 Muhammad Ismail leads the project, and Dr. Susmit Shannigrahi is a Co-PI. The Tennessee Tech team also includes Anthony Skjellum, Mohamed Shaban, Nezih Pala, and Matthew Billings, with David Hyde (Vanderbilt University) and Haocun Yu (University of Tennessee Knoxville). Partners include the University of Tennessee Knoxville, Vanderbilt University, Qunnect, ORCA Computing, and Single Quantum.
 
-NGIN Lab will lead fiber engineering and deployment coordination for the regional quantum network.
+NGIN Lab will lead the network build-out and integration for the regional quantum network.
 
 More about the testbed is on the [TOQIT project page](/project/toqit/).
