@@ -9,7 +9,7 @@ projects:
 
 We are excited to receive a **$900,000 Major Research Instrumentation (MRI) Track 1 grant** from the National Science Foundation ([Award #2511818](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2511818)) to acquire a state-of-the-art multi-accelerator computing architecture for advanced scalable computing research.
 
-Dr. Susmit Shannigrahi is a co-Principal Investigator on the project, teaming up with PI Anthony Skjellum and co-PIs Syed Rafay Hasan, Muhammad Ismail, and Amani Altarawneh, all at Tennessee Technological University. The team also includes collaborators from the University of Tennessee, Chattanooga and the University of Tennessee, Knoxville.
+Susmit Shannigrahi is a Co-PI on the project, with PI Anthony Skjellum and co-PIs Syed Rafay Hasan, Muhammad Ismail, and Amani Altarawneh, all at Tennessee Technological University. The team also includes collaborators from the University of Tennessee, Chattanooga and the University of Tennessee, Knoxville.
 
 The instrument itself is a six-node high-performance computing cluster built around a rare combination of three accelerator technologies working in concert: Accelerated Processing Units (APUs), Data Processing Units (DPUs), and Field-Programmable Gate Arrays (FPGAs). Bringing all three together in one fully networked system gives researchers a rare opportunity to study how future computers can be designed and programmed to work faster and more efficiently together, and to apply that capability to real scientific and engineering problems.
 

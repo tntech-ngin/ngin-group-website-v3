@@ -17,4 +17,4 @@ What makes TOQIT different is that it treats quantum networking, computing, and 
 
 The testbed is open. A startup checking a new device, a researcher preparing a federal proposal, or a student at a community college can reach it remotely from anywhere in Tennessee. It brings quantum hardware to the Upper Cumberland instead of leaving it to the big technology hubs.
 
-Dr. Susmit Shannigrahi is a Co-PI and will lead the network build-out and integration. Muhammad Ismail leads the project. The team spans Tennessee Tech, Vanderbilt University, and the University of Tennessee Knoxville, with industry partners Qunnect, ORCA Computing, and Single Quantum. Work runs from 2027 to 2029. More is on the [TOQIT project page](/project/toqit/).
+NGIN Lab will lead the network build-out and integration. Susmit Shannigrahi is a Co-PI, and Muhammad Ismail of CEROC leads the project. The team spans Tennessee Tech, Vanderbilt University, and the University of Tennessee Knoxville, with industry partners Qunnect, ORCA Computing, and Single Quantum. Work runs from 2027 to 2029. More is on the [TOQIT project page](/project/toqit/).

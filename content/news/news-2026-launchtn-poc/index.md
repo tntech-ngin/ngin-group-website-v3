@@ -7,7 +7,7 @@ projects:
   - "securestream3d"
 ---
 
-Dr. Susmit Shannigrahi has been selected for a **$15,000 Proof-of-Concept (POC) grant** from [Launch Tennessee](https://launchtn.org) for the project **"Agentic-SecureStream3D: Bandwidth-Efficient, Low-Latency, Secure Streaming of 3D Point Cloud Content using AI Agents."**
+NGIN Lab has been selected for a **$15,000 Proof-of-Concept (POC) grant** from [Launch Tennessee](https://launchtn.org) for the project **"Agentic-SecureStream3D: Bandwidth-Efficient, Low-Latency, Secure Streaming of 3D Point Cloud Content using AI Agents."** Susmit Shannigrahi is the PI.
 
 The award was approved after review by the Tennessee Technology Advancement Consortium (TTAC). It supports work to move the technology toward commercial use.
 
