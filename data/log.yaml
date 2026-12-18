@@ -63,7 +63,7 @@
   title: Scaling Synthetic Network Traffic Generation with Diffusion Transformers
   role: presenter
   notes: IEEE ANTS 2026, IIT Roorkee, India; Dec 17–20
-  link: https://ants2026.ieee-ants.org/
+  link: /talks/pres-2026-diffusion-traffic-ants/
 - date: '2026-10-30'
   category: research
   type: presentation
