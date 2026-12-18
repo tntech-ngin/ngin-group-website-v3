@@ -1,3 +1,12 @@
+@techreport{timilsina2026hydra,
+  title={Hydra: A Data-Centric Architecture for Decentralized, Policy-Aware Storage Federations},
+  author={Timilsina, Sankalpa and Faruque, Sadat Bin and Wang, Xi and Yu, Tianyuan and Das, Manas and Zhang, Lixia and Shannigrahi, Susmit},
+  institution={Technical Report, NGIN Lab, Tennessee Technological University},
+  year={2026},
+  url={https://tntech-ngin.net/papers/hydra-techreport-2026-12.pdf},
+  abstract={Scientific collaborations and multi-cloud enterprises pool storage across organizations that do not share an administrator. Each organization wants its own policy to count, and none wants to depend on another as the coordinator. Existing storage systems usually give up one of these goals: they place replicas through a central catalog or control plane, or they remove that coordinator and leave replication without a way to account for each site's policy. This paper presents the architecture of Hydra, a peer-to-peer storage federation that addresses both goals by naming data rather than hosts. Names identify files, operations, and nodes independently of location. The security design binds signing keys to names, so a receiver can check data without trusting the host that served it. Nodes synchronize a small shared state that includes Favor, a score through which each node expresses its willingness to store more data. Any node can use this state to place replicas, and surviving nodes use it to repair them, with no runtime coordinator. We state four requirements for multi-organizational federations, describe how each design choice addresses them and what it costs, and evaluate a prototype on up to 40 nodes at 10 sites of the FABRIC testbed. Median placement-decision latency stays between 63 and 72 ms as the federation grows from 10 to 40 nodes. Per-node metadata is about 165 KB for 1,200 files. After one or three node failures, repair begins within 15 s at a 10 s heartbeat interval. On a 7-node deployment, we compare Hydra with Apache Cassandra on start-up time, control traffic, failure handling, security model, configuration effort, and read throughput, and we integrate Hydra with a genomics workflow. We also identify what the prototype does not yet establish, including enforced trust-schema validation, per-file policy refusal, and site-aware placement.}
+}
+
 @inproceedings{timilsina2026beyond,
   title={Beyond Siloed Systems: Network State Embeddings for Autonomous Networking},
   author={Timilsina, Sankalpa and Das, Manas J. and Shannigrahi, Susmit},

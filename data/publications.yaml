@@ -1,5 +1,33 @@
 - year: 2026
   entries:
+  - key: timilsina2026hydra
+    title: 'Hydra: A Data-Centric Architecture for Decentralized, Policy-Aware Storage Federations'
+    authors:
+    - Sankalpa Timilsina
+    - Sadat Bin Faruque
+    - Xi Wang
+    - Tianyuan Yu
+    - Manas Das
+    - Lixia Zhang
+    - Susmit Shannigrahi
+    venue: Technical Report, NGIN Lab, Tennessee Technological University
+    year: 2026
+    slug: hydra-a-data-centric-architecture-for-decentralized-policy-aware
+    type: techreport
+    doi: ''
+    link: https://tntech-ngin.net/papers/hydra-techreport-2026-12.pdf
+    arxiv: ''
+    abstract: 'Scientific collaborations and multi-cloud enterprises pool storage across organizations that do not share an administrator. Each organization wants its own policy to count, and none wants to depend on another as the coordinator. Existing storage systems usually give up one of these goals: they place replicas through a central catalog or control plane, or they remove that coordinator and leave replication without a way to account for each site''s policy. This paper presents the architecture of Hydra, a peer-to-peer storage federation that addresses both goals by naming data rather than hosts. Names identify files, operations, and nodes independently of location. The security design binds signing keys to names, so a receiver can check data without trusting the host that served it. Nodes synchronize a small shared state that includes Favor, a score through which each node expresses its willingness to store more data. Any node can use this state to place replicas, and surviving
+      nodes use it to repair them, with no runtime coordinator. We state four requirements for multi-organizational federations, describe how each design choice addresses them and what it costs, and evaluate a prototype on up to 40 nodes at 10 sites of the FABRIC testbed. Median placement-decision latency stays between 63 and 72 ms as the federation grows from 10 to 40 nodes. Per-node metadata is about 165 KB for 1,200 files. After one or three node failures, repair begins within 15 s at a 10 s heartbeat interval. On a 7-node deployment, we compare Hydra with Apache Cassandra on start-up time, control traffic, failure handling, security model, configuration effort, and read throughput, and we integrate Hydra with a genomics workflow. We also identify what the prototype does not yet establish, including enforced trust-schema validation, per-file policy refusal, and site-aware placement.'
+    pages: ''
+    primary: true
+    bibtex: "@techreport{timilsina2026hydra,\n  author    = {Sankalpa Timilsina and Sadat Bin Faruque and Xi Wang and Tianyuan Yu and Manas Das and Lixia Zhang and Susmit Shannigrahi},\n  title     = {Hydra: A Data-Centric Architecture for Decentralized, Policy-Aware Storage Federations},\n  institution = {Technical Report, NGIN Lab, Tennessee Technological University},\n  year      = {2026}\n}"
+    related:
+    - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
+    - hydra-a-federated-data-repository-over-ndn
+    - a-federated-data-repository-using-named-data-networking
+    - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
+    - psmoa-policy-support-multi-objective-optimization-algorithm-for
   - key: timilsina2026beyond
     title: 'Beyond Siloed Systems: Network State Embeddings for Autonomous Networking'
     authors:
@@ -90,7 +118,7 @@
     - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
     - abe-vvs-attribute-based-encrypted-volumetric-video-streaming
     - lightweight-drm-for-volumetric-point-clouds-through-attribute-based
-    - case-study-of-attribute-based-access-control-for-genomics-data-using
+    - a-hybrid-ndn-ip-architecture-for-live-video-streaming-from-host-based
   - key: moon2026multimodal
     title: 'Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery'
     authors:
@@ -267,6 +295,7 @@
     related:
     - psmoa-policy-support-for-data-replication
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
+    - hydra-a-data-centric-architecture-for-decentralized-policy-aware
     - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
     - beyond-siloed-systems-network-state-embeddings-for-autonomous
   - key: timilsina2025learning
@@ -287,6 +316,7 @@
     primary: true
     bibtex: "@inproceedings{timilsina2025learning,\n  author    = {Sankalpa Timilsina and Susmit Shannigrahi},\n  title     = {Learning to Schedule: A Supervised Learning Framework for Network-Aware Scheduling of Data-Intensive Workloads},\n  booktitle = {Proceedings of the SC'25 Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis},\n  year      = {2025},\n  pages     = {848--853},\n  doi       = {10.1145/3731599.3767457},\n  eprint    = {2510.21419},\n  archivePrefix = {arXiv}\n}"
     related:
+    - hydra-a-data-centric-architecture-for-decentralized-policy-aware
     - lidc-a-location-independent-multi-cluster-computing-framework-for-data
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
   - key: wang2025psmoa_ccnc
@@ -308,6 +338,7 @@
     related:
     - psmoa-policy-support-multi-objective-optimization-algorithm-for
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
+    - hydra-a-data-centric-architecture-for-decentralized-policy-aware
   - key: usmani2025securing
     title: Securing Immersive 360 Video Streams through Attribute-Based Selective Encryption
     authors:
@@ -578,9 +609,9 @@
     related:
     - hydra-a-federated-data-repository-over-ndn
     - a-federated-data-repository-using-named-data-networking
+    - hydra-a-data-centric-architecture-for-decentralized-policy-aware
     - designing-hydra-with-centralized-versus-decentralized-control-a
     - named-data-networking-strategies-for-improving-large-scientific-data
-    - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
 - year: 2023
   entries:
   - key: threet2023thesis
@@ -627,8 +658,8 @@
     - hydra-a-federated-data-repository-over-ndn
     - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
     - designing-hydra-with-centralized-versus-decentralized-control-a
+    - hydra-a-data-centric-architecture-for-decentralized-policy-aware
     - a-framework-for-location-independent-data-and-compute-for-data
-    - supporting-climate-research-using-named-data-networking
   - key: timilsina2023thesis
     title: A Framework for Location Independent Data and Compute for Data Intensive Science
     authors:
@@ -721,9 +752,9 @@
     related:
     - psmoa-policy-support-for-data-replication
     - psmoa-policy-support-multi-objective-optimization-algorithm-for
+    - hydra-a-data-centric-architecture-for-decentralized-policy-aware
     - hydra-a-federated-data-repository-over-ndn
     - a-federated-data-repository-using-named-data-networking
-    - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
   - key: shannigrahi2023big
     title: Big Data, Transmission Errors, and the Internet
     authors:
@@ -764,8 +795,8 @@
     bibtex: "@inproceedings{sankalpa2023capture,\n  author    = {Sankalpa Timilsina and Davide Pesavento and Junxiao Shi and Susmit Shannigrahi and Lotfi Benmohamed},\n  title     = {Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed},\n  booktitle = {ACM Conference on Information-Centric Networking (ACM ICN ’23)},\n  year      = {2023},\n  pages     = {101--108},\n  doi       = {10.1145/3623565.3623707}\n}"
     related:
     - n-dise-ndn-based-data-distribution-for-large-scale-data-intensive
-    - scaling-synthetic-network-traffic-generation-with-diffusion
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
+    - scaling-synthetic-network-traffic-generation-with-diffusion
 - year: 2022
   entries:
   - key: reddick2022case
@@ -873,8 +904,8 @@
     - a-federated-data-repository-using-named-data-networking
     - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
     - designing-hydra-with-centralized-versus-decentralized-control-a
+    - hydra-a-data-centric-architecture-for-decentralized-policy-aware
     - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
-    - supporting-climate-research-using-named-data-networking
   - key: robert1
     title: Vehicle-to-Vehicle Charging Coordination over Information Centric Networking
     authors:
@@ -897,7 +928,6 @@
     - an-efficient-vehicle-to-vehicle-charging-coordination-protocol-using
     - bridging-the-icn-deployment-gap-with-ipoc-an-ip-over-icn-protocol-for
     - demo-in-vehicle-communication-using-named-data-networking
-    - cledge-a-hybrid-cloud-edge-computing-framework-over-information-centric
   - key: '9922194'
     title: Securing Automotive Architectures with Named Data Networking
     authors:
@@ -981,8 +1011,8 @@
     bibtex: "@inproceedings{10.1145/3517212.3558087,\n  author    = {Yuanhao Wu and Faruk Volkan Mutlu and Yuezhou Liu and Edmund Yeh and Ran Liu and Catalin Iordache and Justas Balcas and Harvey Newman and Raimondas Sirvinskas and Michael Lo and Sichen Song and Jason Cong and Lixia Zhang and Sankalpa Timilsina and Susmit Shannigrahi and Chengyu Fan and Davide Pesavento and Junxiao Shi and Lotfi Benmohamed},\n  title     = {N-DISE: NDN-Based Data Distribution for Large-Scale Data-Intensive Science},\n  booktitle = {Proceedings of the 9th ACM Conference on Information-Centric Networking},\n  year      = {2022},\n  publisher = {Association for Computing Machinery},\n  pages     = {103--113},\n  doi       = {10.1145/3517212.3558087}\n}"
     related:
     - named-data-networking-in-climate-research-and-hep-applications
-    - capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed
     - sandie-sdn-assisted-ndn-for-data-intensive-experiments
+    - capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed
     - managing-scientific-data-with-named-data-networking
     - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
   - key: islam2022software1
@@ -1074,8 +1104,8 @@
     bibtex: "@inproceedings{reddick2022wip,\n  author    = {David Reddick and Justin Presley and Frank Alex Feltus and Susmit Shannigrahi},\n  title     = {WiP: AABAC-Automated Attribute Based Access Control for Genomics Data},\n  booktitle = {Proceedings of the 27th ACM on Symposium on Access Control Models and Technologies},\n  year      = {2022},\n  pages     = {217--222},\n  doi       = {10.1145/3532105.3535037},\n  eprint    = {2204.04591},\n  archivePrefix = {arXiv}\n}"
     related:
     - case-study-of-attribute-based-access-control-for-genomics-data-using
-    - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
     - securing-video-streams-through-attribute-based-encryption
+    - design-of-an-ndn-based-data-distribution-infrastructure-for-genomics
     - secure-the-stream-not-the-hosts-attribute-based-encryption-for-drm
   - key: threet2022securing
     title: Securing Automotive Architectures with Named Data Networking
@@ -1174,7 +1204,7 @@
     - ndn-tr70-utilizing-ndn-dpdk-for-kubernetes-genomics-data-lake
     - supporting-climate-research-using-named-data-networking
     - a-framework-for-location-independent-data-and-compute-for-data
-    - ndn-sci-for-managing-large-scale-genomics-data
+    - gnsga-a-decentralized-data-replication-algorithm-for-big-science-data
   - key: reddick2021thesis
     title: Design of an NDN-Based Data Distribution Infrastructure for Genomics Data Secured With a Novel Ledger Access System Founded on Attribute-Based Encryption
     authors:
@@ -1244,6 +1274,7 @@
     - hydra-a-scalable-decentralized-p2p-storage-federation-for-large
     - a-federated-data-repository-using-named-data-networking
     - hydra-a-federated-data-repository-over-ndn
+    - hydra-a-data-centric-architecture-for-decentralized-policy-aware
   - key: papadopoulos2021name
     title: A Name-Based Secure Communications Architecture for Vehicular Networks
     authors:
@@ -1362,8 +1393,6 @@
     - next-generation-networking-and-edge-computing-for-mixed-reality-real
     - secure-ai-driven-super-resolution-for-real-time-mixed-reality
     - networking-and-computing-in-biomechanical-research-challenges-and
-    - vehicle-to-vehicle-charging-coordination-over-information-centric
-    - an-argument-for-ndn-bridges-in-hierarchical-in-vehicle-networks
   - key: 10.3389/fdata.2021.582468
     title: Named Data Networking for Genomics Data Management and Integrated Workflows
     authors:
@@ -1444,8 +1473,8 @@
     related:
     - a-framework-for-location-independent-data-and-compute-for-data
     - ndn-construction-for-big-science-lessons-learned-from-establishing-a
-    - discovering-in-network-caching-policies-in-ndn-networks-from-a
     - named-data-networking-for-genomics-data-management-and-integrated
+    - discovering-in-network-caching-policies-in-ndn-networks-from-a
     - hydra-a-federated-data-repository-over-ndn
   - key: 10.1145/3411496.3421221
     title: 'Dynamic Address Validation Array (DAVA): A Moving Target Defense Protocol for CAN Bus'

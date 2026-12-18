@@ -33,7 +33,7 @@
       <p>{{ delimit $p.authors ", " }}</p>
       <p><em>{{ $p.venue }}</em>{{ with $p.year }}, {{ . }}{{ end }}{{ with $p.pages }}, pp. {{ . }}{{ end }}</p>
       <p>
-        {{ if $p.doi }}<a href="https://doi.org/{{ $p.doi }}">Published version (DOI)</a>{{ else if $p.link }}<a href="{{ $p.link }}">Published version</a>{{ end }}
+        {{ if $p.doi }}<a href="https://doi.org/{{ $p.doi }}">Published version (DOI)</a>{{ else if and $p.link (hasSuffix $p.link ".pdf") }}<a href="{{ $p.link }}">Full text (PDF)</a>{{ else if $p.link }}<a href="{{ $p.link }}">Published version</a>{{ end }}
         {{ with $p.arxiv }}{{ if or $p.doi $p.link }} · {{ end }}<a href="https://arxiv.org/pdf/{{ . }}">Free PDF (arXiv)</a>{{ end }}
         {{ if eq $p.doi "10.1145/3623565.3623707" }} · <a href="{{ "/datasets/ndn-traffic-traces/" | relURL }}">Dataset</a>{{ end }}
         {{ if eq $p.doi "10.1109/LCN60385.2024.10639626" }} · <a href="{{ "/datasets/science-dmz-measurements/" | relURL }}">Dataset</a>{{ end }}
