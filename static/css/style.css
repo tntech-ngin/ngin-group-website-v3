@@ -145,6 +145,7 @@ body {
 .pi-more-link { font-size:12.5px; font-weight:600; color:var(--orange-dark); }
 .pi-more-link:hover { color:var(--navy); }
 .pi-highlight { margin-top:1.75rem; font-size:14.5px; line-height:1.6; padding:1rem 1.25rem; background:var(--orange-pale); border:0.5px solid rgba(138,109,0,0.25); border-radius:var(--radius); }
+.pi-highlight a { color:var(--orange-dark); text-decoration:underline; }
 .pi-highlight p { font-size:13px; color:var(--text); line-height:1.6; margin-bottom:0.5rem; }
 .pi-highlight-link { font-size:12.5px; font-weight:700; color:var(--orange-dark); }
 .pi-highlight-link:hover { color:var(--navy); }

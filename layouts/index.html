@@ -55,7 +55,7 @@
     </div>
     {{ with $pi }}{{ with .Params.email }}
     <div class="pi-highlight">
-      I'm always happy to hear from motivated students interested in PhD opportunities. If that's you, please send (a) a brief CV and (b) a short summary of your research interests. I try to read every email, though I may not always be able to reply individually.</div>
+      I'm always happy to hear from motivated students interested in PhD opportunities. If that's you, please read two of our <a href="{{ "/publication/" | relURL }}">recent papers</a>, then <a href="mailto:{{ . }}">send</a> (a) a brief CV and (b) one paragraph per paper with your own ideas for extending it. I try to read every email, though I may not always be able to reply individually, especially to long, generic, LLM-generated messages.</div>
     {{ end }}{{ end }}
   </div>
 </section>
