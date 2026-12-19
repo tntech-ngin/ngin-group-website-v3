@@ -41,4 +41,8 @@ I'm also active in teaching. I regularly teach Computer Networking (CSC 4200/520
 
 **Education:** PhD in Computer Science, Colorado State University (2019) · MS in Computer Science, Colorado State University (2013) · MS in Computer Science & Engineering, Jadavpur University, India (2009), Thesis: *Fast BGP Convergence Following Link/Router Failure*, advised by Prof. Swapan Kumar Ray · BTech in Computer Science & Engineering, West Bengal University of Technology, India (2007)
 
-**Note to prospective students:** I am recruiting PhD students. If you're interested, [get in touch](mailto:sshannigrahi@tntech.edu) with a brief CV, why you want to work with me, and which research topics/areas you are interested in.
+**Note to prospective students:** I am recruiting PhD students. If you're interested, [email me](mailto:sshannigrahi@tntech.edu) with a brief CV, and:
+
+- Keep your message short.
+- Read two of our [recent papers](/publication/) and tell me how you can contribute.
+- Long, AI-generated messages will likely get no response.
