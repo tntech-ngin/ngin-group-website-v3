@@ -1168,6 +1168,10 @@
   category: service
   type: chair
   title: TPC Co-Chair, IEEE ANTS 2026
+- date: '2026-12'
+  category: service
+  type: session chair
+  title: Session Chair, IEEE ANTS
 - date: '2025'
   category: service
   type: PC

@@ -22,6 +22,7 @@ date: 2025-07-13
 ## Editorial Boards, Chairs & Panels
 
 - TPC Co-Chair, IEEE ANTS 2026
+- Session Chair, IEEE ANTS, 2026
 - Session Chair, IEEE ICCCN, 2025
 - Session Chair, IFIP Networking, 2023
 - Session Chair, IEEE VNC, 2023
